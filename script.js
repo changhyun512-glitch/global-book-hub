@@ -40,7 +40,8 @@
       }
       var product = button.getAttribute("data-product") || "";
       var name = product === "bundle" ? "the Vol. 1 + Vol. 2 bundle" :
-        product === "vol1" ? "Vol. 1" : product === "vol2" ? "Vol. 2" : "this ebook";
+        product === "vol1" ? "Vol. 1" : product === "vol2" ? "Vol. 2" :
+        product === "kids" ? "the picture book" : "this ebook";
       var box = statusBoxFor(button);
       box.textContent = "Checkout for " + name + " on Payhip is being connected. Please check back shortly.";
       box.hidden = false;
