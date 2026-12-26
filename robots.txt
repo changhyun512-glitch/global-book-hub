@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /SEO_LAUNCH_GUIDE.md
+
+Sitemap: https://changhyun512-glitch.github.io/global-book-hub/sitemap.xml
