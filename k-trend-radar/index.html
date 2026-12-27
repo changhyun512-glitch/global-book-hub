@@ -273,9 +273,8 @@
     display: flex; align-items: center; justify-content: space-between; gap: 8px;
     background: linear-gradient(90deg, var(--surface-2) 0%, var(--surface) 100%);
   }
-  .p-spec-head.skincare { border-top: 4px solid #0ea5e9; }
-  .p-spec-head.haircare { border-top: 4px solid #10b981; }
-  .p-spec-head.food { border-top: 4px solid #f59e0b; }
+  .p-spec-head.kitchen { border-top: 4px solid #f59e0b; }
+  .p-spec-head.beauty { border-top: 4px solid #0ea5e9; }
   .p-spec-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .p-rank {
     font-size: 11px; font-weight: 800; color: var(--muted);
@@ -482,12 +481,11 @@
     <div class="subnav-inner">
       <div class="cat-links" id="catBar">
         <button class="cat-pill active" data-cat="all" data-i18n="catAll">All Hits (5)</button>
-        <button class="cat-pill" data-cat="skincare" data-i18n="catSkin">K-Skincare</button>
-        <button class="cat-pill" data-cat="haircare" data-i18n="catHair">K-Haircare</button>
-        <button class="cat-pill" data-cat="food" data-i18n="catFood">Snacks &amp; Wellness</button>
+        <button class="cat-pill" data-cat="kitchen" data-i18n="catKitchen">K-Kitchenware B2B</button>
+        <button class="cat-pill" data-cat="beauty" data-i18n="catBeauty">K-Beauty B2B</button>
         <button class="cat-pill" data-cat="saved" data-i18n="catSaved">Saved ♥ (<span id="wishCount">0</span>)</button>
       </div>
-      <div class="subnav-note" data-i18n="subnavNote">✓ Verified Dec 27, 2026 · US · ME · EU · JP</div>
+      <div class="subnav-note" data-i18n="subnavNote">✓ Issue #02 · Dec 27, 2026 · US · UAE · EU · JP</div>
     </div>
   </div>
 </header>
@@ -496,9 +494,9 @@
   <!-- Bright Marketplace Hero -->
   <section class="hero">
     <div>
-      <div class="hero-badge" data-i18n="heroBadge">● ISSUE #01 · SEOUL-VERIFIED TRENDS</div>
-      <h1 data-i18n="heroTitle">Shop &amp; Source Korea’s Real Hits — Before They Go Mainstream.</h1>
-      <p data-i18n="heroSub">Connect directly with what’s actually selling in Seoul today. Compare Korea retail vs global prices, read honest buyer warnings &amp; halal flags, and request sourcing quotes with zero inventory.</p>
+      <div class="hero-badge" data-i18n="heroBadge">● ISSUE #02 · B2B EXPORT HUB (NO AI PHOTOS)</div>
+      <h1 data-i18n="heroTitle">Source Korea’s Real B2B Export Winners — Direct From Official Portals.</h1>
+      <p data-i18n="heroSub">Skip low-margin convenience-store snacks. Connect directly with verified Korean B2B wholesale platforms (GobizKOREA, BuyKOREA, StyleKorean Wholesale, UMMA) — complete with 2026 US tariff &amp; halal flags.</p>
       <div class="hero-cta">
         <a class="btn btn-brand" href="#report" data-i18n="ctaShop">Browse 5 Verified Hits →</a>
         <button class="btn btn-light" type="button" id="heroJoinBtn" data-i18n="ctaJoin">Create Free Buyer Account</button>
@@ -506,20 +504,20 @@
     </div>
     <div class="hero-stats">
       <div class="stat-tile">
-        <div class="stat-num accent">22 / 30</div>
-        <div class="stat-lbl" data-i18n="k1">KR top hair SKUs not yet on global charts</div>
+        <div class="stat-num accent">+28.0%</div>
+        <div class="stat-lbl" data-i18n="k1">KR kitchenware online export YoY (2025)</div>
       </div>
       <div class="stat-tile">
-        <div class="stat-num">11×</div>
-        <div class="stat-lbl" data-i18n="k2">UK hair-ampoule YoY demand surge</div>
+        <div class="stat-num">$24.34</div>
+        <div class="stat-lbl" data-i18n="k2">Avg $/kg online vs $7.40 offline freight</div>
       </div>
       <div class="stat-tile">
-        <div class="stat-num accent">+231%</div>
-        <div class="stat-lbl" data-i18n="k3">US Korean protein pouch YoY growth</div>
+        <div class="stat-num accent">94.6%</div>
+        <div class="stat-lbl" data-i18n="k3">Silicon2 Q1 2026 revenue from B2B export</div>
       </div>
       <div class="stat-tile">
-        <div class="stat-num">2.16M</div>
-        <div class="stat-lbl" data-i18n="k4">2026 social posts on Dujjonku cookie</div>
+        <div class="stat-num">50%</div>
+        <div class="stat-lbl" data-i18n="k4">US steel tariff alert on stainless pans</div>
       </div>
     </div>
   </section>
@@ -535,8 +533,8 @@
   <!-- Marketplace Grid -->
   <div class="section-head" id="report">
     <div>
-      <h2 data-i18n="gridTitle">Trending Korean Products — Issue #01</h2>
-      <div class="section-sub" data-i18n="gridSub">Spec-card view (no AI product photos) · Official store links verified Dec 27, 2026 · FX est. ₩1,320/USD · ₩820/100 JPY</div>
+      <h2 data-i18n="gridTitle">B2B Export Winners — Issue #02 (3 Kitchen + 2 K-Beauty)</h2>
+      <div class="section-sub" data-i18n="gridSub">No AI product photos · Official B2B portals verified Dec 27, 2026 · Sources: KOSME SI-05 (Sep 2026) &amp; Silicon2 Q1 2026 filing</div>
     </div>
   </div>
 
@@ -641,153 +639,153 @@
 <script>
 const SKUS = [
   {
-    id: 'anua',
+    id: 'silicone-collapsible',
     num: '#01',
-    cat: 'skincare',
-    url: 'https://global.oliveyoung.com/product/detail?prdtNo=GA260237288',
-    storeLbl: { en: 'View Official Listing — Olive Young Global ↗', ja: '公式商品ページを見る (Olive Young Global) ↗', ar: 'عرض الصفحة الرسمية (Olive Young Global) ↗' },
-    topBadge: { en: '🔥 #1 PDRN Trend', ja: '🔥 PDRN話題1位', ar: '🔥 ترند PDRN الأول' },
-    catLabel: { en: 'K-Skincare · Hydrating Serum', ja: '韓国スキンケア・保湿', ar: 'عناية بالبشرة · سيروم' },
+    cat: 'kitchen',
+    url: 'https://www.gobizkorea.com/products/GDS_GS2017110615562',
+    storeLbl: { en: 'Open B2B Listing — GobizKOREA ↗', ja: 'B2B公式ページを開く (GobizKOREA) ↗', ar: 'فتح صفحة الجملة (GobizKOREA) ↗' },
+    topBadge: { en: '🔥 Low MOQ 100 Sets', ja: '🔥 小ロットMOQ 100', ar: '🔥 أقل كمية 100 طقم' },
+    catLabel: { en: 'K-Kitchenware B2B · Collapsible Silicone', ja: '韓国キッチンB2B・折りたたみシリコン', ar: 'أدوات مطبخ · سيليكون قابل للطي' },
     name: {
-      en: 'Anua PDRN Hyaluronic Acid Capsule 100 Serum (30ml)',
-      ja: 'Anua PDRN ヒアルロン酸カプセル100 セラム (30ml)',
-      ar: 'سيروم Anua PDRN بحمض الهيالورونيك 100 (30 مل)'
+      en: 'Collapsible Microwave Silicone Food Container & Cooker',
+      ja: '折りたたみ式シリコン調理・保存容器 (レンジ対応)',
+      ar: 'حافظة وطباخ سيليكون قابل للطي للميكروويف'
     },
-    kr: '₩27,400–27,500',
-    gl: 'US$45.74–$45.88',
-    krSub: { en: 'Double set + bonus (OY KR)', ja: '2本企画＋おまけ (OY韓国)', ar: 'عبوتان + هدية (OY كوريا)' },
-    glSub: { en: 'Double set (OY Global)', ja: '2本セット (OYグローバル)', ar: 'عبوتان (OY عالمي)' },
-    flag: { cls: 'amber', en: 'Salmon DNA · Not Vegan', ja: '鮭由来DNA・非ヴィーガン', ar: 'DNA سلمون · غير نباتي' },
-    mkt: { en: 'US · EU · JP', ja: '日・米・欧', ar: 'أمريكا · أوروبا · اليابان' },
+    kr: 'MOQ 100 sets',
+    gl: 'US · EU · ME · JP',
+    krSub: { en: 'FOB quoted by qty (KR)', ja: '数量別FOB見積 (韓国)', ar: 'سعر FOB حسب الكمية' },
+    glSub: { en: 'Flat-pack saves air freight', ja: '薄型設計で航空運賃圧縮', ar: 'تصميم مسطّح يوفّر الشحن' },
+    flag: { cls: 'green', en: 'Tariff-Safe · Halal-Neutral', ja: '鉄鋼関税対象外・ハラール中立', ar: 'آمن جمركيًا · مناسب للخليج' },
+    mkt: { en: 'US 69.7% Share', ja: '米国シェア69.7%', ar: 'أمريكا 69.7%' },
     warn: {
-      en: 'Slightly tacky finish. "Capsule 100" = 100 ppm (0.01% Sodium DNA), not 100%. No published residual fish-allergen test.',
-      ja: 'ベタつきを感じる声あり。「100」は100%ではなく実際は100ppm(0.01%)。魚アレルギー残存試験は未公表。',
-      ar: 'ملمس لزج قليلًا. رقم «100» يعني 100 ppm (0.01%) وليس تركيز 100%. لا يوجد اختبار متبقيات حساسية السمك.'
+      en: 'Check FDA / LFGB food-contact test certificates before retail launch; confirm custom color lead time.',
+      ja: '販売前にFDA / LFGB食品接触試験成績書とカラー別納期を必ず確認してください。',
+      ar: 'تحقق من شهادات سلامة الغذاء FDA / LFGB قبل الإطلاق وتأكّد من مدة تصنيع الألوان.'
     },
     tip: {
-      en: 'Position honestly as a dewy hydrator. Start with single 30ml bottles and check GCC comfort with salmon DNA.',
-      ja: '「ツヤ保湿セラム」として訴求し、初回は単品30mlから提案すると返品が減ります。',
-      ar: 'سوّق له كسيروم ترطيب وإشراقة وابدأ بالعبوة المفردة 30 مل.'
+      en: 'Smart Chef K pick: -40°C to 260°C, tiny folded box cuts CBM shipping cost vs heavy ceramic pots!',
+      ja: '現役シェフ推奨：-40〜260℃対応・薄くたためるため重い土鍋より圧倒的に利益が残ります。',
+      ar: 'اختيار الشيف K: يتحمّل -40 إلى 260°م ويوفر حجم الشحن مقارنة بالأواني الثقيلة.'
     }
   },
   {
-    id: 'celimax',
+    id: 'sillymann-ceramic',
     num: '#02',
-    cat: 'skincare',
-    url: 'https://global.oliveyoung.com/product/detail?prdtNo=GA250329695',
-    storeLbl: { en: 'View Official Listing — Olive Young Global ↗', ja: '公式商品ページを見る (Olive Young Global) ↗', ar: 'عرض الصفحة الرسمية (Olive Young Global) ↗' },
-    topBadge: { en: '⭐ JP #1 Slow-Aging', ja: '⭐ 日本7月1位', ar: '⭐ #1 في اليابان' },
-    catLabel: { en: 'K-Skincare · Retinal Booster', ja: '韓国スキンケア・レチナル', ar: 'عناية بالبشرة · ريتينال' },
+    cat: 'kitchen',
+    url: 'https://www.gobizkorea.com/products/GDS_GS2025032446212',
+    storeLbl: { en: 'Open B2B Listing — GobizKOREA (Sillymann) ↗', ja: 'B2B公式ページを開く (Sillymann) ↗', ar: 'فتح صفحة الجملة (Sillymann) ↗' },
+    topBadge: { en: '⭐ PFAS-Free 3-in-1', ja: '⭐ PFASフリー 3-in-1', ar: '⭐ خالٍ من PFAS 3×1' },
+    catLabel: { en: 'K-Kitchenware B2B · Ceramic Multi Cooker', ja: '韓国キッチンB2B・セラミック鍋セット', ar: 'أدوات مطبخ · طقم سيراميك' },
     name: {
-      en: 'celimax Vita A Retinal Shot Tightening Booster (15ml)',
-      ja: 'celimax ザ ビタA レチナルショット (15ml)',
-      ar: 'بوستر celimax Retinal Shot (15 مل)'
+      en: 'Sillymann Easyway Metal Compact 3-in-1 Multi Cooker (WTK090)',
+      ja: 'Sillymann Easyway セラミック3-in-1マルチクッカー',
+      ar: 'طقم الطهي المتعدّد Sillymann السيراميك 3 في 1'
     },
-    kr: '₩28,500',
-    gl: 'US$17.50–$18.48',
-    krSub: { en: 'Official KR (promo ₩20,790)', ja: '韓国公式(セール₩20,790)', ar: 'السعر الرسمي بكوريا' },
-    glSub: { en: 'Global promo ref (OY Global)', ja: 'OYグローバル参考価格', ar: 'مرجع السعر العالمي' },
-    flag: { cls: 'rose', en: 'Irritation · EU Limit Check', ja: '刺激注意・EU規制確認', ar: 'تهيّج محتمل · قيود أوروبا' },
-    mkt: { en: 'JP · US · EU', ja: '日・米・欧', ar: 'اليابان · أمريكا · أوروبا' },
+    kr: 'MOQ Negotiable',
+    gl: '5.9 kg / Set',
+    krSub: { en: 'FOB quote · GobizKOREA', ja: 'FOB見積 · GobizKOREA', ar: 'عرض FOB · GobizKOREA' },
+    glSub: { en: 'Pot + Pan + Grill + Steamer', ja: '鍋＋フライパン＋グリル＋蒸し', ar: 'قدر + مقلاة + شواية + بخار' },
+    flag: { cls: 'green', en: 'PFAS / Lead / Cadmium Free', ja: 'PFAS・鉛・カドミウム無配合', ar: 'خالٍ من PFAS والرصاص' },
+    mkt: { en: 'US · EU · JP', ja: '米・欧・日', ar: 'أمريكا · أوروبا · اليابان' },
     warn: {
-      en: 'Retinol (30ml) ≠ Retinal (15ml)! 0.1% retinal + micro-spicules can sting/peel sensitive skin; avoid during pregnancy.',
-      ja: 'レチノール(30ml)と別商品！0.1%レチナル＋微細針で敏感肌に刺激・皮むけあり。妊娠中は非推奨。',
-      ar: 'يختلف عن Retinol 30ml! قد يسبّب وخزًا وتقشّرًا للبشرة الحساسة، وغير موصى به للحامل.'
+      en: 'Weight is 5.9 kg per set — ship sea/consolidated freight, not express single-unit air parcel. Glass lid not oven-safe.',
+      ja: '1セット5.9kgのため単品航空便は割高。海上/混載便推奨。ガラス蓋はオーブン不可。',
+      ar: 'الوزن 5.9 كجم للطقم؛ الأفضل الشحن البحري/المجمّع وليس الجوي الفردي. الغطاء الزجاجي غير مخصّص للفرن.'
     },
     tip: {
-      en: 'Add a shelf card: "Use every other night for 2 weeks + SPF next AM." Check EU concentration limits before listing.',
-      ja: '「最初の2週間は隔日使用＋翌朝は日焼け止め」のPOPを添えるとクレーム大幅減。',
-      ar: 'أضف تنبيهًا: يُستخدم يومًا بعد يوم في أول أسبوعين مع واقي شمس صباحًا.'
+      en: 'Stackable aluminum die-cast ceramic coating avoids the 50% US steel tariff while riding the PFAS-free boom!',
+      ja: 'アルミダイカスト＋セラミック塗装で米国の鉄鋼50%関税リスクを回避しつつ安全訴求が可能。',
+      ar: 'طلاء السيراميك يتفادى رسوم الصلب الأمريكية (50%) ويستجيب للطلب العالمي على الأواني الآمنة.'
     }
   },
   {
-    id: 'unove',
+    id: 'hanil-stainless',
     num: '#03',
-    cat: 'haircare',
-    url: 'https://global.oliveyoung.com/product/detail?prdtNo=GA210711369',
-    storeLbl: { en: 'View Official Listing — Olive Young Global ↗', ja: '公式商品ページを見る (Olive Young Global) ↗', ar: 'عرض الصفحة الرسمية (Olive Young Global) ↗' },
-    topBadge: { en: '🚀 UK 11× Gap SKU', ja: '🚀 英国11倍・穴場', ar: '🚀 نمو ×11 ببريطانيا' },
-    catLabel: { en: 'K-Haircare · Deep Repair', ja: '韓国ヘアケア・集中補修', ar: 'عناية بالشعر · ماسك' },
+    cat: 'kitchen',
+    url: 'https://buykorea.org/ec/prd/selectGoodsDetail.do?goodsSn=3115518',
+    storeLbl: { en: 'Open B2B Listing — BuyKOREA (KOTRA) ↗', ja: 'B2B公式ページを開く (BuyKOREA) ↗', ar: 'فتح صفحة الجملة (BuyKOREA) ↗' },
+    topBadge: { en: '🇦🇪 UAE $37.6M Market', ja: '🇦🇪 UAE輸出4位市場', ar: '🇦🇪 سوق الإمارات $37.6M' },
+    catLabel: { en: 'K-Kitchenware B2B · Posco 5/7-Ply Steel', ja: '韓国キッチンB2B・POSCO多層ステン', ar: 'أدوات مطبخ · ستانلس POSCO' },
     name: {
-      en: 'UNOVE Deep Damage Repair Hair Mask (207ml)',
-      ja: 'UNOVE ディープダメージリペア ヘアマスク (207ml)',
-      ar: 'ماسك الشعر UNOVE Deep Damage Repair (207 مل)'
+      en: 'HANIL Korean Posco 5/7-Ply Stainless Cookware (Pots & Pans)',
+      ja: 'HANIL 韓国POSCO 5〜7層ステンレス調理器具',
+      ar: 'أواني طهي HANIL ستانلس POSCO الكوري (5–7 طبقات)'
     },
-    kr: '₩16,500',
-    gl: 'US$34.76–$72.00',
-    krSub: { en: 'Sale / ₩22,000 list (OY KR)', ja: 'セール / 定価₩22,000 (OY韓国)', ar: 'عرض / قائمة ₩22,000' },
-    glSub: { en: '320ml double (OY Global)', ja: '320ml×2 (OYグローバル)', ar: 'عبوتان 320 مل (عالميًا)' },
-    flag: { cls: 'green', en: 'High Export Gap', ja: '未輸出ギャップ大', ar: 'فجوة تصدير ممتازة' },
-    mkt: { en: 'UK/EU · US · JP', ja: '英/欧・米・日', ar: 'أوروبا · أمريكا · اليابان' },
+    kr: 'MOQ 500 EA',
+    gl: 'Ex-Fissler OEM',
+    krSub: { en: 'KOTRA PayVerse supported', ja: 'KOTRA PayVerse決済対応', ar: 'دفع KOTRA PayVerse' },
+    glSub: { en: 'Premium retail ticket', ja: '高単価・贈答向けライン', ar: 'سعر بيع تجزئة مرتفع' },
+    flag: { cls: 'rose', en: '⚠️ US 50% Steel Tariff!', ja: '⚠️ 米国50%鉄鋼関税注意', ar: '⚠️ رسوم صلب 50% بأمريكا' },
+    mkt: { en: 'UAE · EU · JP', ja: 'UAE・欧・日', ar: 'الإمارات · أوروبا · اليابان' },
     warn: {
-      en: 'Rich silicone-coating feel weighs fine/oily hair down and may trigger back/neck bumps; strong floral scent.',
-      ja: '重めの使用感で細毛・脂性頭皮ではペタンコやニキビ報告あり。フローラル香が強め。',
-      ar: 'قوام ثقيل قد يُثقل الشعر الدهني أو يسبّب حبوبًا بالرقبة؛ عطر زهري قوي.'
+      en: 'Since June 2025, stainless cookware exported to the US faces a 50% steel tariff (excluded from the 15% US-KR cap).',
+      ja: '2025年6月以降、米国向けステンレス調理器具は50%鉄鋼関税の対象（15%上限対象外）。',
+      ar: 'منذ يونيو 2025 تخضع أواني الستانلس المصدّرة لأمريكا لرسوم صلب بنسبة 50%.'
     },
     tip: {
-      en: '22 of 30 top KR hair SKUs aren’t global yet! Market strictly for bleached/dry ends ("Avoid scalp") + trial tubes.',
-      ja: '韓国TOP30のうち22点が海外未展開！「毛先専用・頭皮NG」訴求＋お試しサイズ推奨。',
-      ar: 'وجّهه لأطراف الشعر المصبوغ والتالف فقط مع تنبيه «بعيدًا عن فروة الرأس».'
+      en: 'Pitch this to UAE (#4 KR kitchen export market!), EU, and Japan buyers — NOT US! Confirm HS code before quoting.',
+      ja: '米国ではなくUAE（韓国輸出4位）・欧州・日本バイヤー向けの高単価提案が正解です。',
+      ar: 'استهدف تجّار الإمارات وأوروبا واليابان وتجنّب أمريكا حتى التحقق من رمز HS الجمركي.'
     }
   },
   {
-    id: 'labnosh',
+    id: 'stylekorean-b2b',
     num: '#04',
-    cat: 'food',
-    url: 'https://www.costco.co.kr/HealthSupplement/Health/Labnosh-Slim-Shake-45g-x-14-Injeolmi/p/675819',
-    storeLbl: { en: 'View Official Listing — Costco Korea ↗', ja: '公式商品ページを見る (Costco韓国) ↗', ar: 'عرض الصفحة الرسمية (Costco كوريا) ↗' },
-    topBadge: { en: '💪 US +231% YoY', ja: '💪 Qoo10日本1〜3位', ar: '💪 نمو +231% بأمريكا' },
-    catLabel: { en: 'K-Wellness · Protein Snack', ja: '韓国食品・プロテイン', ar: 'أغذية صحية · بروتين' },
+    cat: 'beauty',
+    url: 'https://www.siliconii.com/en/business/b2b',
+    storeLbl: { en: 'Open B2B Portal — Silicon2 / StyleKorean ↗', ja: 'B2B公式ページを開く (Silicon2) ↗', ar: 'فتح بوابة الجملة (Silicon2) ↗' },
+    topBadge: { en: '🏆 #1 KR Export Engine', ja: '🏆 韓国B2B輸出首位級', ar: '🏆 رائد التصدير الكوري' },
+    catLabel: { en: 'K-Beauty B2B · Multi-Brand Wholesale', ja: 'K-ビューティーB2B・総合卸', ar: 'جملة التجميل الكوري' },
     name: {
-      en: 'LABNOSH Protein Cookie / Slim Shake Pouch',
-      ja: 'LABNOSH プロテインクッキー／スリムシェイク',
-      ar: 'بسكويت وشيك البروتين LABNOSH'
+      en: 'StyleKorean Wholesale — Top Export K-Beauty Portfolio (175 Countries)',
+      ja: 'StyleKorean Wholesale — 世界175カ国 K-ビューティー卸',
+      ar: 'StyleKorean Wholesale — جملة أشهر علامات K-Beauty'
     },
-    kr: '₩24,610–28,990',
-    gl: '¥2,590–¥3,000',
-    krSub: { en: '20 cookies / 14 shakes (KR)', ja: 'クッキー20個 / 14袋 (韓国)', ar: '20 قطعة / 14 كيسًا' },
-    glSub: { en: 'Qoo10 JP #1–3 ref', ja: 'Qoo10日本1〜3位参考', ar: 'مرجع Qoo10 اليابان #1–3' },
-    flag: { cls: 'rose', en: 'Not Halal (Pork Line)', ja: '豚共用ライン注意', ar: 'غير موثّق حلال' },
-    mkt: { en: 'JP · US', ja: '日・米', ar: 'اليابان · أمريكا' },
+    kr: '327.8B KRW / Q1',
+    gl: '94.6% B2B Rev',
+    krSub: { en: 'Silicon2 Q1 2026 filing', ja: 'Silicon2 2026年Q1実績', ar: 'تقرير Silicon2 الربع 1' },
+    glSub: { en: '24h live stock & customs', ja: '24時間在庫連動・正式通関', ar: 'مخزون مباشر وتخليص رسمي' },
+    flag: { cls: 'green', en: 'Formal Customs Docs', ja: '正式輸出・通関書類対応', ar: 'وثائق جمركية رسمية' },
+    mkt: { en: '175 Countries', ja: '175カ国対応', ar: '175 دولة' },
     warn: {
-      en: 'C&C cookie flavor flagged "too sweet." Costco KR label lists collagen peptide (source unstated) & shared pork facility.',
-      ja: 'C&C味は「甘すぎる」声あり。Costco韓国表示でコラーゲン由来未記載・豚肉共用工場。',
-      ar: 'بعض النكهات شديدة الحلاوة. ملصق كوريا يذكر كولاجين غير محدد المصدر ومصنعًا مشتركًا مع لحم الخنزير.'
+      en: 'Requires business buyer verification; individual low-volume orders belong on retail/YesStyle affiliate tracks instead.',
+      ja: '法人/事業主バイヤー確認が必要。個人・小口購入はYesStyle等のアフィリエイト向けです。',
+      ar: 'يتطلب التحقق من حساب التاجر؛ الطلبات الفردية الصغيرة الأنسب لها روابط YesStyle.'
     },
     tip: {
-      en: 'Great fit for JP/US office & gym shelves (grain/choco first). Do NOT pitch as halal in GCC without supplier proof.',
-      ja: '日本・米国のジム／オフィス需要に最適。中東向けハラール訴求は公式認証なしで不可。',
-      ar: 'مناسب لليابان وأمريكا؛ لا تسوّقه كحلال في الخليج دون شهادة رسمية.'
+      en: 'Use Silicon2/StyleKorean for Anua, celimax & UNOVE bulk supply — skip buying retail on Coupang with zero margin!',
+      ja: 'Anua・celimax・UNOVEの仕入れはクーパン小売ではなく正規B2B卸を使うことで初めて利益が出ます。',
+      ar: 'اعتمد عليه لتوريد Anua وcelimax وUNOVE بالجملة بدل أسعار التجزئة.'
     }
   },
   {
-    id: 'dujjonku',
+    id: 'umma-b2b',
     num: '#05',
-    cat: 'food',
-    url: 'https://www.qoo10.jp/gmkt.inc/Goods/Goods.aspx?goodscode=1191020391',
-    storeLbl: { en: 'View Live Listing — Qoo10 Japan ↗', ja: '販売ページを見る (Qoo10日本) ↗', ar: 'عرض صفحة البيع (Qoo10 اليابان) ↗' },
-    topBadge: { en: '⚡ 2.16M Posts', ja: '⚡ 216万投稿トレンド', ar: '⚡ 2.16M منشور' },
-    catLabel: { en: 'K-Dessert · Flash Trend', ja: '韓国スイーツ・短期流行', ar: 'حلويات · ترند سريع' },
+    cat: 'beauty',
+    url: 'https://umma.io/blog/umma-faq-everything-you-need-to-know/',
+    storeLbl: { en: 'Open B2B Portal — UMMA Wholesale ↗', ja: 'B2B公式ページを開く (UMMA) ↗', ar: 'فتح بوابة الجملة (UMMA) ↗' },
+    topBadge: { en: '🚀 $500 First Order', ja: '🚀 初回$500・48h出荷', ar: '🚀 أول طلب $500' },
+    catLabel: { en: 'K-Beauty B2B · Fast Small-Batch Wholesale', ja: 'K-ビューティーB2B・小ロット即納', ar: 'جملة K-Beauty · دفعات صغيرة' },
     name: {
-      en: 'Dubai Chewy Cookie (Dujjonku / 두쫀쿠)',
-      ja: 'ドバイもちクッキー (Dujjonku / 두쫀쿠)',
-      ar: 'كوكيز دبي المطاطي (Dujjonku)'
+      en: 'UMMA K-Beauty Wholesale — 180+ Brands & U-Quick 48h Dispatch',
+      ja: 'UMMA K-ビューティー卸 — 180+ブランド・U-Quick 48h発送',
+      ar: 'منصة UMMA للجملة — أكثر من 180 علامة وشحن خلال 48 ساعة'
     },
-    kr: '~₩3,000',
-    gl: '¥3,500',
-    krSub: { en: 'CU convenience store ref', ja: '韓国CUコンビニ参考', ar: 'مرجع متاجر CU بكوريا' },
-    glSub: { en: 'Qoo10 JP #5 ref', ja: 'Qoo10日本5位参考', ar: 'مرجع Qoo10 اليابان #5' },
-    flag: { cls: 'amber', en: 'High Spoilage · Flash Hype', ja: '賞味期限・在庫リスク', ar: 'تلف سريع · فجوة جودة' },
-    mkt: { en: 'JP · US Social', ja: '日・米SNS話題', ar: 'اليابان · السوشيال' },
+    kr: 'MOA $500 First',
+    gl: 'Payoneer OK',
+    krSub: { en: 'Free wholesale signup', ja: '卸アカウント登録無料', ar: 'تسجيل مجاني للتجّار' },
+    glSub: { en: 'U-Quick MOQ 5 units / SKU', ja: 'U-QuickはMOQ 5個〜', ar: 'U-Quick أقل كمية 5 قطع' },
+    flag: { cls: 'amber', en: 'Check Halal per SKU', ja: 'SKU別ハラール要確認', ar: 'تحقق من الحلال لكل منتج' },
+    mkt: { en: '150+ Countries', ja: '150カ国以上', ar: 'أكثر من 150 دولة' },
     warn: {
-      en: 'Mass versions trail $15–20 originals (softer kataifi crunch). Korean dessert fads flipped every 2 months in 2026.',
-      ja: '量産版は本家よりクリーム薄め・食感弱め。韓国スイーツ流行は2ヶ月周期で交代。',
-      ar: 'النسخ التجارية أقل جودة من الأصلية (15–20$)، ودورة الترند تتغيّر كل شهرين تقريبًا.'
+      en: 'Minimum order is $500 first order ($700 re-orders). Import duties are buyer’s responsibility (EXW / DAP terms).',
+      ja: '初回最低$500・再注文$700。関税・輸入税はバイヤー負担（EXW / DAP条件）。',
+      ar: 'الحد الأدنى لأول طلب $500 (و$700 لإعادة الطلب) والرسوم الجمركية على المشتري.'
     },
     tip: {
-      en: 'Skip bulk orders! Test tiny pre-orders or pivot to shelf-stable crunchy snacks. Verify gelatin source per SKU.',
-      ja: '大量仕入れはNG！予約限定の小ロットか長期保存スナックへ展開を推奨。',
-      ar: 'تجنّب الطلبات الضخمة؛ اختبره بحجوزات مسبقة محدودة وتحقّق من مصدر الجيلاتين.'
+      en: 'Easiest bridge for new US/EU/GCC indie shops: mix 5-unit U-Quick testers before placing big brand orders.',
+      ja: '新規海外ショップに最適！まずU-Quick(5個単位)で売れ行きテストしてから拡大できます。',
+      ar: 'أسهل بداية للمتاجر الجديدة عبر اختبار 5 قطع من U-Quick قبل الطلبات الكبيرة.'
     }
   }
 ];
@@ -797,21 +795,21 @@ const I18N = {
     brandName: 'K-Trend Market', brandSub: 'Seoul-to-World Direct Hub',
     searchPh: 'Search K-beauty, snacks, halal checks...', searchBtn: 'Search',
     darkBtn: 'Dark', lightBtn: 'Light', signIn: 'Sign In', joinFree: 'Join Free',
-    catAll: 'All Hits (5)', catSkin: 'K-Skincare', catHair: 'K-Haircare', catFood: 'Snacks & Wellness', catSaved: 'Saved',
-    subnavNote: '✓ Verified Dec 27, 2026 · US · ME · EU · JP',
-    heroBadge: '● ISSUE #01 · SEOUL-VERIFIED TRENDS',
-    heroTitle: 'Shop & Source Korea’s Real Hits — Before They Go Mainstream.',
-    heroSub: 'Connect directly with what’s actually selling in Seoul today. Compare Korea retail vs global prices, read honest buyer warnings & halal flags, and request sourcing quotes with zero inventory.',
-    ctaShop: 'Browse 5 Verified Hits →', ctaJoin: 'Create Free Buyer Account',
-    k1: 'KR top hair SKUs not yet on global charts', k2: 'UK hair-ampoule YoY demand surge',
-    k3: 'US Korean protein pouch YoY growth', k4: '2026 social posts on Dujjonku cookie',
-    tr1t: 'Real Seoul Prices', tr1d: 'Checked vs Olive Young KR & CU',
-    tr2t: 'Honest Bad Reviews', tr2d: 'Side effects & flop risks included',
-    tr3t: 'Halal & EU Check', tr3d: 'DNA, pork line & retinal flags',
-    tr4t: 'Wholesale Bridge', tr4d: 'Quotes for US · GCC · EU · JP',
-    gridTitle: 'Trending Korean Products — Issue #01',
-    gridSub: 'Spec-card view (no AI product photos) · Official links verified Dec 27, 2026 · FX est. ₩1,320/USD · ₩820/100 JPY',
-    krLbl: 'Korea Retail', glLbl: 'Global / JP Ref', warnLbl: 'Honest check:', tipLbl: 'Buyer tip:',
+    catAll: 'All Hits (5)', catKitchen: 'K-Kitchenware B2B', catBeauty: 'K-Beauty B2B', catSaved: 'Saved',
+    subnavNote: '✓ Issue #02 · Dec 27, 2026 · US · UAE · EU · JP',
+    heroBadge: '● ISSUE #02 · B2B EXPORT HUB (NO AI PHOTOS)',
+    heroTitle: 'Source Korea’s Real B2B Export Winners — Direct From Official Portals.',
+    heroSub: 'Skip low-margin convenience-store snacks. Connect directly with verified Korean B2B wholesale platforms (GobizKOREA, BuyKOREA, StyleKorean Wholesale, UMMA) — complete with 2026 US tariff & halal flags.',
+    ctaShop: 'Browse 5 B2B Winners →', ctaJoin: 'Create Free Buyer Account',
+    k1: 'KR kitchenware online export YoY (2025)', k2: 'Avg $/kg online vs $7.40 offline freight',
+    k3: 'Silicon2 Q1 2026 revenue from B2B export', k4: 'US steel tariff alert on stainless pans',
+    tr1t: 'Real B2B Portals', tr1d: 'GobizKOREA · BuyKOREA · Silicon2',
+    tr2t: '2026 Tariff Flags', tr2d: 'US 50% steel tariff warnings',
+    tr3t: 'Halal & Safety', tr3d: 'PFAS-free · FDA/LFGB · SKU checks',
+    tr4t: 'Zero Inventory', tr4d: 'Direct quotes US · UAE · EU · JP',
+    gridTitle: 'B2B Export Winners — Issue #02 (3 Kitchen + 2 K-Beauty)',
+    gridSub: 'No AI product photos · Official B2B portals verified Dec 27, 2026 · Sources: KOSME SI-05 & Silicon2 Q1 2026 filing',
+    krLbl: 'MOQ / Scale', glLbl: 'Key Edge', warnLbl: 'Honest check:', tipLbl: 'Buyer tip:',
     quoteBtn: 'Request Sourcing Quote', saveBtn: 'Save', savedBtn: 'Saved',
     emptyTxt: 'No matching products found. Try another keyword or switch category!',
     plansTitle: 'Partner & Membership Plans',
@@ -833,21 +831,21 @@ const I18N = {
     brandName: 'K-Trend Market', brandSub: 'ソウル発・世界向け韓国トレンド直結ハブ',
     searchPh: '韓国コスメ・食品・ハラール確認を検索...', searchBtn: '検索',
     darkBtn: 'ダーク', lightBtn: 'ライト', signIn: 'ログイン', joinFree: '無料登録',
-    catAll: 'すべて (5)', catSkin: 'スキンケア', catHair: 'ヘアケア', catFood: '食品・スイーツ', catSaved: '保存済',
-    subnavNote: '✓ 2026年12月27日確認 · 米・中東・欧・日',
-    heroBadge: '● 創刊号 #01 · ソウル現地検証トレンド',
-    heroTitle: '本当に売れる韓国ヒット商品を、在庫ゼロ・誇張なしで発掘。',
-    heroSub: 'ソウルで今まさに売れている商品を世界へ直結。韓国実売価格と海外価格差・実際の酷評レビュー・ハラール注意点まで見やすく比較できます。',
-    ctaShop: '検証済み5商品を見る →', ctaJoin: '無料バイヤー登録',
-    k1: '海外未掲載の韓国ヘアTOP30', k2: '英国ヘアアンプル前年比成長',
-    k3: '米国・韓国プロテイン前年比', k4: '2026年ドバイもちクッキー投稿数',
-    tr1t: 'ソウル実売価格', tr1d: 'Olive Young韓国・CUを確認',
-    tr2t: '酷評も正直公開', tr2d: '刺激・失敗リスクを事前回避',
-    tr3t: 'ハラール・EU規制', tr3d: '動物由来DNA・豚ライン確認',
-    tr4t: '仕入れ相談ブリッジ', tr4d: '日・米・欧・中東向け見積もり',
-    gridTitle: '今注目の韓国トレンド商品 — 第1号',
-    gridSub: 'AI商品画像なし・スペックカード版 · 公式リンク確認: 2026-12-27 · 参考為替 ₩1,320/USD · ₩820/100円',
-    krLbl: '韓国実売', glLbl: '海外/日本参考', warnLbl: '要注意ポイント:', tipLbl: '仕入れのコツ:',
+    catAll: 'すべて (5)', catKitchen: 'キッチンB2B', catBeauty: 'コスメB2B', catSaved: '保存済',
+    subnavNote: '✓ 第2号 · 2026年12月27日 · 米・UAE・欧・日',
+    heroBadge: '● 第2号 #02 · 正規B2B輸出ハブ (AI画像なし)',
+    heroTitle: '本当に利益が残る韓国B2B輸出ヒット商品を、公式ルートから直結。',
+    heroSub: '低利益なコンビニ単品は除外。韓国政府系・上場企業の正規B2B卸（GobizKOREA・BuyKOREA・StyleKorean・UMMA）を、2026年関税・ハラール確認付きで厳選。',
+    ctaShop: 'B2B厳選5件を見る →', ctaJoin: '無料バイヤー登録',
+    k1: '韓国キッチン用品オンライン輸出前年比', k2: 'オンライン平均$/kg (コンテナ$7.40)',
+    k3: 'Silicon2 2026 Q1 B2B売上比率', k4: '米国ステンレス調理器具の鉄鋼関税注意',
+    tr1t: '正規B2B卸直結', tr1d: 'GobizKOREA・BuyKOREA・Silicon2',
+    tr2t: '2026年関税警告', tr2d: '米国鉄鋼50%関税リスクを明記',
+    tr3t: '安全・ハラール', tr3d: 'PFASフリー・FDA/LFGB確認',
+    tr4t: '在庫リスクゼロ', tr4d: '米・UAE・欧・日向け見積橋渡し',
+    gridTitle: 'B2B輸出ヒット厳選 — 第2号 (キッチン3＋コスメ2)',
+    gridSub: 'AI商品画像なし · 公式B2Bポータル確認: 2026-12-27 · 出典: 中小企業振興公団SI-05 / Silicon2決算',
+    krLbl: 'MOQ / 規模', glLbl: '主な強み', warnLbl: '要注意ポイント:', tipLbl: '仕入れのコツ:',
     quoteBtn: '仕入れ・仲介を相談', saveBtn: '保存', savedBtn: '保存済',
     emptyTxt: '条件に一致する商品がありません。別のキーワードでお試しください。',
     plansTitle: '会員・パートナー向けプラン',
@@ -869,21 +867,21 @@ const I18N = {
     brandName: 'K-Trend Market', brandSub: 'من سيول إلى العالم · منصة الترند الكوري',
     searchPh: 'ابحث عن منتجات العناية أو السناك أو الحلال...', searchBtn: 'بحث',
     darkBtn: 'داكن', lightBtn: 'فاتح', signIn: 'دخول', joinFree: 'حساب مجاني',
-    catAll: 'الكل (5)', catSkin: 'العناية بالبشرة', catHair: 'العناية بالشعر', catFood: 'أطعمة وسناك', catSaved: 'المحفوظات',
-    subnavNote: '✓ موثّق في 27 ديسمبر 2026 · أمريكا · الخليج · أوروبا · اليابان',
-    heroBadge: '● العدد #01 · منتجات رائجة وموثّقة من سيول',
-    heroTitle: 'تسوّق واستورد أنجح المنتجات الكورية — قبل انتشارها عالميًا.',
-    heroSub: 'اربط متجرك مباشرة بأكثر المنتجات مبيعًا في سيول. قارن أسعار كوريا بالعالم، اقرأ الشكاوى وتنبيهات الحلال بصراحة، واطلب عرض توريد بدون مخزون.',
-    ctaShop: 'تصفّح 5 منتجات موثّقة ←', ctaJoin: 'إنشاء حساب مجاني',
-    k1: 'منتجات شعر بكوريا غير متوفرة عالميًا', k2: 'نمو طلب أمبولات الشعر ببريطانيا',
-    k3: 'نمو البروتين الكوري بأمريكا سنويًا', k4: 'منشورات كوكيز دبي المطاطي 2026',
-    tr1t: 'أسعار سيول الفعلية', tr1d: 'مقارنة مع Olive Young و CU',
-    tr2t: 'شفافية العيوب', tr2d: 'نعرض الشكاوى ومخاطر الترجيع',
-    tr3t: 'فحص الحلال وأوروبا', tr3d: 'DNA حيواني وخطوط الإنتاج',
-    tr4t: 'جسر التوريد', tr4d: 'عروض للخليج وأمريكا وأوروبا واليابان',
-    gridTitle: 'أبرز المنتجات الكورية الرائجة — العدد #01',
-    gridSub: 'عرض مواصفات بدون صور AI · روابط المتاجر الرسمية موثّقة 27-12-2026 · ₩1,320 للدولار',
-    krLbl: 'سعر كوريا', glLbl: 'المرجع العالمي', warnLbl: 'تنبيه صريح:', tipLbl: 'نصيحة للتاجر:',
+    catAll: 'الكل (5)', catKitchen: 'أدوات مطبخ B2B', catBeauty: 'جمال كوري B2B', catSaved: 'المحفوظات',
+    subnavNote: '✓ العدد #02 · 27 ديسمبر 2026 · أمريكا · الإمارات · أوروبا · اليابان',
+    heroBadge: '● العدد #02 · بوابة التصدير B2B (بدون صور AI)',
+    heroTitle: 'استورد أنجح منتجات التصدير الكورية مباشرةً من المنصّات الرسمية.',
+    heroSub: 'تجاوز منتجات المتاجر الصغيرة منخفضة الهامش. اربط متجرك ببوابات الجملة الكورية الرسمية (GobizKOREA · BuyKOREA · StyleKorean · UMMA) مع تنبيهات رسوم 2026.',
+    ctaShop: 'تصفّح 5 فرص B2B ←', ctaJoin: 'إنشاء حساب مجاني',
+    k1: 'نمو صادرات المطبخ الكوري أونلاين', k2: 'متوسط السعر/كجم مقابل $7.40 بحرًا',
+    k3: 'نسبة مبيعات Silicon2 بالجملة (Q1)', k4: 'تحذير رسوم الصلب الأمريكية على الستانلس',
+    tr1t: 'بوابات B2B رسمية', tr1d: 'GobizKOREA · BuyKOREA · Silicon2',
+    tr2t: 'تنبيهات الجمارك', tr2d: 'رسوم الصلب 50% في أمريكا',
+    tr3t: 'الأمان والحلال', tr3d: 'خالٍ من PFAS وشهادات FDA/LFGB',
+    tr4t: 'بدون مخزون', tr4d: 'عروض لأمريكا والإمارات وأوروبا واليابان',
+    gridTitle: 'أقوى منتجات التصدير B2B — العدد #02 (3 مطبخ + 2 جمال)',
+    gridSub: 'بدون صور AI · بوابات رسمية موثّقة 27-12-2026 · المصادر: KOSME SI-05 وتقرير Silicon2',
+    krLbl: 'الحد الأدنى / الحجم', glLbl: 'أهم ميزة', warnLbl: 'تنبيه صريح:', tipLbl: 'نصيحة للتاجر:',
     quoteBtn: 'اطلب عرض توريد', saveBtn: 'حفظ', savedBtn: 'محفوظ',
     emptyTxt: 'لا توجد منتجات مطابقة. جرّب كلمة بحث أخرى أو غيّر التصنيف.',
     plansTitle: 'خطط العضوية والشراكة',
