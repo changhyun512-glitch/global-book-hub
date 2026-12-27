@@ -1,0 +1,62 @@
+/* Chef K · Global Book Hub — Arabic (/ar/) pages. RTL overrides + embedded Arabic fonts (no external requests). */
+@font-face { font-family: "CairoAr"; src: url("../assets/fonts/Cairo-Regular.ttf"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "CairoAr"; src: url("../assets/fonts/Cairo-Bold.ttf"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "CairoAr"; src: url("../assets/fonts/Cairo-ExtraBold.ttf"); font-weight: 800; font-display: swap; }
+@font-face { font-family: "AmiriAr"; src: url("../assets/fonts/Amiri-Regular.ttf"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "AmiriAr"; src: url("../assets/fonts/Amiri-Bold.ttf"); font-weight: 700; font-display: swap; }
+
+html[dir="rtl"] body { font-family: "CairoAr", system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif; font-size: 1.01rem; line-height: 1.85; }
+html[dir="rtl"] h1, html[dir="rtl"] h2, html[dir="rtl"] h3, html[dir="rtl"] h4 { font-family: "CairoAr", system-ui, sans-serif; letter-spacing: 0; line-height: 1.4; }
+html[dir="rtl"] h1 { font-size: clamp(1.85rem, 4vw, 2.9rem); font-weight: 800; }
+html[dir="rtl"] h2 { font-size: clamp(1.45rem, 2.7vw, 2.05rem); font-weight: 800; }
+html[dir="rtl"] h3 { font-size: clamp(1.15rem, 2vw, 1.4rem); font-weight: 700; }
+html[dir="rtl"] .brand-text strong { font-family: "CairoAr", sans-serif; font-weight: 800; }
+html[dir="rtl"] .brand-text small { letter-spacing: 0; }
+html[dir="rtl"] .eyebrow { letter-spacing: 0; font-weight: 700; font-size: .82rem; }
+html[dir="rtl"] .lede, html[dir="rtl"] .book > div > p, html[dir="rtl"] .guide-body p, html[dir="rtl"] .ar-prose p, html[dir="rtl"] .faq dd, html[dir="rtl"] .card p {
+  font-family: "AmiriAr", "CairoAr", serif; font-size: 1.12em; line-height: 1.95;
+}
+html[dir="rtl"] .btn { font-family: "CairoAr", sans-serif; font-weight: 700; }
+html[dir="rtl"] .book-cover figcaption, html[dir="rtl"] .preview-shot figcaption { font-family: "CairoAr", sans-serif; }
+html[dir="rtl"] .bp { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] .site-nav a { font-weight: 700; }
+html[dir="rtl"] ul.check-list { padding-right: 1.2em; padding-left: 0; }
+html[dir="rtl"] ul.check-list li::marker { color: var(--gold); }
+html[dir="rtl"] .price { font-family: "CairoAr", sans-serif; direction: ltr; unicode-bidi: isolate; display: inline-block; }
+
+/* Arabic catalog cards */
+.ar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.ar-item { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 8px; }
+.ar-item img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 10px; }
+.ar-item h3 { margin: 4px 0 0; }
+.ar-item p { margin: 0; color: var(--muted); font-size: .96rem; }
+.ar-item .ar-meta { font-size: .85rem; color: var(--muted); }
+.ar-item .ar-foot { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding-top: 6px; }
+.ar-item .pill { display: inline-block; font-size: .78rem; font-weight: 700; padding: 3px 10px; border-radius: 999px; background: var(--green-3); color: var(--green); }
+.ar-item .pill.soon { background: var(--gold-soft); color: #5a4210; }
+.ar-item .pill.ar { background: #e7eef7; color: #1d3f66; }
+.ar-note { background: var(--gold-soft); border: 1px solid #e3cf9f; border-radius: var(--radius-sm); padding: 12px 16px; font-size: .95rem; color: #4a3710; }
+.ar-prose { max-width: 820px; }
+.ar-prose p { margin-bottom: 1em; }
+.ar-prose ul, .ar-prose ol { padding-right: 1.3em; padding-left: 0; }
+.ar-table { width: 100%; border-collapse: collapse; margin: 1em 0; font-size: .95rem; }
+.ar-table th, .ar-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: right; vertical-align: top; }
+.ar-table th { background: var(--green); color: #fff8e8; font-family: "CairoAr", sans-serif; }
+.ar-table tr:nth-child(even) td { background: var(--paper); }
+.ar-recipe { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; margin: 22px 0; box-shadow: var(--shadow-sm); }
+.ar-recipe h3 { margin-top: 0; }
+.ar-recipe .ing { margin: 0 0 .8em; }
+.ar-recipe ol { padding-right: 1.3em; }
+.ar-faq details { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 10px 16px; margin-bottom: 10px; }
+.ar-faq summary { font-family: "CairoAr", sans-serif; font-weight: 700; cursor: pointer; color: var(--green); }
+.ar-faq details p { margin: 8px 0 2px; }
+.ar-kbd { direction: ltr; unicode-bidi: isolate; display: inline-block; font-family: "CairoAr", sans-serif; }
+.ck-lang-link { text-decoration: none; }
+
+@media (max-width: 960px) {
+  .ar-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 680px) {
+  .ar-grid { grid-template-columns: 1fr; }
+  .ar-item { padding: 14px; }
+}

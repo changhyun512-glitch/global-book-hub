@@ -55,3 +55,10 @@ Prices are in USD. Payhip is the only checkout. Four items are on sale now: Vol.
 
 - [Home page — full catalog](https://changhyun512-glitch.github.io/global-book-hub/)
 - [Sitemap](https://changhyun512-glitch.github.io/global-book-hub/sitemap.xml)
+
+## Arabic edition (العربية) — static RTL pages
+
+- [Arabic catalog — Global Book Hub /ar/](https://changhyun512-glitch.github.io/global-book-hub/ar/): Arabic-language landing page for readers in Saudi Arabia, the UAE, Qatar, Kuwait, Oman, Bahrain, Jordan and Egypt. Introduces the Arabic edition of Vol. 3 (The Halal Festival Zero-Waste Kitchen — Arabic, 26-page A4 PDF + RTL EPUB, $4.99, coming soon on Payhip) and guides buyers to the four live Payhip listings (Vol. 1, Vol. 2, the Vol. 1 + Vol. 2 bundle and Little Lanterns of Asia Book 1). Everything not yet on Payhip is marked "قريبًا (Coming Soon)" — there are no fake checkout links.
+- [Halal Festival Kitchen — Arabic guide (رمضان · العيد · ديوالي)](https://changhyun512-glitch.github.io/global-book-hub/ar/halal-festival-kitchen.html): Arabic long-tail SEO guide with the halal kitchen in seven rules, the 10 Ramadan essentials, two complete free recipes (Harira R01, Coconut Ladoo R17), the tentative 2027 festival dates (Ramadan 8 Feb–8 Mar, Eid al-Fitr 9 Mar, Eid al-Adha 16–17 May, Diwali 29 Oct 2027 — expected dates, confirm locally) and Book/FAQPage JSON-LD in Arabic.
+- [Korean kids' bedtime stories — Arabic intro](https://changhyun512-glitch.github.io/global-book-hub/ar/korean-kids-stories.html): Arabic introduction to the Little Lanterns of Asia picture-book series for parents in the Gulf (ages 4–8); Book 1 is live on Payhip ($4.99), Books 2–4 and the 4-book bundle are coming soon. The books themselves are in English.
+- Language switcher: every page carries a lightweight, tracking-free 🌐 dropdown (assets/i18n.js + assets/i18n.json) with 14 languages — en, ar, es, ko, ja, zh-CN, zh-TW, fr, de, pt, hi, id, tr, ru. English and Arabic use static pages (hreflang en ↔ ar); the other 12 languages translate the interface in place without redirects. Bots and direct links always get the static page.
