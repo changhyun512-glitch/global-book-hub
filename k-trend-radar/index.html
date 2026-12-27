@@ -428,13 +428,44 @@
   }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+  .concepts-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 30px;
+  }
+  .concept-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    overflow: hidden; display: flex; flex-direction: column;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); transition: transform 0.16s ease, box-shadow 0.16s ease;
+  }
+  .concept-card:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08); }
+  .concept-media { position: relative; aspect-ratio: 2 / 3; max-height: 310px; overflow: hidden; background: var(--surface-2); }
+  .concept-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .concept-badge {
+    position: absolute; top: 10px; left: 10px; padding: 4px 9px; border-radius: 999px;
+    background: rgba(17, 24, 39, 0.78); color: #fff; font-size: 10.5px; font-weight: 700;
+    letter-spacing: 0.02em; backdrop-filter: blur(4px);
+  }
+  [dir="rtl"] .concept-badge { left: auto; right: 10px; }
+  .concept-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  .concept-kicker { font-size: 11px; font-weight: 800; color: var(--brand); text-transform: uppercase; letter-spacing: 0.04em; }
+  .concept-title { font-size: 15.5px; font-weight: 800; line-height: 1.25; }
+  .concept-desc { font-size: 12.5px; color: var(--muted); line-height: 1.45; flex: 1; }
+  .cross-hub {
+    margin: 30px 0 18px; padding: 20px 24px; border-radius: 18px;
+    background: var(--surface); border: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+  }
+  .cross-hub h3 { margin: 0 0 4px; font-size: 17px; }
+  .cross-hub p { margin: 0; font-size: 13px; color: var(--muted); max-width: 620px; }
+
   @media (max-width: 980px) {
     .hero { grid-template-columns: 1fr; }
     .trust-strip { grid-template-columns: 1fr 1fr; }
     .plans { grid-template-columns: 1fr 1fr; }
+    .concepts-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 600px) {
-    .trust-strip, .plans { grid-template-columns: 1fr; }
+    .trust-strip, .plans, .concepts-grid { grid-template-columns: 1fr; }
     .product-grid { grid-template-columns: 1fr; }
     .utils { width: 100%; justify-content: space-between; }
     .hero { padding: 20px; }
@@ -541,6 +572,61 @@
   <div class="product-grid" id="productGrid"></div>
   <div class="empty-state" id="emptyState" data-i18n="emptyTxt">No matching products found. Try another keyword or switch category!</div>
 
+  <!-- Under-$3 K-Kitchen Concept Preview (Clearly labeled Unbranded AI Visuals) -->
+  <div class="section-head" id="concepts" style="margin-top:38px;">
+    <div>
+      <h2 class="section-title" data-i18n="conceptTitle">Trending Under-$3 K-Kitchen Concepts (Demand Test)</h2>
+      <div class="section-sub" data-i18n="conceptSub">Unbranded AI concept illustrations — zero third-party logos · Matched to GobizKOREA / BuyKOREA B2B equivalents</div>
+    </div>
+  </div>
+  <div class="concepts-grid">
+    <article class="concept-card">
+      <div class="concept-media">
+        <img src="assets/concept-tongs.jpg" alt="Unbranded sage green elevated silicone cooking tongs concept visual" loading="lazy" width="600" height="900">
+        <span class="concept-badge" data-i18n="aiBadge">AI Concept · Unbranded</span>
+      </div>
+      <div class="concept-body">
+        <div class="concept-kicker" data-i18n="c1k">~$1.50 KR Retail Trend</div>
+        <div class="concept-title" data-i18n="c1t">No-Touch Silicone Cooking Tongs</div>
+        <div class="concept-desc" data-i18n="c1d">Built-in stand keeps messy tips elevated off the countertop. Ultra-lightweight silicone ideal for air-freight bundles.</div>
+        <a class="btn btn-light" href="mailto:changhyun512@gmail.com?subject=B2B%20Match%20-%20Elevated%20Silicone%20Tongs" data-i18n="cBtn">Request B2B Match</a>
+      </div>
+    </article>
+    <article class="concept-card">
+      <div class="concept-media">
+        <img src="assets/concept-mealprep.jpg" alt="Unbranded collapsible silicone meal-prep containers concept visual" loading="lazy" width="600" height="900">
+        <span class="concept-badge" data-i18n="aiBadge">AI Concept · Unbranded</span>
+      </div>
+      <div class="concept-body">
+        <div class="concept-kicker" data-i18n="c2k">~$2.20 KR Retail Trend</div>
+        <div class="concept-title" data-i18n="c2t">3-Fold Collapsible Meal-Prep Box</div>
+        <div class="concept-desc" data-i18n="c2d">Folds flat into small drawers and expands for microwave use with a built-in steam vent lid. High impulse appeal.</div>
+        <a class="btn btn-light" href="mailto:changhyun512@gmail.com?subject=B2B%20Match%20-%20Collapsible%20Silicone%20Container" data-i18n="cBtn">Request B2B Match</a>
+      </div>
+    </article>
+    <article class="concept-card">
+      <div class="concept-media">
+        <img src="assets/concept-airfryer.jpg" alt="Unbranded foldable round silicone air-fryer basket liner concept visual" loading="lazy" width="600" height="900">
+        <span class="concept-badge" data-i18n="aiBadge">AI Concept · Unbranded</span>
+      </div>
+      <div class="concept-body">
+        <div class="concept-kicker" data-i18n="c3k">~$1.50 KR Retail Trend</div>
+        <div class="concept-title" data-i18n="c3t">Foldable Silicone Air-Fryer Liner</div>
+        <div class="concept-desc" data-i18n="c3d">Ridged oil-drain base with twin side handles. Reusable swap for disposable paper liners, lightweight &amp; unbreakable.</div>
+        <a class="btn btn-light" href="mailto:changhyun512@gmail.com?subject=B2B%20Match%20-%20Silicone%20Air-Fryer%20Liner" data-i18n="cBtn">Request B2B Match</a>
+      </div>
+    </article>
+  </div>
+
+  <!-- Cross-link to Chef K 25 Live eBooks Hub -->
+  <div class="cross-hub">
+    <div>
+      <h3 data-i18n="hubTitle">📚 Explore Chef K's 25 Live eBooks &amp; Planners</h3>
+      <p data-i18n="hubDesc">Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books &amp; Coloring Books in English &amp; Arabic — instant downloads on Payhip ($4.99–$8.99).</p>
+    </div>
+    <a class="btn btn-primary" href="../" data-i18n="hubBtn">Visit Digital Library ↗</a>
+  </div>
+
   <!-- Plans -->
   <div class="section-head" style="margin-top:38px;">
     <div>
@@ -582,7 +668,7 @@
 
   <!-- Transparency Notice -->
   <div class="notice" data-i18n="notice">
-    <strong>Transparency &amp; Image Policy:</strong> Zero AI-generated product photos are displayed on this page. Each card links directly to a verified official B2B wholesale portal (GobizKOREA, BuyKOREA, Silicon2/StyleKorean Wholesale, UMMA). Export metrics and 2026 US tariff alerts were verified on December 27, 2026 from KOSME GobizKOREA report SI-05 (Sep 2026), UN Comtrade, and Silicon2 Q1 2026 filing. Confirm MOQ, HS tariff codes, FDA/LFGB, EU CPNP, and halal certificates directly with each supplier.
+    <strong>Transparency &amp; Image Policy:</strong> Official B2B export cards above use zero AI product images and link directly to verified wholesale portals (GobizKOREA, BuyKOREA, Silicon2/StyleKorean Wholesale, UMMA). The separate Concept Preview section displays clearly labeled, unbranded AI illustrations to test overseas interest before matching real OEM/B2B suppliers — no brand logos or retail packaging are replicated. Export metrics and 2026 US tariff alerts were verified Dec 27, 2026 (KOSME SI-05, UN Comtrade, Silicon2 Q1 2026). Confirm MOQ, HS codes, FDA/LFGB, EU CPNP, and halal certificates directly with each supplier.
   </div>
 
   <footer>
@@ -820,7 +906,17 @@ const I18N = {
     p1l: ['✓ 4 weekly Japanese briefs / mo', '✓ Qoo10 JP vs Seoul price gaps', '✓ Ready-to-use shelf POP notes'],
     p2l: ['✓ 4 weekly EN briefs (US/EU/UK)', '✓ Unexported gap SKU radar', '✓ US FDA OTC / EU CPNP flags'],
     p3l: ['✓ 4 weekly AR + EN bilingual briefs', '✓ Animal DNA / alcohol / pork line check', '✓ Halal-friendly swap picks'],
-    notice: '<strong>Transparency &amp; Image Policy:</strong> Zero AI-generated product photos are displayed on this page. Each card links directly to a verified official B2B wholesale portal (GobizKOREA, BuyKOREA, Silicon2/StyleKorean Wholesale, UMMA). Export metrics and 2026 US tariff alerts were verified on December 27, 2026 from KOSME GobizKOREA report SI-05 (Sep 2026), UN Comtrade, and Silicon2 Q1 2026 filing. Confirm MOQ, HS tariff codes, FDA/LFGB, EU CPNP, and halal certificates directly with each supplier.',
+    notice: '<strong>Transparency &amp; Image Policy:</strong> Official B2B export cards above use zero AI product images and link directly to verified wholesale portals (GobizKOREA, BuyKOREA, Silicon2/StyleKorean Wholesale, UMMA). The separate Concept Preview section displays clearly labeled, unbranded AI illustrations to test overseas interest before matching real OEM/B2B suppliers — no brand logos or retail packaging are replicated. Export metrics and 2026 US tariff alerts were verified Dec 27, 2026 (KOSME SI-05, UN Comtrade, Silicon2 Q1 2026). Confirm MOQ, HS codes, FDA/LFGB, EU CPNP, and halal certificates directly with each supplier.',
+    conceptTitle: 'Trending Under-$3 K-Kitchen Concepts (Demand Test)',
+    conceptSub: 'Unbranded AI concept illustrations — zero third-party logos · Matched to GobizKOREA / BuyKOREA B2B equivalents',
+    aiBadge: 'AI Concept · Unbranded',
+    c1k: '~$1.50 KR Retail Trend', c1t: 'No-Touch Silicone Cooking Tongs', c1d: 'Built-in stand keeps messy tips elevated off the countertop. Ultra-lightweight silicone ideal for air-freight bundles.',
+    c2k: '~$2.20 KR Retail Trend', c2t: '3-Fold Collapsible Meal-Prep Box', c2d: 'Folds flat into small drawers and expands for microwave use with a built-in steam vent lid. High impulse appeal.',
+    c3k: '~$1.50 KR Retail Trend', c3t: 'Foldable Silicone Air-Fryer Liner', c3d: 'Ridged oil-drain base with twin side handles. Reusable swap for disposable paper liners, lightweight & unbreakable.',
+    cBtn: 'Request B2B Match',
+    hubTitle: '📚 Explore Chef K\'s 25 Live eBooks & Planners',
+    hubDesc: 'Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books & Coloring Books in English & Arabic — instant downloads on Payhip ($4.99–$8.99).',
+    hubBtn: 'Visit Digital Library ↗',
     mTitleSign: 'Welcome Back', mTitleJoin: 'Create Free Account',
     mSub: 'Save trending Korean products & request wholesale quotes.',
     createAcc: 'Create Account', lblName: 'Full Name / Store Name', lblEmail: 'Email Address', lblPass: 'Password', lblRegion: 'Target Market / Role',
@@ -856,7 +952,17 @@ const I18N = {
     p1l: ['✓ 毎週1回・月4通の日本語速報', '✓ Qoo10日本 vs ソウル価格差', '✓ 売場POP用の注意点コピー'],
     p2l: ['✓ 英語レポート月4通(米/欧/英)', '✓ 未輸出ギャップ商品の抽出', '✓ 米国OTC / EU CPNP規制確認'],
     p3l: ['✓ アラビア語+英語 月4通', '✓ 動物由来・アルコール・豚ライン確認', '✓ ハラール対応代替品の提案'],
-    notice: '<strong>透明性・画像ポリシー：</strong>当ページではAI生成の商品画像は一切使用していません。各カードは公式B2B卸ポータル（GobizKOREA・BuyKOREA・Silicon2/StyleKorean・UMMA）へ直接リンクしています。輸出統計・米国関税情報は2026年12月27日確認（中小企業振興公団SI-05 / UN Comtrade / Silicon2 Q1決算）。MOQ・HSコード・FDA/LFGB・ハラール認証は各サプライヤーへ直接ご確認ください。',
+    notice: '<strong>透明性・画像ポリシー：</strong>上段の公式B2B輸出カードではAI商品画像を一切使用していません。下段のコンセプト枠は需要テスト用の無ブランドAIイメージであり（他社ロゴ・パッケージ複製なし）、明記のうえGobizKOREA・BuyKOREAの正規B2B同等品と照合します。輸出統計・米国関税情報は2026年12月27日確認。',
+    conceptTitle: '韓国300円以下キッチン雑貨コンセプト（需要テスト）',
+    conceptSub: '無ブランドAIコンセプト画像（他社ロゴなし） · GobizKOREA / BuyKOREA 正規B2B同等品と照合',
+    aiBadge: 'AIコンセプト · 無ブランド',
+    c1k: '韓国参考価格 約200円', c1t: '先端が浮くシリコントング', c1d: '一体型スタンドで先端が調理台に触れず衛生的。超軽量で航空便セットに最適。',
+    c2k: '韓国参考価格 約300円', c2t: '3段折りたたみ保存容器', c2d: '使わない時は薄く収納、電子レンジ用スチーム穴付きで省スペース人気。',
+    c3k: '韓国参考価格 約200円', c3t: '折りたたみシリコン・エアフライヤー敷き', c3d: '油落ち溝・両取っ手付き。使い捨て紙の代替として繰り返し洗浄可能。',
+    cBtn: 'B2B同等品を相談',
+    hubTitle: '📚 Chef K 電子書籍・プランナー全25冊',
+    hubDesc: 'ゼロウェイスト料理本・2027年プランナー・絵本・塗り絵（英語・アラビア語対応）— Payhipで即時ダウンロード ($4.99〜$8.99)。',
+    hubBtn: '電子書籍ストアを見る ↗',
     mTitleSign: 'おかえりなさい', mTitleJoin: '無料アカウント作成',
     mSub: '注目商品を保存して、仕入れ相談をスムーズに進められます。',
     createAcc: '新規登録', lblName: 'お名前 / 店舗名', lblEmail: 'メールアドレス', lblPass: 'パスワード', lblRegion: '対象市場 / 用途',
@@ -892,7 +998,17 @@ const I18N = {
     p1l: ['✓ 4 نشرات يابانية شهريًا', '✓ مقارنة أسعار Qoo10 وسيول', '✓ نصوص جاهزة للرفوف'],
     p2l: ['✓ 4 نشرات إنجليزية شهريًا', '✓ رصد المنتجات غير المصدّرة', '✓ تنبيهات FDA و EU CPNP'],
     p3l: ['✓ 4 نشرات عربي + إنجليزي', '✓ فحص المشتقات الحيوانية والكحول', '✓ بدائل صديقة للحلال'],
-    notice: '<strong>سياسة الشفافية والصور:</strong> لا نستخدم أي صور منتجات مولّدة بالذكاء الاصطناعي في هذه الصفحة. يرتبط كل منتج مباشرةً ببوابة جملة رسمية موثّقة (GobizKOREA · BuyKOREA · Silicon2/StyleKorean · UMMA). تم التحقق من بيانات التصدير ورسوم 2026 بتاريخ 27 ديسمبر 2026 من تقرير KOSME SI-05 وإفصاح Silicon2. يُرجى التأكد من الكميات والشهادات مباشرةً مع المورّد.',
+    notice: '<strong>سياسة الشفافية والصور:</strong> بطاقات التصدير الرسمية B2B أعلاه لا تستخدم أي صور منتجات بالذكاء الاصطناعي. أما قسم المفاهيم المنفصل فيعرض رسومًا توضيحية غير حاملة لأي علامة تجارية لقياس الطلب قبل مطابقة مورّدي B2B رسميين (GobizKOREA · BuyKOREA). تم التحقق من بيانات 2026 بتاريخ 27 ديسمبر 2026.',
+    conceptTitle: 'مفاهيم أدوات مطبخ كورية بأقل من 3$ (اختبار طلب)',
+    conceptSub: 'رسوم AI بدون علامات تجارية · تُطابق مع بدائل B2B رسمية في GobizKOREA و BuyKOREA',
+    aiBadge: 'تصوّر AI · بدون علامة',
+    c1k: 'سعر كوريا التقريبي ~1.5$', c1t: 'ملقط سيليكون بقاعدة مرتفعة', c1d: 'قاعدة مدمجة تُبقي الطرف بعيدًا عن السطح. خفيف جدًا ومناسب للشحن الجوي.',
+    c2k: 'سعر كوريا التقريبي ~2.2$', c2t: 'حافظة طعام سيليكون قابلة للطي', c2d: 'تُطوى بشكل مسطح للتخزين وتفتح للميكروويف مع فتحة بخار مدمجة.',
+    c3k: 'سعر كوريا التقريبي ~1.5$', c3t: 'بطانة قلاية هوائية سيليكون قابلة للطي', c3d: 'قاعدة مضلعة لتصفية الزيت مع مقابض جانبية — بديل قابل لإعادة الاستخدام.',
+    cBtn: 'اطلب مطابقة B2B',
+    hubTitle: '📚 مكتبة Chef K الرقمية (25 كتابًا)',
+    hubDesc: 'كتب الطبخ بدون هدر، مخطط 2027، قصص الأطفال وكتب التلوين بالإنجليزية والعربية عبر Payhip ($4.99–$8.99).',
+    hubBtn: 'تصفح المكتبة الرقمية ↗',
     mTitleSign: 'مرحبًا بعودتك', mTitleJoin: 'إنشاء حساب مجاني',
     mSub: 'احفظ المنتجات الكورية الرائجة واطلب عروض التوريد بسهولة.',
     createAcc: 'حساب جديد', lblName: 'الاسم / اسم المتجر', lblEmail: 'البريد الإلكتروني', lblPass: 'كلمة المرور', lblRegion: 'السوق المستهدف',
