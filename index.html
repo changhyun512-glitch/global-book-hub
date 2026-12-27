@@ -52,8 +52,14 @@
       <a data-i18n="nav.kids" href="index.html#kids">Kids Books</a>
       <a data-i18n="nav.coloring" href="index.html#coloring">Coloring</a>
       <a data-i18n="nav.guides" href="index.html#guides">Free Guides</a>
-      <a href="k-trend-radar/">K-Trend B2B</a>
-      <a href="japan-drop-radar/">Japan Drop Radar</a>
+      <details class="nav-dd" id="navDropRadar">
+        <summary><span>Drop Radar</span><span class="nav-dd-caret" aria-hidden="true">▾</span></summary>
+        <div class="nav-dd-menu">
+          <a href="japan-drop-radar/"><span class="nav-dd-emoji" aria-hidden="true">🇯🇵</span>Japan Drop Radar</a>
+          <a href="korea-drop-radar/"><span class="nav-dd-emoji" aria-hidden="true">🇰🇷</span>Korea Drop Radar</a>
+          <a href="k-trend-radar/"><span class="nav-dd-emoji" aria-hidden="true">🛍️</span>K-Trend B2B</a>
+        </div>
+      </details>
     </nav>
     <a class="ck-lang-link" hreflang="ar" href="ar/" lang="ar">🌐 العربية</a>
   </div>
@@ -713,6 +719,20 @@
     </div>
   </div>
 </footer>
+<script>
+(function(){
+  var dd = document.querySelector('.site-nav .nav-dd');
+  if (!dd) return;
+  document.addEventListener('click', function(e){ if (dd.open && !dd.contains(e.target)) dd.open = false; });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && dd.open) {
+      dd.open = false;
+      var s = dd.querySelector('summary');
+      if (s) s.focus();
+    }
+  });
+})();
+</script>
 <script src="script.js" defer></script>
 <script src="assets/i18n.js" defer></script>
 </body>

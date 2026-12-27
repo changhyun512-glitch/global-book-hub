@@ -514,3 +514,45 @@ html[dir="rtl"] .skip-link:focus { left: auto; right: 0; }
   .header-inner .site-nav a { padding: 5px 3px; font-size: .76rem; }
   .site-header .brand-text small { font-size: .62rem; letter-spacing: .01em; }
 }
+
+/* ---------- Header "Drop Radar" dropdown (native <details>, no external library) ---------- */
+.site-nav .nav-dd { position: relative; }
+.site-nav .nav-dd > summary {
+  list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 3px;
+  text-decoration: none; color: var(--green); font-weight: 600; font-size: .93rem;
+  padding: 7px 11px; border-radius: 999px; white-space: nowrap; user-select: none;
+}
+.site-nav .nav-dd > summary::-webkit-details-marker { display: none; }
+.site-nav .nav-dd > summary::marker { content: ""; }
+.site-nav .nav-dd > summary:hover,
+.site-nav .nav-dd[open] > summary { background: var(--green-3); color: var(--green); }
+.site-nav .nav-dd .nav-dd-caret { font-size: .72em; line-height: 1; display: inline-block; transition: transform .15s ease; }
+.site-nav .nav-dd[open] .nav-dd-caret { transform: rotate(180deg); }
+.site-nav .nav-dd-menu {
+  position: absolute; top: calc(100% + 6px); inset-inline-end: 0; z-index: 95;
+  display: grid; gap: 2px; min-width: 236px; padding: 6px;
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+}
+.header-inner .site-nav .nav-dd-menu a {
+  display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 12px;
+  border-radius: 9px; font-size: .95rem; font-weight: 600; color: var(--ink);
+  text-decoration: none; white-space: nowrap; background: transparent;
+}
+.header-inner .site-nav .nav-dd-menu a:hover,
+.header-inner .site-nav .nav-dd-menu a:focus-visible { background: var(--green-3); color: var(--green); }
+.header-inner .site-nav .nav-dd-menu a .nav-dd-emoji { font-size: 1.05em; line-height: 1; flex: none; }
+
+/* Match the compact desktop nav metrics (>= 981px) so the header stays on one row */
+@media (min-width: 981px) {
+  .header-inner .site-nav .nav-dd > summary { padding: 5px 5px; font-size: .8rem; }
+}
+@media (min-width: 981px) and (max-width: 1150px) {
+  .header-inner .site-nav .nav-dd > summary { padding: 5px 3px; font-size: .76rem; }
+}
+
+/* Mobile / tablet: inline accordion, 44px touch targets, never overflows the viewport */
+@media (max-width: 980px) {
+  .site-nav .nav-dd { flex: 0 0 100%; }
+  .header-inner .site-nav .nav-dd > summary { min-height: 44px; padding: 10px 8px; font-size: .93rem; }
+  .header-inner .site-nav .nav-dd-menu { position: static; inset-inline-end: auto; min-width: 0; width: 100%; margin: 2px 0 8px; box-shadow: none; }
+}
