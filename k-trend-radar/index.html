@@ -267,26 +267,39 @@
   }
   .p-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 
-  .p-img-wrap {
-    position: relative; aspect-ratio: 4 / 3; overflow: hidden;
-    background: #f3f4f6; border-bottom: 1px solid var(--line);
+  .p-spec-head {
+    padding: 13px 16px 12px;
+    border-bottom: 1px solid var(--line);
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: linear-gradient(90deg, var(--surface-2) 0%, var(--surface) 100%);
   }
-  .p-img-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .p-badge-top {
-    position: absolute; top: 10px; inset-inline-start: 10px;
-    font-size: 11px; font-weight: 700; padding: 4px 10px;
-    border-radius: 999px; background: rgba(17,24,39,0.82); color: #fff;
-    backdrop-filter: blur(4px);
+  .p-spec-head.skincare { border-top: 4px solid #0ea5e9; }
+  .p-spec-head.haircare { border-top: 4px solid #10b981; }
+  .p-spec-head.food { border-top: 4px solid #f59e0b; }
+  .p-spec-left { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .p-rank {
+    font-size: 11px; font-weight: 800; color: var(--muted);
+    background: var(--surface); border: 1px solid var(--line);
+    padding: 3px 8px; border-radius: 6px; direction: ltr; unicode-bidi: isolate;
   }
-  .wish-btn {
-    position: absolute; top: 10px; inset-inline-end: 10px;
-    width: 34px; height: 34px; border-radius: 50%;
-    border: 1px solid rgba(0,0,0,0.08); background: rgba(255,255,255,0.92);
-    color: #374151; font-size: 16px; cursor: pointer;
+  .p-badge-inline {
+    font-size: 11px; font-weight: 700; padding: 3px 9px;
+    border-radius: 999px; background: var(--blue-bg); color: var(--blue);
+  }
+  .wish-btn-inline {
+    width: 32px; height: 32px; border-radius: 50%; flex-shrink: 0;
+    border: 1px solid var(--line-strong); background: var(--surface);
+    color: var(--muted); font-size: 15px; cursor: pointer;
     display: grid; place-items: center; transition: all 0.15s ease;
   }
-  .wish-btn.saved { color: #e11d48; background: #fff1f2; border-color: #fecdd3; }
-
+  .wish-btn-inline.saved { color: #e11d48; background: #fff1f2; border-color: #fecdd3; }
+  .btn-official {
+    display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    border: 1px solid var(--blue); background: var(--blue-bg); color: var(--blue);
+    border-radius: 999px; padding: 9px 12px; font-size: 12.5px; font-weight: 800;
+    text-decoration: none; transition: all 0.15s ease; grid-column: 1 / -1;
+  }
+  .btn-official:hover { background: var(--blue); color: #fff; }
   .p-body { padding: 16px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .p-cat { font-size: 11.5px; color: var(--blue); font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; }
   .p-title { font-size: 16px; font-weight: 800; line-height: 1.3; }
@@ -523,7 +536,7 @@
   <div class="section-head" id="report">
     <div>
       <h2 data-i18n="gridTitle">Trending Korean Products — Issue #01</h2>
-      <div class="section-sub" data-i18n="gridSub">Illustrative studio visuals · Prices verified Dec 27, 2026 · FX est. ₩1,320/USD · ₩820/100 JPY</div>
+      <div class="section-sub" data-i18n="gridSub">Spec-card view (no AI product photos) · Official store links verified Dec 27, 2026 · FX est. ₩1,320/USD · ₩820/100 JPY</div>
     </div>
   </div>
 
@@ -571,7 +584,7 @@
 
   <!-- Transparency Notice -->
   <div class="notice" data-i18n="notice">
-    <strong>Transparency &amp; Sourcing Notice:</strong> Product images on this page are unbranded representative studio visuals created for category preview (not official manufacturer packshots). Prices and trends were compiled on December 27, 2026 from public Olive Young Korea/Global rankings, CJ Newsroom, Qoo10 Japan, Glowpick, Hwahae, Costco Korea, and brand disclosures. Wholesale partner links and live checkout are in pilot waitlist stage — confirm MOQ, EU CPNP / FDA OTC, and official halal certificates directly with authorized distributors.
+    <strong>Transparency &amp; Image Policy:</strong> Zero AI-generated product photos are displayed on this page. Each card links directly to a verified public retail listing; real product imagery will be added only via authorized affiliate feeds or original Seoul in-store photography. Prices and trends were compiled on December 27, 2026 from public Olive Young Korea/Global rankings, CJ Newsroom, Qoo10 Japan, Glowpick, Hwahae, Costco Korea, and brand disclosures. Note: Olive Young Global does not currently ship to the 50 U.S. states/D.C. Confirm MOQ, EU CPNP / FDA OTC, and halal certificates directly with authorized distributors.
   </div>
 
   <footer>
@@ -629,8 +642,10 @@
 const SKUS = [
   {
     id: 'anua',
+    num: '#01',
     cat: 'skincare',
-    img: 'assets/anua.jpg',
+    url: 'https://global.oliveyoung.com/product/detail?prdtNo=GA260237288',
+    storeLbl: { en: 'View Official Listing — Olive Young Global ↗', ja: '公式商品ページを見る (Olive Young Global) ↗', ar: 'عرض الصفحة الرسمية (Olive Young Global) ↗' },
     topBadge: { en: '🔥 #1 PDRN Trend', ja: '🔥 PDRN話題1位', ar: '🔥 ترند PDRN الأول' },
     catLabel: { en: 'K-Skincare · Hydrating Serum', ja: '韓国スキンケア・保湿', ar: 'عناية بالبشرة · سيروم' },
     name: {
@@ -657,8 +672,10 @@ const SKUS = [
   },
   {
     id: 'celimax',
+    num: '#02',
     cat: 'skincare',
-    img: 'assets/celimax.jpg',
+    url: 'https://global.oliveyoung.com/product/detail?prdtNo=GA250329695',
+    storeLbl: { en: 'View Official Listing — Olive Young Global ↗', ja: '公式商品ページを見る (Olive Young Global) ↗', ar: 'عرض الصفحة الرسمية (Olive Young Global) ↗' },
     topBadge: { en: '⭐ JP #1 Slow-Aging', ja: '⭐ 日本7月1位', ar: '⭐ #1 في اليابان' },
     catLabel: { en: 'K-Skincare · Retinal Booster', ja: '韓国スキンケア・レチナル', ar: 'عناية بالبشرة · ريتينال' },
     name: {
@@ -685,8 +702,10 @@ const SKUS = [
   },
   {
     id: 'unove',
+    num: '#03',
     cat: 'haircare',
-    img: 'assets/unove.jpg',
+    url: 'https://global.oliveyoung.com/product/detail?prdtNo=GA210711369',
+    storeLbl: { en: 'View Official Listing — Olive Young Global ↗', ja: '公式商品ページを見る (Olive Young Global) ↗', ar: 'عرض الصفحة الرسمية (Olive Young Global) ↗' },
     topBadge: { en: '🚀 UK 11× Gap SKU', ja: '🚀 英国11倍・穴場', ar: '🚀 نمو ×11 ببريطانيا' },
     catLabel: { en: 'K-Haircare · Deep Repair', ja: '韓国ヘアケア・集中補修', ar: 'عناية بالشعر · ماسك' },
     name: {
@@ -713,8 +732,10 @@ const SKUS = [
   },
   {
     id: 'labnosh',
+    num: '#04',
     cat: 'food',
-    img: 'assets/labnosh.jpg',
+    url: 'https://www.costco.co.kr/HealthSupplement/Health/Labnosh-Slim-Shake-45g-x-14-Injeolmi/p/675819',
+    storeLbl: { en: 'View Official Listing — Costco Korea ↗', ja: '公式商品ページを見る (Costco韓国) ↗', ar: 'عرض الصفحة الرسمية (Costco كوريا) ↗' },
     topBadge: { en: '💪 US +231% YoY', ja: '💪 Qoo10日本1〜3位', ar: '💪 نمو +231% بأمريكا' },
     catLabel: { en: 'K-Wellness · Protein Snack', ja: '韓国食品・プロテイン', ar: 'أغذية صحية · بروتين' },
     name: {
@@ -741,8 +762,10 @@ const SKUS = [
   },
   {
     id: 'dujjonku',
+    num: '#05',
     cat: 'food',
-    img: 'assets/dujjonku.jpg',
+    url: 'https://www.qoo10.jp/gmkt.inc/Goods/Goods.aspx?goodscode=1191020391',
+    storeLbl: { en: 'View Live Listing — Qoo10 Japan ↗', ja: '販売ページを見る (Qoo10日本) ↗', ar: 'عرض صفحة البيع (Qoo10 اليابان) ↗' },
     topBadge: { en: '⚡ 2.16M Posts', ja: '⚡ 216万投稿トレンド', ar: '⚡ 2.16M منشور' },
     catLabel: { en: 'K-Dessert · Flash Trend', ja: '韓国スイーツ・短期流行', ar: 'حلويات · ترند سريع' },
     name: {
@@ -787,7 +810,7 @@ const I18N = {
     tr3t: 'Halal & EU Check', tr3d: 'DNA, pork line & retinal flags',
     tr4t: 'Wholesale Bridge', tr4d: 'Quotes for US · GCC · EU · JP',
     gridTitle: 'Trending Korean Products — Issue #01',
-    gridSub: 'Representative studio visuals · Prices verified Dec 27, 2026 · FX est. ₩1,320/USD · ₩820/100 JPY',
+    gridSub: 'Spec-card view (no AI product photos) · Official links verified Dec 27, 2026 · FX est. ₩1,320/USD · ₩820/100 JPY',
     krLbl: 'Korea Retail', glLbl: 'Global / JP Ref', warnLbl: 'Honest check:', tipLbl: 'Buyer tip:',
     quoteBtn: 'Request Sourcing Quote', saveBtn: 'Save', savedBtn: 'Saved',
     emptyTxt: 'No matching products found. Try another keyword or switch category!',
@@ -799,7 +822,7 @@ const I18N = {
     p1l: ['✓ 4 weekly Japanese briefs / mo', '✓ Qoo10 JP vs Seoul price gaps', '✓ Ready-to-use shelf POP notes'],
     p2l: ['✓ 4 weekly EN briefs (US/EU/UK)', '✓ Unexported gap SKU radar', '✓ US FDA OTC / EU CPNP flags'],
     p3l: ['✓ 4 weekly AR + EN bilingual briefs', '✓ Animal DNA / alcohol / pork line check', '✓ Halal-friendly swap picks'],
-    notice: '<strong>Transparency &amp; Sourcing Notice:</strong> Product images on this page are unbranded representative studio visuals created for category preview (not official manufacturer packshots). Prices and trends were compiled on December 27, 2026 from public Olive Young Korea/Global rankings, CJ Newsroom, Qoo10 Japan, Glowpick, Hwahae, Costco Korea, and brand disclosures. Wholesale partner links and live checkout are in pilot waitlist stage — confirm MOQ, EU CPNP / FDA OTC, and official halal certificates directly with authorized distributors.',
+    notice: '<strong>Transparency &amp; Image Policy:</strong> Zero AI-generated product photos are displayed on this page. Each card links directly to a verified public retail listing; real product imagery will be added only via authorized affiliate feeds or original Seoul in-store photography. Prices and trends were compiled on December 27, 2026 from public Olive Young Korea/Global rankings, CJ Newsroom, Qoo10 Japan, Glowpick, Hwahae, Costco Korea, and brand disclosures. Note: Olive Young Global does not currently ship to the 50 U.S. states/D.C. Confirm MOQ, EU CPNP / FDA OTC, and halal certificates directly with authorized distributors.',
     mTitleSign: 'Welcome Back', mTitleJoin: 'Create Free Account',
     mSub: 'Save trending Korean products & request wholesale quotes.',
     createAcc: 'Create Account', lblName: 'Full Name / Store Name', lblEmail: 'Email Address', lblPass: 'Password', lblRegion: 'Target Market / Role',
@@ -823,7 +846,7 @@ const I18N = {
     tr3t: 'ハラール・EU規制', tr3d: '動物由来DNA・豚ライン確認',
     tr4t: '仕入れ相談ブリッジ', tr4d: '日・米・欧・中東向け見積もり',
     gridTitle: '今注目の韓国トレンド商品 — 第1号',
-    gridSub: '※画像はカテゴリ説明用の無地イメージ · 価格確認: 2026-12-27 · 参考為替 ₩1,320/USD · ₩820/100円',
+    gridSub: 'AI商品画像なし・スペックカード版 · 公式リンク確認: 2026-12-27 · 参考為替 ₩1,320/USD · ₩820/100円',
     krLbl: '韓国実売', glLbl: '海外/日本参考', warnLbl: '要注意ポイント:', tipLbl: '仕入れのコツ:',
     quoteBtn: '仕入れ・仲介を相談', saveBtn: '保存', savedBtn: '保存済',
     emptyTxt: '条件に一致する商品がありません。別のキーワードでお試しください。',
@@ -835,7 +858,7 @@ const I18N = {
     p1l: ['✓ 毎週1回・月4通の日本語速報', '✓ Qoo10日本 vs ソウル価格差', '✓ 売場POP用の注意点コピー'],
     p2l: ['✓ 英語レポート月4通(米/欧/英)', '✓ 未輸出ギャップ商品の抽出', '✓ 米国OTC / EU CPNP規制確認'],
     p3l: ['✓ アラビア語+英語 月4通', '✓ 動物由来・アルコール・豚ライン確認', '✓ ハラール対応代替品の提案'],
-    notice: '<strong>透明性・出典について：</strong>商品画像はカテゴリ確認用の無地イメージです（メーカー公式パッケージではありません）。価格・動向は2026年12月27日時点の公開情報（Olive Young韓国/グローバル、CJ、Qoo10日本、Glowpick、Hwahae、Costco韓国等）に基づきます。正式なMOQ・規制・ハラール認証は正規代理店へ直接ご確認ください。',
+    notice: '<strong>透明性・画像ポリシー：</strong>当ページではAI生成の商品画像は一切使用していません。各カードから公式・正規販売ページへ直接アクセスできます（実物写真は正式なアフィリエイト提供素材またはソウル現地撮影写真のみ順次追加予定）。価格・動向は2026年12月27日時点の公開情報に基づきます。正式なMOQ・規制・ハラール認証は正規代理店へ直接ご確認ください。',
     mTitleSign: 'おかえりなさい', mTitleJoin: '無料アカウント作成',
     mSub: '注目商品を保存して、仕入れ相談をスムーズに進められます。',
     createAcc: '新規登録', lblName: 'お名前 / 店舗名', lblEmail: 'メールアドレス', lblPass: 'パスワード', lblRegion: '対象市場 / 用途',
@@ -859,7 +882,7 @@ const I18N = {
     tr3t: 'فحص الحلال وأوروبا', tr3d: 'DNA حيواني وخطوط الإنتاج',
     tr4t: 'جسر التوريد', tr4d: 'عروض للخليج وأمريكا وأوروبا واليابان',
     gridTitle: 'أبرز المنتجات الكورية الرائجة — العدد #01',
-    gridSub: 'صور تمثيلية بدون علامات · الأسعار موثّقة 27-12-2026 · سعر تقريبي ₩1,320 للدولار',
+    gridSub: 'عرض مواصفات بدون صور AI · روابط المتاجر الرسمية موثّقة 27-12-2026 · ₩1,320 للدولار',
     krLbl: 'سعر كوريا', glLbl: 'المرجع العالمي', warnLbl: 'تنبيه صريح:', tipLbl: 'نصيحة للتاجر:',
     quoteBtn: 'اطلب عرض توريد', saveBtn: 'حفظ', savedBtn: 'محفوظ',
     emptyTxt: 'لا توجد منتجات مطابقة. جرّب كلمة بحث أخرى أو غيّر التصنيف.',
@@ -871,7 +894,7 @@ const I18N = {
     p1l: ['✓ 4 نشرات يابانية شهريًا', '✓ مقارنة أسعار Qoo10 وسيول', '✓ نصوص جاهزة للرفوف'],
     p2l: ['✓ 4 نشرات إنجليزية شهريًا', '✓ رصد المنتجات غير المصدّرة', '✓ تنبيهات FDA و EU CPNP'],
     p3l: ['✓ 4 نشرات عربي + إنجليزي', '✓ فحص المشتقات الحيوانية والكحول', '✓ بدائل صديقة للحلال'],
-    notice: '<strong>إفصاح الشفافية والمصادر:</strong> صور المنتجات تمثيلية بدون شعارات وليست صورًا رسمية للمصنّعين. تم جمع البيانات في 27 ديسمبر 2026 من مصادر عامة مثل Olive Young وQoo10 وGlowpick وHwahae وCostco Korea. يرجى التحقق مباشرة من الموزّعين المعتمدين بخصوص شهادات الحلال والحد الأدنى للطلب.',
+    notice: '<strong>سياسة الشفافية والصور:</strong> لا نستخدم أي صور منتجات مولّدة بالذكاء الاصطناعي في هذه الصفحة. يرتبط كل منتج مباشرةً بصفحة البيع الرسمية الموثّقة، ولن تُضاف الصور الفعلية إلا من مصادر شركاء معتمدين أو تصوير ميداني مباشر من سيول. تم جمع الأسعار في 27 ديسمبر 2026 من مصادر عامة.',
     mTitleSign: 'مرحبًا بعودتك', mTitleJoin: 'إنشاء حساب مجاني',
     mSub: 'احفظ المنتجات الكورية الرائجة واطلب عروض التوريد بسهولة.',
     createAcc: 'حساب جديد', lblName: 'الاسم / اسم المتجر', lblEmail: 'البريد الإلكتروني', lblPass: 'كلمة المرور', lblRegion: 'السوق المستهدف',
@@ -1026,10 +1049,12 @@ function renderGrid() {
     const saved = wishlist.includes(s.id);
     return `
       <article class="p-card" id="sku-${s.id}">
-        <div class="p-img-wrap">
-          <img src="${s.img}" alt="${escapeHtml(s.name[currentLang])}" loading="lazy" />
-          <span class="p-badge-top">${s.topBadge[currentLang]}</span>
-          <button class="wish-btn ${saved ? 'saved' : ''}" type="button" onclick="toggleWish('${s.id}')" aria-label="Save item">${saved ? '♥' : '♡'}</button>
+        <div class="p-spec-head ${s.cat}">
+          <div class="p-spec-left">
+            <span class="p-rank">${s.num}</span>
+            <span class="p-badge-inline">${s.topBadge[currentLang]}</span>
+          </div>
+          <button class="wish-btn-inline ${saved ? 'saved' : ''}" type="button" onclick="toggleWish('${s.id}')" aria-label="Save item">${saved ? '♥' : '♡'}</button>
         </div>
         <div class="p-body">
           <div class="p-cat">${s.catLabel[currentLang]}</div>
@@ -1046,6 +1071,7 @@ function renderGrid() {
           <p class="p-note"><strong>${t.warnLbl}</strong> ${s.warn[currentLang]}</p>
           <div class="p-tip"><b>${t.tipLbl}</b> ${s.tip[currentLang]}</div>
           <div class="p-actions">
+            <a class="btn-official" href="${s.url}" target="_blank" rel="noopener noreferrer">${s.storeLbl[currentLang]}</a>
             <button class="btn-card" type="button" onclick="requestQuote('${s.name.en.replace(/'/g, '')}')">${t.quoteBtn}</button>
             <button class="btn-card-sec" type="button" onclick="toggleWish('${s.id}')">${saved ? '♥ ' + t.savedBtn : '♡ ' + t.saveBtn}</button>
           </div>
