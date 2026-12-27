@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>K-Trend Weekly Radar — Issue #01 (Sample) | US · ME · EU · JP</title>
+<meta name="description" content="Weekly Seoul-verified Korean product trend intelligence for US, Middle East, European, and Japanese retail buyers. Honest prices, complaints, compliance & halal checks." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0c111d;
+    --card: #131b2e;
+    --card-2: #182238;
+    --line: rgba(255,255,255,0.09);
+    --text: #eef2ff;
+    --muted: #9aa7c7;
+    --accent: #38bdf8;
+    --accent-2: #a78bfa;
+    --ok: #34d399;
+    --warn: #fbbf24;
+    --risk: #fb7185;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', 'Noto Sans JP', 'Noto Sans Arabic', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: radial-gradient(circle at 15% -10%, rgba(56,189,248,0.16), transparent 45%),
+                radial-gradient(circle at 85% 0%, rgba(167,139,250,0.15), transparent 42%),
+                var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  [dir="rtl"] body { font-family: 'Noto Sans Arabic', 'Inter', sans-serif; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 24px 20px 64px; }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--line); flex-wrap: wrap;
+  }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .logo {
+    width: 40px; height: 40px; border-radius: 12px;
+    background: linear-gradient(135deg, #38bdf8, #818cf8);
+    display: grid; place-items: center; font-weight: 800; color: #081020; font-size: 18px;
+    box-shadow: 0 8px 24px rgba(56,189,248,0.28);
+  }
+  .brand-title { font-weight: 800; font-size: 17px; letter-spacing: -0.02em; }
+  .brand-sub { font-size: 12px; color: var(--muted); }
+  .lang-bar { display: flex; gap: 6px; background: rgba(255,255,255,0.05); padding: 4px; border-radius: 999px; border: 1px solid var(--line); }
+  .lang-btn {
+    border: 0; background: transparent; color: var(--muted); font-weight: 700; font-size: 12.5px;
+    padding: 6px 14px; border-radius: 999px; cursor: pointer; transition: 0.15s ease;
+  }
+  .lang-btn.active { background: #fff; color: #0c111d; }
+
+  .hero { padding: 42px 0 28px; text-align: start; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(56,189,248,0.12); color: #7dd3fc; border: 1px solid rgba(56,189,248,0.3);
+    padding: 6px 13px; border-radius: 999px; font-size: 12px; font-weight: 700; margin-bottom: 16px;
+  }
+  h1 {
+    font-size: clamp(28px, 4.4vw, 44px); font-weight: 800; line-height: 1.15; letter-spacing: -0.03em;
+    max-width: 820px; margin-bottom: 14px;
+  }
+  .hero-lead { color: var(--muted); font-size: 16px; max-width: 720px; margin-bottom: 24px; }
+  .hero-cta { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 14px; text-decoration: none;
+    transition: transform 0.12s ease, opacity 0.12s ease; cursor: pointer; border: 0;
+  }
+  .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+  .btn-primary { background: linear-gradient(135deg, #38bdf8, #818cf8); color: #081020; }
+  .btn-ghost { background: rgba(255,255,255,0.06); color: var(--text); border: 1px solid var(--line); }
+
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 22px 0 34px; }
+  .kpi { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
+  .kpi-num { font-size: 24px; font-weight: 800; color: #fff; letter-spacing: -0.02em; }
+  .kpi-lbl { font-size: 12px; color: var(--muted); margin-top: 2px; }
+
+  .section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 34px 0 14px; flex-wrap: wrap; }
+  h2 { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+  .section-note { font-size: 12.5px; color: var(--muted); }
+
+  .table-wrap { overflow-x: auto; background: var(--card); border: 1px solid var(--line); border-radius: 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; min-width: 720px; }
+  th { text-align: start; padding: 13px 14px; background: rgba(255,255,255,0.03); color: var(--muted); font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; border-bottom: 1px solid var(--line); }
+  td { padding: 13px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  .sku-name { font-weight: 700; color: #fff; }
+  .sku-cat { font-size: 11.5px; color: var(--muted); display: block; margin-top: 2px; }
+  .badge { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; white-space: nowrap; }
+  .b-ok { background: rgba(52,211,153,0.14); color: #6ee7b7; border: 1px solid rgba(52,211,153,0.3); }
+  .b-warn { background: rgba(251,191,36,0.13); color: #fde68a; border: 1px solid rgba(251,191,36,0.3); }
+  .b-risk { background: rgba(251,113,133,0.14); color: #fda4af; border: 1px solid rgba(251,113,133,0.3); }
+
+  .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px; display: flex; flex-direction: column; gap: 11px; }
+  .card.full { grid-column: span 2; }
+  .card-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; flex-wrap: wrap; }
+  .card-title { font-size: 16.5px; font-weight: 800; color: #fff; }
+  .price-row { font-size: 12.5px; color: #bae6fd; background: rgba(56,189,248,0.09); border: 1px solid rgba(56,189,248,0.2); border-radius: 10px; padding: 8px 11px; }
+  .sub-h { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 3px; }
+  .warn-box { background: rgba(251,113,133,0.08); border: 1px solid rgba(251,113,133,0.26); border-radius: 12px; padding: 11px 13px; font-size: 13px; color: #ffe4e6; }
+  .tip-box { background: rgba(52,211,153,0.08); border: 1px solid rgba(52,211,153,0.26); border-radius: 12px; padding: 11px 13px; font-size: 13px; color: #d1fae5; }
+
+  .pricing { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 16px; }
+  .tier { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 22px; }
+  .tier.featured { border-color: rgba(56,189,248,0.55); background: linear-gradient(180deg, rgba(56,189,248,0.10), var(--card)); }
+  .tier-name { font-size: 14px; font-weight: 700; color: var(--accent); margin-bottom: 6px; }
+  .tier-price { font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
+  .tier-price span { font-size: 13px; font-weight: 500; color: var(--muted); }
+  .tier ul { list-style: none; display: grid; gap: 7px; font-size: 13px; color: #cbd5e1; margin-bottom: 16px; }
+
+  .honesty {
+    margin-top: 28px; padding: 16px 18px; border-radius: 14px;
+    background: rgba(255,255,255,0.035); border: 1px dashed rgba(255,255,255,0.18);
+    font-size: 12.5px; color: var(--muted);
+  }
+  footer { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
+  footer a { color: #7dd3fc; text-decoration: none; }
+
+  @media (max-width: 820px) {
+    .kpis { grid-template-columns: repeat(2, 1fr); }
+    .cards { grid-template-columns: 1fr; }
+    .card.full { grid-column: span 1; }
+    .pricing { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <div class="logo">KR</div>
+      <div>
+        <div class="brand-title">K-Trend Weekly Radar</div>
+        <div class="brand-sub" data-i18n="brandSub">Seoul-verified retail brief · Chef K Research Desk</div>
+      </div>
+    </div>
+    <div class="lang-bar" role="tablist" aria-label="Language switcher">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="ja">日本語</button>
+      <button class="lang-btn" data-lang="ar">العربية</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="pill" data-i18n="pill">● SAMPLE ISSUE #01 · VERIFIED DEC 27, 2026</div>
+    <h1 data-i18n="h1">Stop guessing which Korean hits actually sell in your market.</h1>
+    <p class="hero-lead" data-i18n="lead">Every Monday, we send retail buyers in the US, Middle East (GCC), Europe & Japan 5 verified trending Korean SKUs — real Korean retail prices, price gaps, honest buyer complaints, and halal/regulatory red flags. Zero inventory. Zero hype.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="mailto:changhyun512@gmail.com?subject=K-Trend%20Weekly%20Radar%20-%20Request%20Free%20Issue%20%2302" data-i18n="ctaPrimary">Request Free Sample #02 →</a>
+      <a class="btn btn-ghost" href="#report" data-i18n="ctaSecondary">Read Issue #01 Below</a>
+    </div>
+  </section>
+
+  <div class="kpis">
+    <div class="kpi"><div class="kpi-num">22 / 30</div><div class="kpi-lbl" data-i18n="k1">KR top hair SKUs absent from global charts</div></div>
+    <div class="kpi"><div class="kpi-num">11×</div><div class="kpi-lbl" data-i18n="k2">UK Olive Young hair-ampoule YoY growth</div></div>
+    <div class="kpi"><div class="kpi-num">+231%</div><div class="kpi-lbl" data-i18n="k3">US Korean protein pouch YoY growth</div></div>
+    <div class="kpi"><div class="kpi-num">2.16M</div><div class="kpi-lbl" data-i18n="k4">2026 social posts on Dujjonku dessert</div></div>
+  </div>
+
+  <div class="section-head" id="report">
+    <h2 data-i18n="sec1">Issue #01 — 5 Verified SKUs at a Glance</h2>
+    <div class="section-note" data-i18n="sec1Note">Sources verified Dec 27, 2026 · FX est.: ₩1,320/USD · ₩820/100 JPY (ECB ref Dec 4)</div>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th data-i18n="th1">Product</th>
+          <th data-i18n="th2">KR Retail (Verified)</th>
+          <th data-i18n="th3">Global / JP Ref</th>
+          <th data-i18n="th4">Best Market</th>
+          <th data-i18n="th5">Risk / Halal Flag</th>
+        </tr>
+      </thead>
+      <tbody id="skuTable"></tbody>
+    </table>
+  </div>
+
+  <div class="section-head">
+    <h2 data-i18n="sec2">Honest Buyer Warnings & Retailer Action Notes</h2>
+    <div class="section-note" data-i18n="sec2Note">We tell you what reviews complain about — so you prevent returns & dead stock.</div>
+  </div>
+  <div class="cards" id="skuCards"></div>
+
+  <div class="section-head">
+    <h2 data-i18n="sec3">Pilot Subscription Plans (Waitlist — No Payment Collected Today)</h2>
+    <div class="section-note" data-i18n="sec3Note">Early pilot pricing indicator for retail & e-commerce buyers.</div>
+  </div>
+  <div class="pricing">
+    <div class="tier">
+      <div class="tier-name" data-i18n="t1n">Japan Retail</div>
+      <div class="tier-price">¥5,000<span data-i18n="perMo"> / month</span></div>
+      <ul id="t1l"></ul>
+      <a class="btn btn-ghost" style="width:100%" href="mailto:changhyun512@gmail.com?subject=Pilot%20Waitlist%20-%20Japan%20(5000JPY)" data-i18n="joinWait">Join Pilot Waitlist</a>
+    </div>
+    <div class="tier featured">
+      <div class="tier-name" data-i18n="t2n">US & Europe Buyer</div>
+      <div class="tier-price">$39<span data-i18n="perMo"> / month</span></div>
+      <ul id="t2l"></ul>
+      <a class="btn btn-primary" style="width:100%" href="mailto:changhyun512@gmail.com?subject=Pilot%20Waitlist%20-%20US%20EU%20($39)" data-i18n="joinWait">Join Pilot Waitlist</a>
+    </div>
+    <div class="tier">
+      <div class="tier-name" data-i18n="t3n">Middle East (Halal Check)</div>
+      <div class="tier-price">$49<span data-i18n="perMo"> / month</span></div>
+      <ul id="t3l"></ul>
+      <a class="btn btn-ghost" style="width:100%" href="mailto:changhyun512@gmail.com?subject=Pilot%20Waitlist%20-%20Middle%20East%20($49)" data-i18n="joinWait">Join Pilot Waitlist</a>
+    </div>
+  </div>
+
+  <div class="honesty" data-i18n="honesty">
+    <strong>Transparency & Sourcing Notice:</strong> Sample #01 is an independent research draft compiled on December 27, 2026 from public Olive Young Korea/Global rankings, CJ Newsroom press releases, Qoo10 Japan (eBay Japan), MoneyToday × Embrain, Glowpick, Hwahae, Costco Korea, and Anua/celimax official disclosures. We do <strong>not</strong> sell inventory, claim brand affiliation, or issue legal/halal certifications — buyers must confirm final MOQ, EU CPNP / US FDA OTC / GCC halal documentation directly with authorized distributors. Live wholesale/affiliate partner links are not active on this sample page yet.
+  </div>
+
+  <footer>
+    <div>© 2026 K-Trend Weekly Radar · Chef K (Seoul)</div>
+    <div><a href="https://changhyun512-glitch.github.io/global-book-hub/" target="_blank" rel="noopener">All Chef K Global Editions (14 Languages) ↗</a></div>
+  </footer>
+</div>
+
+<script>
+const DATA = {
+  en: {
+    dir: 'ltr',
+    brandSub: 'Seoul-verified retail brief · Chef K Research Desk',
+    pill: '● SAMPLE ISSUE #01 · VERIFIED DEC 27, 2026',
+    h1: 'Stop guessing which Korean hits actually sell in your market.',
+    lead: 'Every Monday, we send retail buyers in the US, Middle East (GCC), Europe & Japan 5 verified trending Korean SKUs — real Korean retail prices, price gaps, honest buyer complaints, and halal/regulatory red flags. Zero inventory. Zero hype.',
+    ctaPrimary: 'Request Free Sample #02 →',
+    ctaSecondary: 'Read Issue #01 Below',
+    k1: 'KR top hair SKUs absent from global charts',
+    k2: 'UK Olive Young hair-ampoule YoY growth',
+    k3: 'US Korean protein pouch YoY growth',
+    k4: '2026 social posts on Dujjonku dessert',
+    sec1: 'Issue #01 — 5 Verified SKUs at a Glance',
+    sec1Note: 'Sources verified Dec 27, 2026 · FX est.: ₩1,320/USD · ₩820/100 JPY (ECB ref Dec 4)',
+    th1: 'Product', th2: 'KR Retail (Verified)', th3: 'Global / JP Ref', th4: 'Best Market', th5: 'Risk / Halal Flag',
+    sec2: 'Honest Buyer Warnings & Retailer Action Notes',
+    sec2Note: 'We tell you what reviews complain about — so you prevent returns & dead stock.',
+    sec3: 'Pilot Subscription Plans (Waitlist — No Payment Collected Today)',
+    sec3Note: 'Early pilot pricing indicator for retail & e-commerce buyers.',
+    perMo: ' / month', joinWait: 'Join Pilot Waitlist',
+    t1n: 'Japan Retail', t2n: 'US & Europe Buyer', t3n: 'Middle East (Halal Check)',
+    t1l: ['4 weekly Japanese trend briefs / mo', 'Qoo10 JP vs Seoul street price check', 'Top complaint & shelf-card copy'],
+    t2l: ['4 weekly EN briefs (US/EU/UK)', 'Korea-vs-Global gap SKU radar', 'US OTC / EU CPNP compliance flags'],
+    t3l: ['4 weekly AR + EN bilingual briefs', 'Animal-DNA / alcohol / facility allergen check', 'Halal-friendly alternatives highlighted'],
+    honesty: '<strong>Transparency & Sourcing Notice:</strong> Sample #01 is an independent research draft compiled on December 27, 2026 from public Olive Young Korea/Global rankings, CJ Newsroom press releases, Qoo10 Japan (eBay Japan), MoneyToday × Embrain, Glowpick, Hwahae, Costco Korea, and Anua/celimax official disclosures. We do <strong>not</strong> sell inventory, claim brand affiliation, or issue legal/halal certifications — buyers must confirm final MOQ, EU CPNP / US FDA OTC / GCC halal documentation directly with authorized distributors. Live wholesale/affiliate partner links are not active on this sample page yet.',
+    skus: [
+      { name: 'Anua PDRN Hyaluronic Acid Capsule 100 Serum (30ml)', cat: 'K-Skincare · PDRN', kr: '₩27,400–₩27,500 (double set + bonus, OY KR)', gl: 'US$45.74–$45.88 (double set, OY Global)', fit: 'US · EU · JP', badge: 'b-warn', flag: 'Salmon DNA (Not vegan)',
+        complaint: 'Shoppers report slightly sticky/tacky finish; "Capsule 100" ≠ 100% PDRN (disclosed 100 ppm = 0.01%). Not vegan; no published residual fish-allergen test.',
+        action: 'Market honestly as a dewy hydrator — NOT medical regeneration. Stock single 30ml first. Verify GCC consumer comfort with salmon DNA.' },
+      { name: 'celimax Vita A Retinal Shot Tightening Booster (15ml)', cat: 'K-Skincare · Slow-Aging', kr: '₩28,500 official / ₩30,000 list (promo ₩20,790)', gl: 'US$17.50–$18.48 (OY Global set)', fit: 'JP (#1 Jul) · US · EU', badge: 'b-risk', flag: 'Irritation · EU limit check',
+        complaint: 'Name confusion: Retinol Shot (30ml) ≠ Retinal Shot (15ml). 0.1% retinal + micro-spicules cause stinging/peeling on sensitive skin; avoid during pregnancy.',
+        action: 'Add mandatory shelf warning: "Start every other night for 2 weeks + wear SPF next AM." Check EU retinol/retinal concentration limits before listing.' },
+      { name: 'UNOVE Deep Damage Repair Hair Mask (207ml)', cat: 'K-Haircare · Category Gap', kr: '₩16,500 sale / ₩22,000 list (OY KR)', gl: 'US$34.76–$72.00 (320ml double, OY Global)', fit: 'UK/EU (11×) · US · JP', badge: 'b-ok', flag: 'Oily-scalp breakout warn',
+        complaint: 'Heavy silicone-coating feel weighs fine/oily hair down and can cause neck/back bumps; strong lingering floral fragrance.',
+        action: 'High-potential gap item! Target bleached/dry/coarse ends only ("Avoid scalp!"). Consider offering a trial-size tube alongside 207ml.' },
+      { name: 'LABNOSH Protein Cookie / Slim Shake Pouch', cat: 'K-Wellness · Snack', kr: '₩24,610 (20 cookies) / ₩28,990 (14 shakes)', gl: '¥2,590–¥3,000 (Qoo10 JP #1–3)', fit: 'JP · US (+231% YoY)', badge: 'b-risk', flag: 'Not halal-verified (pork facility)',
+        complaint: 'Cookie-bar C&C flavor flagged "way too sweet" in KR reviews. Costco KR label lists collagen peptide (source unstated) & shared facility w/ pork.',
+        action: 'Strong immediate fit for JP/US office & gym channels (start w/ grain/choco). Do NOT market halal in GCC without supplier certification.' },
+      { name: 'Dubai Chewy Cookie (Dujjonku)', cat: 'K-Dessert · Flash Trend', kr: '~₩3,000 (CU KR convenience store ref)', gl: '¥3,500 (Qoo10 JP #5)', fit: 'JP · US social novelty', badge: 'b-warn', flag: 'High spoilage · Hype gap',
+        complaint: 'Mass versions fall short of $15–20 originals (lighter cream, softer kataifi crunch). Korea trend cycles flipped every 2 months in 2026.',
+        action: 'Avoid bulk orders! Test via small limited pre-orders only, or pivot to shelf-stable crunchy snacks (e.g., Orion Turtle Chips). Verify halal gelatin per SKU.', full: true }
+    ]
+  },
+  ja: {
+    dir: 'ltr',
+    brandSub: 'ソウル現地検証リテールレポート · Chef K リサーチ',
+    pill: '● サンプル創刊号 #01 · 2026年12月27日 検証済',
+    h1: '「本当に日本で売れる韓国トレンド」を、在庫ゼロ・誇張なしで見極める。',
+    lead: '毎週月曜、米国・中東・欧州・日本の小売バイヤー向けに韓国ヒット商品5点を厳選。韓国実売価格・海外価格差・実際の酷評レビュー・規制／ハラール注意点まで1枚にまとめてお届けします。',
+    ctaPrimary: '無料サンプル第2号を受け取る →',
+    ctaSecondary: '第1号の内容を読む',
+    k1: '海外チャート未掲載の韓国ヘアTOP30',
+    k2: '英国オリーブヤング頭皮ケア前年比',
+    k3: '米国・韓国プロテインパウチ前年比',
+    k4: '2026年ドバイもちクッキーSNS投稿',
+    sec1: 'Issue #01 — 検証済み韓国ホット商品5選',
+    sec1Note: '2026-12-27確認 · 為替参考: ₩1,320/USD · ₩820/100円 (ECB 12/4基準)',
+    th1: '商品名', th2: '韓国実売価格（確認済）', th3: '海外／日本参考価格', th4: '推奨市場', th5: '注意点／ハラール確認',
+    sec2: 'バイヤー必読：実際の不満点と仕入れアドバイス',
+    sec2Note: '返品や不良在庫を防ぐため、低評価レビューと欠点を隠さず掲載しています。',
+    sec3: 'パイロット購読プラン（現在はウェイトリスト・課金なし）',
+    sec3Note: '小売・ECバイヤー向け想定プライシング',
+    perMo: ' / 月', joinWait: 'ウェイトリスト登録',
+    t1n: '日本小売プラン', t2n: '米国・欧州バイヤー', t3n: '中東（ハラール確認付）',
+    t1l: ['毎週1回・月4通の日本語トレンド速報', 'Qoo10日本価格 vs ソウル価格差チェック', 'POP・商品ページ用の注意点コピー'],
+    t2l: ['毎週英語レポート月4通（米/欧/英）', '韓国内限定ヒット（未輸出ギャップ）抽出', '米国OTC／EU CPNP規制アラート'],
+    t3l: ['アラビア語・英語バイリンガル月4通', '動物由来DNA・アルコール・製造ライン確認', 'ハラール対応代替候補の提案'],
+    honesty: '<strong>透明性・出典について：</strong> 本サンプル#01は2026年12月27日時点の公開情報（Olive Young韓国/グローバル、CJニュースルーム、Qoo10日本、MoneyToday×Embrain、Glowpick、Hwahae、Costco韓国、各ブランド公式表示）を基に作成した独立調査ドラフトです。在庫販売や公式提携・ハラール認証の発行は行っていません。最終的なMOQ・規制・認証は正規代理店へ直接ご確認ください。アフィリエイト／卸リンクは本サンプルでは未接続です。',
+    skus: [
+      { name: 'Anua PDRN ヒアルロン酸カプセル100 セラム (30ml)', cat: 'スキンケア · PDRN', kr: '₩27,400–₩27,500（2本企画＋おまけ, OY韓国）', gl: 'US$45.74–$45.88（2本セット, OYグローバル）', fit: '日・米・欧', badge: 'b-warn', flag: '鮭由来DNA（非ヴィーガン）',
+        complaint: 'ベタつきを感じる声あり。「100」は濃度100%ではなく実際は100ppm（0.01%）。再生医療級ではなく保湿セラムとして訴求するのが誠実。',
+        action: '「ツヤ保湿セラム」として販売し、初回客には単品30mlから提案。魚アレルギー・ヴィーガン客への注記を忘れずに。' },
+      { name: 'celimax ザ ビタA レチナルショット (15ml)', cat: 'スキンケア · スローエイジング', kr: '₩28,500公式 / ₩30,000定価（セール₩20,790）', gl: 'US$17.50–$18.48（OYグローバル）', fit: '日(7月1位)・米・欧', badge: 'b-risk', flag: '刺激注意・EU規制確認',
+        complaint: '「レチノール（30ml）」と「レチナル（15ml）」は別商品！0.1%レチナル＋スピキュールで敏感肌にピリピリ・皮むけ。妊娠中非推奨。',
+        action: '売場POPに「最初の2週間は隔日使用・翌朝は必ず日焼け止め」を明記するとクレームを大幅削減可能。' },
+      { name: 'UNOVE ディープダメージリペア ヘアマスク (207ml)', cat: 'ヘアケア · 未輸出ギャップ', kr: '₩16,500セール / ₩22,000定価（OY韓国）', gl: 'US$34.76–$72.00（320ml×2, OYグローバル）', fit: '英/欧(11倍)・米・日', badge: 'b-ok', flag: '脂性頭皮ニキビ注意',
+        complaint: '重め・シリコン被膜感があり、細毛や脂性頭皮ではペタンコ・背中ニキビ報告あり。フローラル香がかなり強め。',
+        action: '韓国TOP30のうち22点が海外未掲載の穴場領域！「毛先専用・頭皮NG」訴求＋お試しミニサイズが効果的。' },
+      { name: 'LABNOSH プロテインクッキー／スリムシェイク', cat: 'ウェルネス · 韓国食品', kr: '₩24,610（クッキー20個）/ ₩28,990（14袋）', gl: '¥2,590–¥3,000（Qoo10日本1〜3位）', fit: '日・米（+231%）', badge: 'b-risk', flag: '豚共用ライン注意',
+        complaint: 'クッキー＆クリーム味は「甘すぎる」評価あり。Costco韓国表示でコラーゲン由来未記載・豚肉等と同一工場製造。',
+        action: '日本・米国のジム／オフィス需要に最適。まずはグレイン・チョコ系から少量テスト推奨。中東向けハラール訴求は不可。' },
+      { name: 'ドバイもちクッキー（Dujjonku / 두쫀쿠）', cat: '韓国スイーツ · 短期トレンド', kr: '約₩3,000（CUコンビニ参考）', gl: '¥3,500（Qoo10日本5位）', fit: '日・米SNS話題', badge: 'b-warn', flag: '賞味期限・過剰在庫リスク',
+        complaint: '本家$15〜20品に比べコンビニ版はクリーム薄め・カダイフ食感弱め。韓国では2ヶ月ごとに流行が交代。',
+        action: '大量発注はNG！予約限定の小ロット販売か、長期保存できる多層スナック（タートルチップス等）へ展開推奨。', full: true }
+    ]
+  },
+  ar: {
+    dir: 'rtl',
+    brandSub: 'تقرير أسبوعي موثّق من سيول لتجّار التجزئة · مكتب أبحاث Chef K',
+    pill: '● العدد التجريبي #01 · تم التحقق في 27 ديسمبر 2026',
+    h1: 'لا تخمّن أي المنتجات الكورية ستنجح فعلًا في سوقك.',
+    lead: 'كل يوم اثنين نرسل لتجّار التجزئة في الخليج والشرق الأوسط وأمريكا وأوروبا واليابان 5 منتجات كورية رائجة وموثّقة — بالأسعار الفعلية في كوريا، فجوات الأسعار، شكاوى المشترين الحقيقية، وتنبيهات الحلال والتنظيم. بدون مخزون وبدون مبالغة.',
+    ctaPrimary: 'اطلب العدد التجريبي المجاني #02 ←',
+    ctaSecondary: 'اقرأ العدد #01 أدناه',
+    k1: 'منتجات شعر رائجة بكوريا غير متوفرة عالميًا',
+    k2: 'نمو مبيعات أمبولات الشعر في بريطانيا سنويًا',
+    k3: 'نمو مشروبات البروتين الكورية بأمريكا سنويًا',
+    k4: 'منشورات 2026 عن كوكيز دبي المطاطي',
+    sec1: 'العدد #01 — نظرة سريعة على 5 منتجات موثّقة',
+    sec1Note: 'مصادر محدثة في 27-12-2026 · سعر الصرف التقريبي: ₩1,320 للدولار (مرجع المركزي الأوروبي 4 ديسمبر)',
+    th1: 'المنتج', th2: 'سعر كوريا (موثّق)', th3: 'مرجع السعر العالمي', th4: 'أفضل سوق', th5: 'تنبيه الحلال / المخاطر',
+    sec2: 'شكاوى المشترين الحقيقية ونصائح عملية للتجار',
+    sec2Note: 'نعرض العيوب والتقييمات السلبية بوضوح لتجنّب المرتجعات وتكدّس المخزون.',
+    sec3: 'خطط الاشتراك التجريبية (قائمة انتظار — لا يوجد دفع اليوم)',
+    sec3Note: 'أسعار إرشادية مبدئية لتجار التجزئة والمتاجر الإلكترونية.',
+    perMo: ' / شهريًا', joinWait: 'انضم لقائمة الانتظار',
+    t1n: 'تجزئة اليابان', t2n: 'أمريكا وأوروبا', t3n: 'الشرق الأوسط (فحص الحلال)',
+    t1l: ['4 نشرات أسبوعية باليابانية شهريًا', 'مقارنة أسعار Qoo10 وسيول', 'صياغات جاهزة لتوضيح العيوب للعملاء'],
+    t2l: ['4 نشرات أسبوعية بالإنجليزية (أمريكا/أوروبا)', 'رصد فجوات المنتجات غير المصدّرة', 'تنبيهات FDA وEU CPNP'],
+    t3l: ['4 نشرات ثنائية اللغة (عربي + إنجليزي)', 'فحص المشتقات الحيوانية والكحول وخطوط الإنتاج', 'اقتراح بدائل صديقة للحلال'],
+    honesty: '<strong>إفصاح الشفافية والمصادر:</strong> هذا العدد التجريبي #01 أُعدّ بشكل مستقل في 27 ديسمبر 2026 استنادًا إلى بيانات عامة من Olive Young وبيانات CJ Newsroom وQoo10 Japan وMoneyToday×Embrain وGlowpick وHwahae وCostco Korea وإفصاحات Anua/celimax الرسمية. نحن لا نبيع المخزون ولا نصدر شهادات حلال رسمية؛ يرجى التحقق مباشرة من الموزّعين المعتمدين بخصوص الحد الأدنى للطلب وشهادات الحلال والأنظمة المحلية.',
+    skus: [
+      { name: 'سيروم Anua PDRN بحمض الهيالورونيك 100 (30 مل)', cat: 'عناية بالبشرة · PDRN', kr: '₩27,400–₩27,500 (عبوتان + هدية)', gl: 'US$45.74–$45.88 (عبوتان عالميًا)', fit: 'أمريكا · أوروبا · اليابان', badge: 'b-warn', flag: 'DNA سلمون (غير نباتي)',
+        complaint: 'بعض العملاء أشاروا إلى لزوجة خفيفة. اسم «100» لا يعني تركيز 100% بل 100 ppm (0.01%) فقط. ليس بديلًا لعلاجات التجديد الطبية.',
+        action: 'سوّق له كسيروم ترطيب وإشراقة، وابدأ بالعبوة المفردة 30 مل. تحقّق من تقبّل عملاء الخليج للمكوّن المشتق من السمك.' },
+      { name: 'بوستر celimax Retinal Shot 15ml', cat: 'عناية بالبشرة · تباطؤ الشيخوخة', kr: '₩28,500 رسمي / ₩30,000 قائمة', gl: 'US$17.50–$18.48 (عالميًا)', fit: 'اليابان · أمريكا · أوروبا', badge: 'b-risk', flag: 'تهيّج محتمل · قيود أوروبا',
+        complaint: 'يختلف عن Retinol 30ml! تركيز Retinal 0.1% مع إبر دقيقة قد يسبّب وخزًا وتقشّرًا للبشرة الحساسة، وغير موصى به للحامل.',
+        action: 'ضع تنبيهًا واضحًا: «يُستخدم يومًا بعد يوم في أول أسبوعين مع واقي شمس صباحًا» لتقليل الشكاوى.' },
+      { name: 'ماسك الشعر UNOVE Deep Damage Repair (207 مل)', cat: 'عناية بالشعر · فجوة تصدير', kr: '₩16,500 عرض / ₩22,000 قائمة', gl: 'US$34.76–$72.00 (عبوتان 320 مل)', fit: 'أوروبا وبريطانيا (×11)', badge: 'b-ok', flag: 'تجنّب فروة الرأس الدهنية',
+        complaint: 'قوام ثقيل وغني بالسيليكون قد يُثقل الشعر الدهني أو يسبب حبوبًا على الرقبة/الظهر؛ عطر زهري قوي ومستمر.',
+        action: 'فرصة ممتازة! وجّهه فقط لأطراف الشعر المصبوغ والتالف مع تعليمات «بعيدًا عن فروة الرأس».' },
+      { name: 'بسكويت وشيك البروتين LABNOSH', cat: 'أغذية صحية · سناك', kr: '₩24,610 (20 قطعة) / ₩28,990 (14 كيسًا)', gl: '¥2,590–¥3,000 (Qoo10 اليابان #1–3)', fit: 'اليابان · أمريكا (+231%)', badge: 'b-risk', flag: 'غير موثّق حلال (خط إنتاج مشترك)',
+        complaint: 'بعض النكهات شديدة الحلاوة. ملصق Costco Korea يذكر كولاجين ببتيد دون تحديد مصدره ومصنعًا مشتركًا مع لحم الخنزير.',
+        action: 'مناسب جدًا لليابان وأمريكا؛ لا تسوّقه كحلال في الخليج دون شهادة رسمية من المورّد.' },
+      { name: 'كوكيز دبي المطاطي (Dujjonku)', cat: 'حلويات · ترند سريع', kr: 'حوالي ₩3,000 (متاجر CU)', gl: '¥3,500 (Qoo10 اليابان #5)', fit: 'اليابان · محتوى السوشيال', badge: 'b-warn', flag: 'تلف سريع · فجوة جودة',
+        complaint: 'النسخ التجارية أقل جودة من النسخة الأصلية (15–20$). دورة الترند الكوري تتغيّر كل شهرين تقريبًا.',
+        action: 'لا تطلب كميات ضخمة! اختبره بحجوزات مسبقة محدودة وتحقّق من مصدر الجيلاتين الحلال لكل منتج.', full: true }
+    ]
+  }
+};
+
+function render(lang) {
+  const d = DATA[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = d.dir;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.dataset.i18n;
+    if (d[k]) el.innerHTML = d[k];
+  });
+  document.getElementById('skuTable').innerHTML = d.skus.map(s => `
+    <tr>
+      <td><span class="sku-name">${s.name}</span><span class="sku-cat">${s.cat}</span></td>
+      <td>${s.kr}</td>
+      <td>${s.gl}</td>
+      <td>${s.fit}</td>
+      <td><span class="badge ${s.badge}">${s.flag}</span></td>
+    </tr>
+  `).join('');
+  document.getElementById('skuCards').innerHTML = d.skus.map(s => `
+    <article class="card ${s.full ? 'full' : ''}">
+      <div class="card-top">
+        <div>
+          <div class="card-title">${s.name}</div>
+          <div class="sku-cat">${s.cat} · ${s.fit}</div>
+        </div>
+        <span class="badge ${s.badge}">${s.flag}</span>
+      </div>
+      <div class="price-row"><strong>KR:</strong> ${s.kr} &nbsp;|&nbsp; <strong>Global/JP:</strong> ${s.gl}</div>
+      <div class="warn-box"><div class="sub-h">${lang==='ja'?'実際の不満・リスク':lang==='ar'?'شكاوى ومخاطر موثّقة':'Verified Complaints & Limitations'}</div>${s.complaint}</div>
+      <div class="tip-box"><div class="sub-h">${lang==='ja'?'バイヤー推奨アクション':lang==='ar'?'توصية عملية للتاجر':'Retailer Action Tip'}</div>${s.action}</div>
+    </article>
+  `).join('');
+  ['t1l','t2l','t3l'].forEach(id => {
+    document.getElementById(id).innerHTML = d[id].map(x => `<li>✓ ${x}</li>`).join('');
+  });
+}
+
+document.querySelectorAll('.lang-btn').forEach(b => b.addEventListener('click', () => render(b.dataset.lang)));
+render('en');
+</script>
+</body>
+</html>
