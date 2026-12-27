@@ -566,6 +566,7 @@ html[dir="rtl"] .skip-link:focus { left: auto; right: 0; }
 body { font-size: 1rem; line-height: 1.65; }
 h1, h2, h3, h4 { font-family: var(--serif); }
 .btn, .site-nav a, .chip, .tool-btn, .hqn a, .hqn button { min-height: 44px; }
+.hero-count { margin: 10px 0 0; font-size: .9rem; color: var(--muted); }
 .btn { padding: 11px 18px; }
 .site-nav a { display: inline-flex; align-items: center; }
 .tool-btn { font: inherit; font-weight: 800; font-size: .86rem; min-width: 44px; padding: 8px 10px; border-radius: 999px; border: 1.5px solid var(--green); background: var(--paper); color: var(--green); cursor: pointer; line-height: 1; display: inline-flex; align-items: center; justify-content: center; }
@@ -695,3 +696,4 @@ html[dir="rtl"] .cat-cover img { transform: none; }
 /* header: keep the tools and the language picker together on the right */
 .hub-tools ~ .ck-lang { margin-inline-start: 0 !important; }
 @media (max-width: 980px) { .hub-tools { margin-inline-start: 0; } .hub-tools ~ .ck-lang { margin-inline-start: auto !important; } }
+@media (min-width: 1200px) { .site-header .header-inner { max-width: 1320px; } }

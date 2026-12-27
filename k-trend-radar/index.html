@@ -563,6 +563,10 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
 [dir="rtl"] .kt-faq summary::after{float:left}
 [dir="rtl"] .kt-backtop{right:auto;left:14px}
 @media (prefers-reduced-motion: reduce){.p-card{transition:none}}
+.hero-free{margin:12px 0 0;font-size:13.5px;font-weight:800;color:var(--green)}
+.form-micro{display:inline-block;margin-left:8px;font-size:12px;font-weight:700;color:var(--muted)}
+[dir="rtl"] .form-micro{margin-left:0;margin-right:8px}
+.concept-card .btn{margin-right:6px}
 
 </style>
 <!-- KT-PREM:JSONLD -->
@@ -636,6 +640,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
         <a class="btn btn-light" href="#margins" data-i18n="ctaMargin">Compare margins ↓</a>
         <button class="btn btn-light" type="button" id="heroJoinBtn" data-i18n="ctaJoin">Create Free Buyer Account</button>
       </div>
+      <p class="hero-free" data-i18n="freeLine">Free to read — everything on this page is free today.</p>
     </div>
     <div class="hero-stats">
       <div class="stat-tile">
@@ -660,9 +665,9 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
   <!-- Trust Strip -->
   <section class="trust-strip">
     <div class="trust-item"><span class="trust-ico">🏷️</span><div><strong data-i18n="tr1t">Real Seoul Prices</strong><span data-i18n="tr1d">Checked against Olive Young KR &amp; CU</span></div></div>
-    <div class="trust-item"><span class="trust-ico">🔍</span><div><strong data-i18n="tr2t">Honest Bad Reviews</strong><span data-i18n="tr2d">We show side effects &amp; flop risks</span></div></div>
-    <div class="trust-item"><span class="trust-ico">☪️</span><div><strong data-i18n="tr3t">Halal &amp; EU Check</strong><span data-i18n="tr3d">Animal DNA, pork line &amp; retinal flags</span></div></div>
-    <div class="trust-item"><span class="trust-ico">🌍</span><div><strong data-i18n="tr4t">Wholesale Bridge</strong><span data-i18n="tr4d">Quote requests for US · GCC · EU · JP</span></div></div>
+    <div class="trust-item"><span class="trust-ico">🔍</span><div><strong data-i18n="tr2t">Honest downsides, shown too</strong><span data-i18n="tr2d">We show irritation risks and weak sellers, too.</span></div></div>
+    <div class="trust-item"><span class="trust-ico">☪️</span><div><strong data-i18n="tr3t">Halal &amp; EU Check</strong><span data-i18n="tr3d">Pork-derived ingredients, animal testing &amp; retinal (vitamin A) warnings</span></div></div>
+    <div class="trust-item"><span class="trust-ico">🌍</span><div><strong data-i18n="tr4t">Wholesale Bridge</strong><span data-i18n="tr4d">Quote requests for the US · Gulf countries (GCC) · EU · Japan</span></div></div>
   </section>
 
 <!-- KT-PREM:MARGINS -->
@@ -714,7 +719,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
     </div>
     <div class="mg-form-row">
       <a class="btn btn-brand" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener"><span data-i18n="b2bBtn">Send a B2B inquiry (anonymous form) ↗</span></a>
-      <span class="mg-form-note" data-i18n="reqNote">Anonymous Google Form · no login required</span>
+      <span class="mg-form-note" data-i18n="reqNote">Free · 1 min · no login · anonymous Google Form</span>
     </div>
   </section>
   <!-- /KT-PREM:MARGINS -->
@@ -728,8 +733,159 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
     </div>
   </div>
 
-  <div class="product-grid" id="productGrid"></div>
-  <div class="empty-state" id="emptyState" data-i18n="emptyTxt">No matching products found. Try another keyword or switch category!</div>
+  <div class="product-grid" id="productGrid">
+      <article class="p-card" id="sku-silicone-collapsible">
+        <div class="p-spec-head kitchen">
+          <div class="p-spec-left">
+            <span class="p-rank">#01</span>
+            <span class="p-badge-inline">🔥 Low MOQ 100 Sets</span>
+          </div>
+          <button class="wish-btn-inline " type="button" onclick="toggleWish('silicone-collapsible')" aria-label="Save item">♡</button>
+        </div>
+        <div class="p-body">
+          <div class="p-cat">K-Kitchenware B2B · Collapsible Silicone</div>
+          <h3 class="p-title">Collapsible Microwave Silicone Food Container &amp; Cooker</h3>
+          <div class="chip-row">
+            <span class="chip green">Tariff-Safe · Halal-Neutral</span>
+            <span class="chip blue">US 69.7% Share</span>
+          </div>
+          <div class="price-box">
+            <div class="price-col"><small>MOQ / Scale</small><strong>MOQ 100 sets</strong><small>FOB quoted by qty (KR)</small></div>
+            <div class="price-arrow">→</div>
+            <div class="price-col" style="text-align:end;"><small>Key Edge</small><strong style="color:var(--green);">US · EU · ME · JP</strong><small>Flat-pack saves air freight</small></div>
+          </div>
+          <p class="p-note"><strong>Honest check:</strong> Check FDA / LFGB food-contact test certificates before retail launch; confirm custom color lead time.</p>
+          <div class="p-struct"><div class="p-row"><span class="p-k">Why It Trends</span><span class="p-v">Smart Chef K pick: -40°C to 260°C, tiny folded box cuts CBM shipping cost vs heavy ceramic pots!</span></div><div class="p-row"><span class="p-k">Target Margin / Commission</span><span class="p-v">Kitchen affiliate: YesStyle up to 10% · iHerb 5–25% · B2B FOB resale margin set by your quote</span></div></div>
+          <div class="p-actions">
+            <div class="p-link-lbl">Official Link</div>
+            <a class="btn-official" href="https://www.gobizkorea.com/products/GDS_GS2017110615562" target="_blank" rel="noopener noreferrer">Open B2B Listing — GobizKOREA ↗</a>
+            <button class="btn-card" type="button" onclick="requestQuote('Collapsible Microwave Silicone Food Container &amp; Cooker')">Request Sourcing Quote</button>
+            <button class="btn-card-sec" type="button" onclick="toggleWish('silicone-collapsible')">♡ Save</button>
+          </div>
+        </div>
+      </article>
+      <article class="p-card" id="sku-sillymann-ceramic">
+        <div class="p-spec-head kitchen">
+          <div class="p-spec-left">
+            <span class="p-rank">#02</span>
+            <span class="p-badge-inline">⭐ PFAS-Free 3-in-1</span>
+          </div>
+          <button class="wish-btn-inline " type="button" onclick="toggleWish('sillymann-ceramic')" aria-label="Save item">♡</button>
+        </div>
+        <div class="p-body">
+          <div class="p-cat">K-Kitchenware B2B · Ceramic Multi Cooker</div>
+          <h3 class="p-title">Sillymann Easyway Metal Compact 3-in-1 Multi Cooker (WTK090)</h3>
+          <div class="chip-row">
+            <span class="chip green">PFAS / Lead / Cadmium Free</span>
+            <span class="chip blue">US · EU · JP</span>
+          </div>
+          <div class="price-box">
+            <div class="price-col"><small>MOQ / Scale</small><strong>MOQ Negotiable</strong><small>FOB quote · GobizKOREA</small></div>
+            <div class="price-arrow">→</div>
+            <div class="price-col" style="text-align:end;"><small>Key Edge</small><strong style="color:var(--green);">5.9 kg / Set</strong><small>Pot + Pan + Grill + Steamer</small></div>
+          </div>
+          <p class="p-note"><strong>Honest check:</strong> Weight is 5.9 kg per set — ship sea/consolidated freight, not express single-unit air parcel. Glass lid not oven-safe.</p>
+          <div class="p-struct"><div class="p-row"><span class="p-k">Why It Trends</span><span class="p-v">Stackable aluminum die-cast ceramic coating avoids the 50% US steel tariff while riding the PFAS-free boom!</span></div><div class="p-row"><span class="p-k">Target Margin / Commission</span><span class="p-v">Kitchen affiliate: YesStyle up to 10% · Coupang Partners 3% (KR) · B2B FOB margin by quote</span></div></div>
+          <div class="p-actions">
+            <div class="p-link-lbl">Official Link</div>
+            <a class="btn-official" href="https://www.gobizkorea.com/products/GDS_GS2025032446212" target="_blank" rel="noopener noreferrer">Open B2B Listing — GobizKOREA (Sillymann) ↗</a>
+            <button class="btn-card" type="button" onclick="requestQuote('Sillymann Easyway Metal Compact 3-in-1 Multi Cooker (WTK090)')">Request Sourcing Quote</button>
+            <button class="btn-card-sec" type="button" onclick="toggleWish('sillymann-ceramic')">♡ Save</button>
+          </div>
+        </div>
+      </article>
+      <article class="p-card" id="sku-hanil-stainless">
+        <div class="p-spec-head kitchen">
+          <div class="p-spec-left">
+            <span class="p-rank">#03</span>
+            <span class="p-badge-inline">🇦🇪 UAE $37.6M Market</span>
+          </div>
+          <button class="wish-btn-inline " type="button" onclick="toggleWish('hanil-stainless')" aria-label="Save item">♡</button>
+        </div>
+        <div class="p-body">
+          <div class="p-cat">K-Kitchenware B2B · Posco 5/7-Ply Steel</div>
+          <h3 class="p-title">HANIL Korean Posco 5/7-Ply Stainless Cookware (Pots &amp; Pans)</h3>
+          <div class="chip-row">
+            <span class="chip rose">⚠️ US 50% Steel Tariff!</span>
+            <span class="chip blue">UAE · EU · JP</span>
+          </div>
+          <div class="price-box">
+            <div class="price-col"><small>MOQ / Scale</small><strong>MOQ 500 EA</strong><small>KOTRA PayVerse supported</small></div>
+            <div class="price-arrow">→</div>
+            <div class="price-col" style="text-align:end;"><small>Key Edge</small><strong style="color:var(--green);">Ex-Fissler OEM</strong><small>Premium retail ticket</small></div>
+          </div>
+          <p class="p-note"><strong>Honest check:</strong> Since June 2025, stainless cookware exported to the US faces a 50% steel tariff (excluded from the 15% US-KR cap).</p>
+          <div class="p-struct"><div class="p-row"><span class="p-k">Why It Trends</span><span class="p-v">Pitch this to UAE (#4 KR kitchen export market!), EU, and Japan buyers — NOT US! Confirm HS code before quoting.</span></div><div class="p-row"><span class="p-k">Target Margin / Commission</span><span class="p-v">Kitchen affiliate: YesStyle up to 10% · Coupang Partners 3% (KR) · premium B2B ticket — check the 50% US tariff first</span></div></div>
+          <div class="p-actions">
+            <div class="p-link-lbl">Official Link</div>
+            <a class="btn-official" href="https://buykorea.org/ec/prd/selectGoodsDetail.do?goodsSn=3115518" target="_blank" rel="noopener noreferrer">Open B2B Listing — BuyKOREA (KOTRA) ↗</a>
+            <button class="btn-card" type="button" onclick="requestQuote('HANIL Korean Posco 5/7-Ply Stainless Cookware (Pots &amp; Pans)')">Request Sourcing Quote</button>
+            <button class="btn-card-sec" type="button" onclick="toggleWish('hanil-stainless')">♡ Save</button>
+          </div>
+        </div>
+      </article>
+      <article class="p-card" id="sku-stylekorean-b2b">
+        <div class="p-spec-head beauty">
+          <div class="p-spec-left">
+            <span class="p-rank">#04</span>
+            <span class="p-badge-inline">🏆 #1 KR Export Engine</span>
+          </div>
+          <button class="wish-btn-inline " type="button" onclick="toggleWish('stylekorean-b2b')" aria-label="Save item">♡</button>
+        </div>
+        <div class="p-body">
+          <div class="p-cat">K-Beauty B2B · Multi-Brand Wholesale</div>
+          <h3 class="p-title">StyleKorean Wholesale — Top Export K-Beauty Portfolio (175 Countries)</h3>
+          <div class="chip-row">
+            <span class="chip green">Formal Customs Docs</span>
+            <span class="chip blue">175 Countries</span>
+          </div>
+          <div class="price-box">
+            <div class="price-col"><small>MOQ / Scale</small><strong>327.8B KRW / Q1</strong><small>Silicon2 Q1 2026 filing</small></div>
+            <div class="price-arrow">→</div>
+            <div class="price-col" style="text-align:end;"><small>Key Edge</small><strong style="color:var(--green);">94.6% B2B Rev</strong><small>24h live stock &amp; customs</small></div>
+          </div>
+          <p class="p-note"><strong>Honest check:</strong> Requires business buyer verification; individual low-volume orders belong on retail/YesStyle affiliate tracks instead.</p>
+          <div class="p-struct"><div class="p-row"><span class="p-k">Why It Trends</span><span class="p-v">Use Silicon2/StyleKorean for Anua, celimax &amp; UNOVE bulk supply — skip buying retail on Coupang with zero margin!</span></div><div class="p-row"><span class="p-k">Target Margin / Commission</span><span class="p-v">K-beauty affiliate: Olive Young Global 5–13% · Stylevana 5–10% · iHerb 5–25% · wholesale → retail resale margin is yours</span></div></div>
+          <div class="p-actions">
+            <div class="p-link-lbl">Official Link</div>
+            <a class="btn-official" href="https://www.siliconii.com/en/business/b2b" target="_blank" rel="noopener noreferrer">Open B2B Portal — Silicon2 / StyleKorean ↗</a>
+            <button class="btn-card" type="button" onclick="requestQuote('StyleKorean Wholesale — Top Export K-Beauty Portfolio (175 Countries)')">Request Sourcing Quote</button>
+            <button class="btn-card-sec" type="button" onclick="toggleWish('stylekorean-b2b')">♡ Save</button>
+          </div>
+        </div>
+      </article>
+      <article class="p-card" id="sku-umma-b2b">
+        <div class="p-spec-head beauty">
+          <div class="p-spec-left">
+            <span class="p-rank">#05</span>
+            <span class="p-badge-inline">🚀 $500 First Order</span>
+          </div>
+          <button class="wish-btn-inline " type="button" onclick="toggleWish('umma-b2b')" aria-label="Save item">♡</button>
+        </div>
+        <div class="p-body">
+          <div class="p-cat">K-Beauty B2B · Fast Small-Batch Wholesale</div>
+          <h3 class="p-title">UMMA K-Beauty Wholesale — 180+ Brands &amp; U-Quick 48h Dispatch</h3>
+          <div class="chip-row">
+            <span class="chip amber">Check Halal per SKU</span>
+            <span class="chip blue">150+ Countries</span>
+          </div>
+          <div class="price-box">
+            <div class="price-col"><small>MOQ / Scale</small><strong>MOA $500 First</strong><small>Free wholesale signup</small></div>
+            <div class="price-arrow">→</div>
+            <div class="price-col" style="text-align:end;"><small>Key Edge</small><strong style="color:var(--green);">Payoneer OK</strong><small>U-Quick MOQ 5 units / SKU</small></div>
+          </div>
+          <p class="p-note"><strong>Honest check:</strong> Minimum order is $500 first order ($700 re-orders). Import duties are buyer’s responsibility (EXW / DAP terms).</p>
+          <div class="p-struct"><div class="p-row"><span class="p-k">Why It Trends</span><span class="p-v">Easiest bridge for new US/EU/GCC indie shops: mix 5-unit U-Quick testers before placing big brand orders.</span></div><div class="p-row"><span class="p-k">Target Margin / Commission</span><span class="p-v">K-beauty affiliate: Olive Young Global 5–13% · Stylevana 5–10% · iHerb 5–25% · small-batch wholesale margin is yours</span></div></div>
+          <div class="p-actions">
+            <div class="p-link-lbl">Official Link</div>
+            <a class="btn-official" href="https://umma.io/blog/umma-faq-everything-you-need-to-know/" target="_blank" rel="noopener noreferrer">Open B2B Portal — UMMA Wholesale ↗</a>
+            <button class="btn-card" type="button" onclick="requestQuote('UMMA K-Beauty Wholesale — 180+ Brands &amp; U-Quick 48h Dispatch')">Request Sourcing Quote</button>
+            <button class="btn-card-sec" type="button" onclick="toggleWish('umma-b2b')">♡ Save</button>
+          </div>
+        </div>
+      </article>
+  </div>
+  <div class="empty-state" id="emptyState" aria-live="polite"></div>
   </div>
 
   <!-- Under-$3 K-Kitchen Concept Preview (Clearly labeled Unbranded AI Visuals) -->
@@ -750,7 +906,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
         <div class="concept-kicker" data-i18n="c1k">~$1.50 KR Retail Trend</div>
         <div class="concept-title" data-i18n="c1t">No-Touch Silicone Cooking Tongs</div>
         <div class="concept-desc" data-i18n="c1d">Built-in stand keeps messy tips elevated off the countertop. Ultra-lightweight silicone ideal for air-freight bundles.</div>
-        <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener" data-i18n="cBtn">Request B2B Match</a>
+        <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener" data-i18n="cBtn">Request B2B Match</a><span class="form-micro" data-i18n="cBtnNote">Free · 1 min · no login</span>
       </div>
     </article>
     <article class="concept-card">
@@ -762,7 +918,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
         <div class="concept-kicker" data-i18n="c2k">~$2.20 KR Retail Trend</div>
         <div class="concept-title" data-i18n="c2t">3-Fold Collapsible Meal-Prep Box</div>
         <div class="concept-desc" data-i18n="c2d">Folds flat into small drawers and expands for microwave use with a built-in steam vent lid. High impulse appeal.</div>
-        <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener" data-i18n="cBtn">Request B2B Match</a>
+        <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener" data-i18n="cBtn">Request B2B Match</a><span class="form-micro" data-i18n="cBtnNote">Free · 1 min · no login</span>
       </div>
     </article>
     <article class="concept-card">
@@ -774,7 +930,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
         <div class="concept-kicker" data-i18n="c3k">~$1.50 KR Retail Trend</div>
         <div class="concept-title" data-i18n="c3t">Foldable Silicone Air-Fryer Liner</div>
         <div class="concept-desc" data-i18n="c3d">Ridged oil-drain base with twin side handles. Reusable swap for disposable paper liners, lightweight &amp; unbreakable.</div>
-        <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener" data-i18n="cBtn">Request B2B Match</a>
+        <a class="btn btn-light" href="https://docs.google.com/forms/d/e/1FAIpQLScGZ8BxJ77tL_yNL8JgP96w8xvePf80ADw0SNu7T3aPd05mNw/viewform" target="_blank" rel="noopener" data-i18n="cBtn">Request B2B Match</a><span class="form-micro" data-i18n="cBtnNote">Free · 1 min · no login</span>
       </div>
     </article>
   </div>
@@ -842,7 +998,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
         <h2 id="faq-title" data-i18n="faqTitle">Quick answers</h2>
       </div>
     </div>
-    <div class="kt-faq"><details><summary data-i18n="faqQ1">Q1</summary><p data-i18n="faqA1">A1</p></details><details><summary data-i18n="faqQ2">Q2</summary><p data-i18n="faqA2">A2</p></details><details><summary data-i18n="faqQ3">Q3</summary><p data-i18n="faqA3">A3</p></details><details><summary data-i18n="faqQ4">Q4</summary><p data-i18n="faqA4">A4</p></details><details><summary data-i18n="faqQ5">Q5</summary><p data-i18n="faqA5">A5</p></details></div>
+    <div class="kt-faq"><details><summary data-i18n="faqQ1">Is this page free?</summary><p data-i18n="faqA1">Yes. All cards, the margin table and the official links are free to read. There are no subscriptions charged today.</p></details><details><summary data-i18n="faqQ2">Were the rates and figures verified?</summary><p data-i18n="faqA2">Yes. Tariff and export figures were checked on Dec 27, 2026 (KOSME SI-05, Silicon2 Q1 2026), and affiliate commission rates on official program pages on Dec 28, 2026. Rates can change — always confirm on the official page.</p></details><details><summary data-i18n="faqQ3">How do I request a wholesale quote?</summary><p data-i18n="faqA3">Use the anonymous Google Form linked on every card. No login or email address is shown on this page.</p></details><details><summary data-i18n="faqQ4">Can I resell Daiso products?</summary><p data-i18n="faqA4">No. Daiso direct resale and purchasing agency are prohibited. Daiso-style items here are demand references only.</p></details><details><summary data-i18n="faqQ5">Are the concept images real products?</summary><p data-i18n="faqA5">No. They are clearly labelled unbranded AI concept illustrations for demand testing, matched to GobizKOREA / BuyKOREA B2B suppliers.</p></details></div>
   </section>
   <!-- /KT-PREM:FAQ -->
 
@@ -1296,18 +1452,19 @@ const I18N = {
     "heroSub": "Skip low-margin convenience-store snacks. Connect directly with verified Korean B2B wholesale platforms (GobizKOREA, BuyKOREA, StyleKorean Wholesale, UMMA) — complete with 2026 US tariff & halal flags.",
     "ctaShop": "Browse 5 B2B Winners →",
     "ctaJoin": "Create Free Buyer Account",
+    "freeLine": "Free to read — everything on this page is free today.",
     "k1": "KR kitchenware online export YoY (2025)",
     "k2": "Avg $/kg online vs $7.40 offline freight",
     "k3": "Silicon2 Q1 2026 revenue from B2B export",
     "k4": "US steel tariff alert on stainless pans",
     "tr1t": "Real B2B Portals",
     "tr1d": "GobizKOREA · BuyKOREA · Silicon2",
-    "tr2t": "2026 Tariff Flags",
-    "tr2d": "US 50% steel tariff warnings",
-    "tr3t": "Halal & Safety",
-    "tr3d": "PFAS-free · FDA/LFGB · SKU checks",
-    "tr4t": "Zero Inventory",
-    "tr4d": "Direct quotes US · UAE · EU · JP",
+    "tr2t": "Honest downsides, shown too",
+    "tr2d": "We show irritation risks and weak sellers, too.",
+    "tr3t": "Halal & EU Check",
+    "tr3d": "Pork-derived ingredients, animal testing & retinal (vitamin A) warnings",
+    "tr4t": "Wholesale Bridge",
+    "tr4d": "Quote requests for the US · Gulf countries (GCC) · EU · Japan",
     "gridTitle": "B2B Export Winners — Issue #02 (3 Kitchen + 2 K-Beauty)",
     "gridSub": "No AI product photos · Official B2B portals verified Dec 27, 2026 · Sources: KOSME SI-05 & Silicon2 Q1 2026 filing",
     "krLbl": "MOQ / Scale",
@@ -1362,6 +1519,7 @@ const I18N = {
     "c3t": "Foldable Silicone Air-Fryer Liner",
     "c3d": "Ridged oil-drain base with twin side handles. Reusable swap for disposable paper liners, lightweight & unbreakable.",
     "cBtn": "Request B2B Match",
+    "cBtnNote": "Free · 1 min · no login",
     "hubTitle": "📚 Explore Chef K's 30 Live eBooks & Art Packs",
     "hubDesc": "Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books & Coloring Books in English & Arabic — instant downloads on Payhip ($4.99–$8.99).",
     "hubBtn": "Visit Digital Library ↗",
@@ -1394,7 +1552,7 @@ const I18N = {
     "daisoDesc": "We do NOT resell Daiso goods or run a purchasing agency. Daiso-style items here are demand signals only.",
     "quoteToast": "Opening the anonymous request form…",
     "b2bBtn": "Send a B2B inquiry (anonymous form) ↗",
-    "reqNote": "Anonymous Google Form · no login required",
+    "reqNote": "Free · 1 min · no login · anonymous Google Form",
     "qnHome": "Home",
     "qnJp": "Japan Radar",
     "qnKr": "Korea Radar",
@@ -1435,18 +1593,19 @@ const I18N = {
     "heroSub": "低利益なコンビニ単品は除外。韓国政府系・上場企業の正規B2B卸（GobizKOREA・BuyKOREA・StyleKorean・UMMA）を、2026年関税・ハラール確認付きで厳選。",
     "ctaShop": "B2B厳選5件を見る →",
     "ctaJoin": "無料バイヤー登録",
+    "freeLine": "無料で閲覧 — このページの内容はすべて今日は無料です。",
     "k1": "韓国キッチン用品オンライン輸出前年比",
     "k2": "オンライン平均$/kg (コンテナ$7.40)",
     "k3": "Silicon2 2026 Q1 B2B売上比率",
     "k4": "米国ステンレス調理器具の鉄鋼関税注意",
     "tr1t": "正規B2B卸直結",
     "tr1d": "GobizKOREA・BuyKOREA・Silicon2",
-    "tr2t": "2026年関税警告",
-    "tr2d": "米国鉄鋼50%関税リスクを明記",
-    "tr3t": "安全・ハラール",
-    "tr3d": "PFASフリー・FDA/LFGB確認",
-    "tr4t": "在庫リスクゼロ",
-    "tr4d": "米・UAE・欧・日向け見積橋渡し",
+    "tr2t": "正直な欠点も掲載",
+    "tr2d": "刺激リスクや弱い売れ筋もお見せします",
+    "tr3t": "ハラール・EUチェック",
+    "tr3d": "豚由来成分・動物実験・レチナール（ビタミンA）警告",
+    "tr4t": "卸売ブリッジ",
+    "tr4d": "米国・湾岸諸国（GCC）・EU・日本への見積依頼",
     "gridTitle": "B2B輸出ヒット厳選 — 第2号 (キッチン3＋コスメ2)",
     "gridSub": "AI商品画像なし · 公式B2Bポータル確認: 2026-12-27 · 出典: 中小企業振興公団SI-05 / Silicon2決算",
     "krLbl": "MOQ / 規模",
@@ -1501,6 +1660,7 @@ const I18N = {
     "c3t": "折りたたみシリコン・エアフライヤー敷き",
     "c3d": "油落ち溝・両取っ手付き。使い捨て紙の代替として繰り返し洗浄可能。",
     "cBtn": "B2B同等品を相談",
+    "cBtnNote": "無料 · 1分 · ログイン不要",
     "hubTitle": "📚 Chef K 電子書籍・プランナー全30点",
     "hubDesc": "ゼロウェイスト料理本・2027年プランナー・絵本・塗り絵（英語・アラビア語対応）— Payhipで即時ダウンロード ($4.99〜$8.99)。",
     "hubBtn": "電子書籍ストアを見る ↗",
@@ -1533,7 +1693,7 @@ const I18N = {
     "daisoDesc": "ダイソー商品の直接転売・代理購入は行いません。ここでのダイソー風アイテムは需要の参考のみです。",
     "quoteToast": "匿名リクエストフォームを開きます…",
     "b2bBtn": "B2B問い合わせを送る（匿名フォーム）↗",
-    "reqNote": "匿名 Google フォーム · ログイン不要",
+    "reqNote": "無料 · 1分 · ログイン不要 · 匿名 Google フォーム",
     "qnHome": "ホーム",
     "qnJp": "日本レーダー",
     "qnKr": "韓国レーダー",
@@ -1574,18 +1734,19 @@ const I18N = {
     "heroSub": "تجاوز منتجات المتاجر الصغيرة منخفضة الهامش. اربط متجرك ببوابات الجملة الكورية الرسمية (GobizKOREA · BuyKOREA · StyleKorean · UMMA) مع تنبيهات رسوم 2026.",
     "ctaShop": "تصفّح 5 فرص B2B ←",
     "ctaJoin": "إنشاء حساب مجاني",
+    "freeLine": "مجاني للقراءة — كل ما في هذه الصفحة مجاني اليوم.",
     "k1": "نمو صادرات المطبخ الكوري أونلاين",
     "k2": "متوسط السعر/كجم مقابل $7.40 بحرًا",
     "k3": "نسبة مبيعات Silicon2 بالجملة (Q1)",
     "k4": "تحذير رسوم الصلب الأمريكية على الستانلس",
     "tr1t": "بوابات B2B رسمية",
     "tr1d": "GobizKOREA · BuyKOREA · Silicon2",
-    "tr2t": "تنبيهات الجمارك",
-    "tr2d": "رسوم الصلب 50% في أمريكا",
-    "tr3t": "الأمان والحلال",
-    "tr3d": "خالٍ من PFAS وشهادات FDA/LFGB",
-    "tr4t": "بدون مخزون",
-    "tr4d": "عروض لأمريكا والإمارات وأوروبا واليابان",
+    "tr2t": "عيوب صريحة أيضاً",
+    "tr2d": "نعرض مخاطر التهيج والمنتجات ضعيفة البيع أيضاً",
+    "tr3t": "فحص الحلال والاتحاد الأوروبي",
+    "tr3d": "مكونات مشتقة من الخنزير، اختبارات الحيوان، وتحذيرات الريتينال (فيتامين أ)",
+    "tr4t": "جسر الجملة",
+    "tr4d": "طلبات عروض الأسعار للولايات المتحدة ودول الخليج (GCC) والاتحاد الأوروبي واليابان",
     "gridTitle": "أقوى منتجات التصدير B2B — العدد #02 (3 مطبخ + 2 جمال)",
     "gridSub": "بدون صور AI · بوابات رسمية موثّقة 27-12-2026 · المصادر: KOSME SI-05 وتقرير Silicon2",
     "krLbl": "الحد الأدنى / الحجم",
@@ -1640,6 +1801,7 @@ const I18N = {
     "c3t": "بطانة قلاية هوائية سيليكون قابلة للطي",
     "c3d": "قاعدة مضلعة لتصفية الزيت مع مقابض جانبية — بديل قابل لإعادة الاستخدام.",
     "cBtn": "اطلب مطابقة B2B",
+    "cBtnNote": "مجاني · دقيقة واحدة · بدون تسجيل دخول",
     "hubTitle": "📚 مكتبة Chef K الرقمية (30 منتجًا)",
     "hubDesc": "كتب الطبخ بدون هدر، مخطط 2027، قصص الأطفال وكتب التلوين بالإنجليزية والعربية عبر Payhip ($4.99–$8.99).",
     "hubBtn": "تصفح المكتبة الرقمية ↗",
@@ -1672,7 +1834,7 @@ const I18N = {
     "daisoDesc": "نحن لا نعيد بيع سلع دايسو ولا نقوم بالشراء بالوكالة. العناصر على طريقة دايسو هنا مؤشرات طلب فقط.",
     "quoteToast": "فتح نموذج الطلب المجهول…",
     "b2bBtn": "أرسل استفسار B2B (نموذج مجهول) ↗",
-    "reqNote": "نموذج Google مجهول · بدون تسجيل دخول",
+    "reqNote": "مجاني · دقيقة واحدة · بدون تسجيل دخول · نموذج Google مجهول",
     "qnHome": "الرئيسية",
     "qnJp": "رادار اليابان",
     "qnKr": "رادار كوريا",
@@ -1716,18 +1878,20 @@ const I18N = {
     "ctaShop": "B2B 수출 강자 5곳 보기 →",
     "ctaMargin": "마진 비교 보기 ↓",
     "ctaJoin": "무료 바이어 계정 만들기",
+    "freeLine": "무료로 읽기 — 이 페이지의 모든 내용은 오늘 무료입니다.",
+    "cBtnNote": "무료 · 1분 · 로그인 불필요",
     "k1": "한국 주방용품 온라인 수출 전년 대비 (2025)",
     "k2": "온라인 평균 $/kg vs 컨테이너 $7.40/kg",
     "k3": "Silicon2 2026 1분기 B2B 수출 매출 비중",
     "k4": "미국 스테인리스 조리기구 철강 관세 경고",
     "tr1t": "실제 B2B 포털",
     "tr1d": "GobizKOREA · BuyKOREA · Silicon2",
-    "tr2t": "2026 관세 표시",
-    "tr2d": "미국 철강 50% 관세 경고",
-    "tr3t": "할랄·안전",
-    "tr3d": "PFAS 무함유 · FDA/LFGB · SKU별 확인",
-    "tr4t": "재고 제로",
-    "tr4d": "미국 · UAE · EU · 일본 직거래 견적",
+    "tr2t": "솔직한 단점도 표시",
+    "tr2d": "자극 위험과 약한 판매자도 함께 보여드립니다",
+    "tr3t": "할랄·EU 체크",
+    "tr3d": "돼지 유래 성분, 동물 실험, 레티날(비타민 A) 경고",
+    "tr4t": "도매 브리지",
+    "tr4d": "미국 · 걸프 국가(GCC) · EU · 일본 견적 요청",
     "gridTitle": "B2B 수출 강자 — 이슈 #02 (주방 3 + K-뷰티 2)",
     "gridSub": "AI 제품 사진 없음 · 공식 B2B 포털 2026-12-27 확인 · 출처: KOSME SI-05 & Silicon2 2026 1분기 보고서",
     "krLbl": "최소주문 / 규모",
@@ -1811,7 +1975,7 @@ const I18N = {
     "daisoDesc": "다이소 상품 직접 재판매·구매대행은 하지 않습니다. 여기의 다이소풍 품목은 수요 신호로만 참고합니다.",
     "quoteToast": "익명 요청서를 엽니다…",
     "b2bBtn": "B2B 문의 보내기 (익명 폼) ↗",
-    "reqNote": "익명 Google Form · 로그인 불필요",
+    "reqNote": "무료 · 1분 · 로그인 불필요 · 익명 Google Form",
     "qnHome": "홈",
     "qnJp": "일본 레이더",
     "qnKr": "한국 레이더",
@@ -1975,7 +2139,8 @@ function renderGrid() {
   const csec = document.getElementById('conceptSection');
   if (pwrap) pwrap.style.display = currentCat === 'lifestyle' ? 'none' : '';
   if (csec) csec.style.display = (currentCat === 'all' || currentCat === 'lifestyle') ? '' : 'none';
-  document.getElementById('emptyState').style.display = filtered.length ? 'none' : 'block';
+  const emptyEl = document.getElementById('emptyState');
+  if (emptyEl) { emptyEl.textContent = filtered.length ? '' : t.emptyTxt; emptyEl.style.display = filtered.length ? 'none' : 'block'; }
   document.getElementById('wishCount').textContent = wishlist.length;
 
   grid.innerHTML = filtered.map(s => {
