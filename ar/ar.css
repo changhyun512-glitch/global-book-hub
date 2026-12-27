@@ -60,3 +60,14 @@ html[dir="rtl"] .price { font-family: "CairoAr", sans-serif; direction: ltr; uni
   .ar-grid { grid-template-columns: 1fr; }
   .ar-item { padding: 14px; }
 }
+
+/* v2 — Arabic full catalog covers (square kids covers, wide bundle collages) + preview grid */
+.ar-item img.sq { aspect-ratio: 1 / 1; }
+.ar-item img.wide { aspect-ratio: 2 / 1; object-fit: contain; background: var(--paper); }
+.ar-preview-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.ar-preview { margin: 0; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px; scroll-margin-top: 84px; }
+.ar-preview img { width: 100%; height: auto; display: block; border-radius: 10px; border: 1px solid var(--line); }
+.ar-preview figcaption { margin-top: 10px; font-size: .88rem; color: var(--muted); line-height: 1.6; }
+.ar-preview figcaption strong { font-family: "CairoAr", sans-serif; color: var(--text); }
+.ar-preview:target { outline: 3px solid var(--gold-2); outline-offset: 3px; }
+@media (max-width: 860px) { .ar-preview-grid { grid-template-columns: 1fr; } }
