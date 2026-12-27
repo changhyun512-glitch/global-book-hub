@@ -87,9 +87,11 @@ body.member .member-badge{display:inline-block}
 .stat{background:var(--card);border:2px solid var(--border);border-radius:14px;padding:8px 12px;box-shadow:3px 3px 0 var(--shadowc);font-size:12px;font-weight:800}
 .stat b{font-family:var(--serif);font-size:20px;display:block;line-height:1.1}
 .ticker{margin-top:18px;background:var(--sun);color:#15151b;border-top:2px solid var(--border);border-bottom:2px solid var(--border);padding:7px 10px;font-size:12px;font-weight:800;letter-spacing:.02em;white-space:nowrap;overflow:hidden}
-.ticker span{display:inline-block;animation:slide 40s linear infinite;padding-left:100%}
-@keyframes slide{to{transform:translateX(-100%)}}
-@media (prefers-reduced-motion: reduce){.ticker span{animation:none;padding-left:0;white-space:normal}}
+.ticker{direction:ltr;text-align:left}
+.ticker-track{display:inline-flex;width:max-content;animation:slide 40s linear infinite}
+.ticker-track > span{display:inline-block;flex:none;padding-right:3rem}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.ticker-track{display:block;width:auto;animation:none;white-space:normal}.ticker-track > span{display:block;padding-right:0;white-space:normal}.ticker-track > span + span{display:none}}
 
 /* section headings */
 .section{padding:30px 0 6px}
@@ -161,6 +163,7 @@ table.radar th,table.dtable th{background:var(--thead-bg);color:var(--thead-fg);
 table.radar td,table.dtable td{padding:10px;border-top:1px solid var(--line);vertical-align:top}
 table.radar td.num{font-family:var(--serif);font-weight:900;color:var(--red);font-size:15px;width:38px}
 .drop-name{display:block;font-family:var(--serif);font-size:16px;line-height:1.2;margin:4px 0}
+.tcard h3 bdi,.drop-name bdi,.venue bdi{unicode-bidi:isolate;direction:ltr}
 .venue{font-size:12px;color:var(--muted)}
 .badge-row{margin-top:4px;display:flex;flex-wrap:wrap;gap:4px}
 .badge,.rbadge{display:inline-block;font-size:10px;font-weight:800;border-radius:999px;padding:1px 8px;border:1.5px solid #15151b;color:#15151b;letter-spacing:.02em}
@@ -262,7 +265,6 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
 [dir="rtl"] .tcard .tno,[dir="rtl"] .tcard h3,[dir="rtl"] .tcard .tmeta,[dir="rtl"] .tcard .tlink{padding-left:0;padding-right:6px}
 [dir="rtl"] .callout{border-left:2px solid var(--border);border-right:6px solid var(--red)}
 [dir="rtl"] .callout.sun{border-right-color:var(--sun)}
-[dir="rtl"] .ticker span{animation-direction:reverse}
 [dir="rtl"] .plan ul,[dir="rtl"] .facts,[dir="rtl"] .callout ul,[dir="rtl"] .watch-list{padding-left:0;padding-right:18px}
 [dir="rtl"] .switch input:checked + .slider::before{transform:translateX(-20px)}
 
@@ -317,7 +319,7 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
       <div class="stat"><b>15</b><span data-i18n="stats.langs">languages</span></div>
       <div class="stat"><b>0</b><span data-i18n="stats.facts">made-up facts</span></div>
     </div>
-    <div class="ticker" aria-hidden="true"><span data-i18n="ticker">❄️ Dec 31 – Jan 1 · Seongsan sunrise · Gwangalli countdown &nbsp;·&nbsp; 🏮 Seoul Lantern Festival to Jan 31 (free) &nbsp;·&nbsp; 💄 Olive Young × Harry Potter pop-up from Dec 31 &nbsp;·&nbsp; 🚄 AREX ₩4,750 vs Express ₩13,000 &nbsp;·&nbsp; 🆓 Free palaces every Wednesday (not Gyeongbokgung) &nbsp;·&nbsp; 🧾 Tax refund from ₩15,000 &nbsp;·&nbsp; 📍 11 verified drops · Issue #001</span></div>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track"><span data-i18n="ticker">❄️ Dec 31 – Jan 1 · Seongsan sunrise · Gwangalli countdown &nbsp;·&nbsp; 🏮 Seoul Lantern Festival to Jan 31 (free) &nbsp;·&nbsp; 💄 Olive Young × Harry Potter pop-up from Dec 31 &nbsp;·&nbsp; 🚄 AREX ₩4,750 vs Express ₩13,000 &nbsp;·&nbsp; 🆓 Free palaces every Wednesday (not Gyeongbokgung) &nbsp;·&nbsp; 🧾 Tax refund from ₩15,000 &nbsp;·&nbsp; 📍 11 verified drops · Issue #001</span><span aria-hidden="true" data-i18n="ticker">❄️ Dec 31 – Jan 1 · Seongsan sunrise · Gwangalli countdown &nbsp;·&nbsp; 🏮 Seoul Lantern Festival to Jan 31 (free) &nbsp;·&nbsp; 💄 Olive Young × Harry Potter pop-up from Dec 31 &nbsp;·&nbsp; 🚄 AREX ₩4,750 vs Express ₩13,000 &nbsp;·&nbsp; 🆓 Free palaces every Wednesday (not Gyeongbokgung) &nbsp;·&nbsp; 🧾 Tax refund from ₩15,000 &nbsp;·&nbsp; 📍 11 verified drops · Issue #001</span></div></div>
   </section>
 
   <div class="wrap">
@@ -329,10 +331,10 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
 
       <article class="tcard c1">
         <div class="tno">DROP 01 / 11 · <span data-i18n="teaser.kicker">Free teaser · public</span></div>
-        <h3>2026 Seoul Lantern Festival (서울빛초롱축제)</h3>
+        <h3><bdi dir="ltr">2026 Seoul Lantern Festival (서울빛초롱축제)</bdi></h3>
         <div class="tmeta">
           <div><b data-i18n="teaser.when">When</b><span>Dec 11, 2026 – Jan 31, 2027 · 18:00–23:00 daily</span></div>
-          <div><b data-i18n="teaser.where">Where</b><span>Cheonggyecheon Stream, Jongno-gu (청계광장~삼일교)</span></div>
+          <div><b data-i18n="teaser.where">Where</b><span><bdi dir="ltr">Cheonggyecheon Stream, Jongno-gu (청계광장~삼일교)</bdi></span></div>
           <div><b data-i18n="teaser.price">Price</b><span>Free</span></div>
           <div><b data-i18n="teaser.access">Access</b><span>1.2 km walk, Cheonggye Plaza → Samilgyo · open daily</span></div>
         </div>
@@ -341,10 +343,10 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
 
       <article class="tcard c2">
         <div class="tno">DROP 02 / 11 · <span data-i18n="teaser.kicker">Free teaser · public</span></div>
-        <h3>2026 Gwanghwamun Market (광화문 마켓)</h3>
+        <h3><bdi dir="ltr">2026 Gwanghwamun Market (광화문 마켓)</bdi></h3>
         <div class="tmeta">
           <div><b data-i18n="teaser.when">When</b><span>Dec 11, 2026 – Jan 10, 2027 · Sun–Thu 17:30–22:00 · Fri–Sat 17:30–22:30 (Dec 31 to 00:30)</span></div>
-          <div><b data-i18n="teaser.where">Where</b><span>Gwanghwamun Plaza &amp; Sejong-ro Park, Jongno-gu</span></div>
+          <div><b data-i18n="teaser.where">Where</b><span><bdi dir="ltr">Gwanghwamun Plaza &amp; Sejong-ro Park, Jongno-gu</bdi></span></div>
           <div><b data-i18n="teaser.price">Price</b><span>Free entry · food &amp; goods extra (carousel free after stamp tour)</span></div>
           <div><b data-i18n="teaser.access">Access</b><span>Gwanghwamun Plaza south → Garden of Thanks &amp; Sejong-ro Park · Gwanghwamun Station (Line 5)</span></div>
         </div>
@@ -353,10 +355,10 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
 
       <article class="tcard c3">
         <div class="tno">DROP 05 / 11 · <span data-i18n="teaser.kicker">Free teaser · public</span></div>
-        <h3>Olive Young N Seongsu × Harry Potter Pop-Up</h3>
+        <h3><bdi dir="ltr">Olive Young N Seongsu × Harry Potter Pop-Up</bdi></h3>
         <div class="tmeta">
           <div><b data-i18n="teaser.when">When</b><span>Dec 31, 2026 – Jan 31, 2027</span></div>
-          <div><b data-i18n="teaser.where">Where</b><span>Olive Young N Seongsu, 13 Yeonmujang 7-gil, Seongdong-gu</span></div>
+          <div><b data-i18n="teaser.where">Where</b><span><bdi dir="ltr">Olive Young N Seongsu, 13 Yeonmujang 7-gil, Seongdong-gu</bdi></span></div>
           <div><b data-i18n="teaser.price">Price</b><span>Free entry · ~230 collab products from 50+ brands</span></div>
           <div><b data-i18n="teaser.access">Access</b><span>Olive Young N Seongsu 1F ‘Trend Fountain’ &amp; ‘Trend Pot’ + 13 major stores nationwide</span></div>
         </div>
@@ -431,8 +433,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">01</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d1"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">2026 Seoul Lantern Festival (서울빛초롱축제)</strong>
-            <div class="venue">Cheonggyecheon Stream, Jongno-gu (청계광장~삼일교)</div>
+            <strong class="drop-name"><bdi dir="ltr">2026 Seoul Lantern Festival (서울빛초롱축제)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Cheonggyecheon Stream, Jongno-gu (청계광장~삼일교)</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -455,8 +457,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">02</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d2"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">2026 Gwanghwamun Market (광화문 마켓)</strong>
-            <div class="venue">Gwanghwamun Plaza &amp; Sejong-ro Park, Jongno-gu</div>
+            <strong class="drop-name"><bdi dir="ltr">2026 Gwanghwamun Market (광화문 마켓)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Gwanghwamun Plaza &amp; Sejong-ro Park, Jongno-gu</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span><span class="badge badge-food">Food &amp; Markets</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -479,8 +481,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">03</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d3"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Seoul Light DDP 2026 Winter (서울라이트 DDP)</strong>
-            <div class="venue">Dongdaemun Design Plaza (DDP), Euljiro 281, Jung-gu</div>
+            <strong class="drop-name"><bdi dir="ltr">Seoul Light DDP 2026 Winter (서울라이트 DDP)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Dongdaemun Design Plaza (DDP), Euljiro 281, Jung-gu</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span><span class="badge badge-popups">Pop-ups &amp; Collabs</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -503,8 +505,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">04</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d4"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Seoul Plaza Ice Skating Rink (서울광장 스케이트장)</strong>
-            <div class="venue">Seoul Plaza (서울광장), Jung-gu</div>
+            <strong class="drop-name"><bdi dir="ltr">Seoul Plaza Ice Skating Rink (서울광장 스케이트장)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Seoul Plaza (서울광장), Jung-gu</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span><span class="badge badge-budget">Budget &amp; Free</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -527,8 +529,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">05</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d5"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Olive Young N Seongsu × Harry Potter Pop-Up</strong>
-            <div class="venue">Olive Young N Seongsu, 13 Yeonmujang 7-gil, Seongdong-gu</div>
+            <strong class="drop-name"><bdi dir="ltr">Olive Young N Seongsu × Harry Potter Pop-Up</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Olive Young N Seongsu, 13 Yeonmujang 7-gil, Seongdong-gu</bdi></div>
             <div class="badge-row"><span class="badge badge-popups">Pop-ups &amp; Collabs</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -551,8 +553,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">06</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d6"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Disney Starlight Village (디즈니 스타라이트 빌리지)</strong>
-            <div class="venue">SFACTORY (에스팩토리) Building D 1F, 11 Yeonmujang 15-gil, Seongdong-gu</div>
+            <strong class="drop-name"><bdi dir="ltr">Disney Starlight Village (디즈니 스타라이트 빌리지)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">SFACTORY (에스팩토리) Building D 1F, 11 Yeonmujang 15-gil, Seongdong-gu</bdi></div>
             <div class="badge-row"><span class="badge badge-popups">Pop-ups &amp; Collabs</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -575,8 +577,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">07</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d7"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">SEOULCon 2026 (서울콘)</strong>
-            <div class="venue">Dongdaemun Design Plaza (DDP), Jung-gu</div>
+            <strong class="drop-name"><bdi dir="ltr">SEOULCon 2026 (서울콘)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Dongdaemun Design Plaza (DDP), Jung-gu</bdi></div>
             <div class="badge-row"><span class="badge badge-popups">Pop-ups &amp; Collabs</span><span class="badge badge-festivals">Festivals &amp; Lights</span></div>
             <div class="badge-row"><span class="rbadge rbadge-seoul">Seoul</span></div>
           </td>
@@ -599,8 +601,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">08</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d8"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Gwangalli M Drone Light Show + Countdown Busan</strong>
-            <div class="venue">Gwangalli Beach, Suyeong-gu, Busan</div>
+            <strong class="drop-name"><bdi dir="ltr">Gwangalli M Drone Light Show + Countdown Busan</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Gwangalli Beach, Suyeong-gu, Busan</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span></div>
             <div class="badge-row"><span class="rbadge rbadge-busan">Busan</span></div>
           </td>
@@ -623,8 +625,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">09</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d9"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Busan Winter Light Festivals — Haeundae · Gwangbok-ro · Oncheoncheon</strong>
-            <div class="venue">Haeundae Beach &amp; Gunam-ro · Gwangbok-ro (Nampo) · Oncheoncheon (Dongnae Station Exit 4)</div>
+            <strong class="drop-name"><bdi dir="ltr">Busan Winter Light Festivals — Haeundae · Gwangbok-ro · Oncheoncheon</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Haeundae Beach &amp; Gunam-ro · Gwangbok-ro (Nampo) · Oncheoncheon (Dongnae Station Exit 4)</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span></div>
             <div class="badge-row"><span class="rbadge rbadge-busan">Busan</span></div>
           </td>
@@ -647,8 +649,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">10</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d10"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Jeju: Seongsan Sunrise Festival + Halla Snowflower Bus</strong>
-            <div class="venue">Seongsan Ilchulbong &amp; 1100 Road, Hallasan, Jeju</div>
+            <strong class="drop-name"><bdi dir="ltr">Jeju: Seongsan Sunrise Festival + Halla Snowflower Bus</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Seongsan Ilchulbong &amp; 1100 Road, Hallasan, Jeju</bdi></div>
             <div class="badge-row"><span class="badge badge-festivals">Festivals &amp; Lights</span><span class="badge badge-budget">Budget &amp; Free</span></div>
             <div class="badge-row"><span class="rbadge rbadge-jeju">Jeju</span></div>
           </td>
@@ -671,8 +673,8 @@ html[data-theme="dark"] .cta .note{color:#1f6b52}
           <td class="num">11</td>
           <td class="drop-cell">
             <button class="expand" type="button" aria-expanded="false" aria-controls="detail-d11"><span class="tri">▸</span> <span data-i18n="table.details">Details</span></button>
-            <strong class="drop-name">Convenience-Store Coffee Price Drop (GS25 · CU)</strong>
-            <div class="venue">Nationwide convenience stores + Han River ramen stores (Yeouido, Ttukseom, Banpo)</div>
+            <strong class="drop-name"><bdi dir="ltr">Convenience-Store Coffee Price Drop (GS25 · CU)</bdi></strong>
+            <div class="venue"><bdi dir="ltr">Nationwide convenience stores + Han River ramen stores (Yeouido, Ttukseom, Banpo)</bdi></div>
             <div class="badge-row"><span class="badge badge-food">Food &amp; Markets</span><span class="badge badge-budget">Budget &amp; Free</span></div>
             <div class="badge-row"><span class="rbadge rbadge-nationwide">Nationwide / Online</span></div>
           </td>
