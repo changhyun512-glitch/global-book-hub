@@ -1065,7 +1065,7 @@ function setLang(lang) {
   document.querySelectorAll('[data-i18n]').forEach(el => {
     const k = el.getAttribute('data-i18n');
     if (!t[k]) return;
-    if (k === 'notice') el.innerHTML = t[k];
+    if (k === 'notice' || k === 'previewNote') el.innerHTML = t[k];
     else if (k === 'catSaved') el.innerHTML = `${lang==='ja'?'保存済':lang==='ar'?'المحفوظات':'Saved'} ♥ (<span id="wishCount">${wishlist.length}</span>)`;
     else el.textContent = t[k];
   });
