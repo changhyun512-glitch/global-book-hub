@@ -398,6 +398,16 @@
   }
   footer a { color: var(--blue); font-weight: 600; }
 
+  /* Fail-open FX reference line (stays hidden until the snapshot loads) */
+  .fx-ref {
+    margin-top: 18px; padding: 10px 14px; border: 1px dashed var(--amber-line);
+    border-radius: 12px; background: var(--surface); font-size: 12.5px; color: var(--muted);
+    line-height: 1.9; display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline;
+  }
+  .fx-ref[hidden] { display: none; }
+  .fx-ref .fx-pair { font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+  .fx-ref small { flex-basis: 100%; font-size: 11.5px; color: var(--muted); }
+
   /* Empty Search */
   .empty-state {
     display: none; text-align: center; padding: 48px 20px;
@@ -1004,6 +1014,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
   </section>
   <!-- /KT-PREM:FAQ -->
 
+  <div id="pickle-fx" class="fx-ref" hidden></div>
   <footer>
     <div>© 2026 Kim Changhyun (Chef K). All Rights Reserved. Unauthorized reproduction, redistribution, resale, automated scraping, or AI-training use without prior written permission is strictly prohibited. · K-Trend Market · Chef K Research Desk (Seoul, KR)</div>
     <div><a href="https://changhyun512-glitch.github.io/global-book-hub/">Chef K Global Book Hub (30 listings) ↗</a> · <a href="https://changhyun512-glitch.github.io/global-book-hub/japan-drop-radar/">Japan Drop Radar ↗</a> · <a href="https://changhyun512-glitch.github.io/global-book-hub/korea-drop-radar/">Korea Drop Radar ↗</a></div>
@@ -2262,5 +2273,7 @@ setLang(currentLang);
   }
 })();
 </script><!-- /KT-PREM:EXTRAJS -->
+<script src="../assets/aws-beacon.js" defer></script>
+<script src="../assets/fx-rates.js" defer></script>
 </body>
 </html>
