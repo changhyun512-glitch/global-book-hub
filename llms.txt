@@ -4,7 +4,7 @@
 
 Prices are in USD. Payhip is the only checkout. All 30 listings are on sale now: 13 English listings (Vol. 1–3, the 2027 Zero-Waste Meal Planner & Budget Kit, Little Lanterns of Asia Books 1–4, Little Lanterns of Arabia Books 1–2, both Chef K Coloring Books and the Vol. 1 + Vol. 2 bundle), 14 Arabic editions and 3 seasonal 2027 art packs. Seven bundles are still marked "coming soon": they have no checkout link yet, their price is the planned price and no payment is taken on this site.
 
-Arabic editions (العربية, RTL) of fourteen titles are live on Payhip now — Vol. 1–3, Halal Kitchen Series Books 2–3, Little Lanterns of Asia Books 1–4, both Chef K Coloring Books, the 2027 Zero-Waste Meal Planner & Budget Kit ($6.99), Little Lanterns of Arabia Book 1 and Book 2 — each with its own checkout link below. Three Arabic bundles (Halal Kitchen Series 3-book $12.99, Little Lanterns of Asia 4-book $14.99, Coloring Books 2-book $7.99) are still coming soon (no checkout links yet). The desert spin-off Little Lanterns of Arabia is live in English and Arabic ($4.99 each; Book 2 — The Moonlit Silk Bazaar is also live in both languages); the English + Arabic two-book bundle ($7.99) is coming soon. See the checkout links in the section below and the Arabic edition section at the end.
+Arabic editions (العربية, RTL) of fourteen titles are live on Payhip now — Vol. 1–3, Halal Kitchen Series Books 2–3 (note: Book 3 K-Arabic Fusion is English main text with Arabic key titles, ingredients and summaries — see its listing below), Little Lanterns of Asia Books 1–4, both Chef K Coloring Books, the 2027 Zero-Waste Meal Planner & Budget Kit ($6.99), Little Lanterns of Arabia Book 1 and Book 2 — each with its own checkout link below. Three Arabic bundles (Halal Kitchen Series 3-book $12.99, Little Lanterns of Asia 4-book $14.99, Coloring Books 2-book $7.99) are still coming soon (no checkout links yet). The desert spin-off Little Lanterns of Arabia is live in English and Arabic ($4.99 each; Book 2 — The Moonlit Silk Bazaar is also live in both languages); the English + Arabic two-book bundle ($7.99) is coming soon. See the checkout links in the section below and the Arabic edition section at the end.
 
 ## Available now on Payhip — 30 listings (13 English + 14 Arabic + 3 seasonal art packs)
 
@@ -28,7 +28,7 @@ Arabic editions (العربية, RTL) of fourteen titles are live on Payhip now 
 - Vol. 2 — المخزن العالمي الخالي من الهدر — الجزء الثاني (الطبعة العربية): 26-page PDF + RTL EPUB 3, $4.99. Checkout: https://payhip.com/b/eJEiH
 - Vol. 3 — مطبخ المهرجان الحلال الخالي من الهدر — المجلد الثالث (الطبعة العربية): 26-page A4 PDF + RTL EPUB 3, $5.99. Checkout: https://payhip.com/b/Hx8Bh
 - Halal Kitchen Series, Book 2 — المطبخ اليومي الحلال: مطبخ الخليج والشام (الطبعة العربية): 26-page PDF + RTL EPUB 3, 20 recipes, $4.99. Checkout: https://payhip.com/b/tG8O7
-- Halal Kitchen Series, Book 3 — اندماج كوري عربي: K-Arabic Fusion, edition 2 (Arabic): 26-page PDF, $5.99. Checkout: https://payhip.com/b/YJlVH
+- Halal Kitchen Series, Book 3 — اندماج كوري عربي: K-Arabic Fusion (English main text + Arabic key titles, ingredients and summaries — not an Arabic-only edition): 26-page PDF, $5.99. Checkout: https://payhip.com/b/YJlVH
 - Little Lanterns of Asia, Book 1 — هاتيه والنمر والدوكّيبي الصغير: حكايات كورية لوقت النوم (الكتاب الأول · عربي): 24-page PDF + RTL EPUB 3, ages 4–8, $4.99. Checkout: https://payhip.com/b/IweQW
 - Little Lanterns of Asia, Book 2 — فوانيس النجوم على طريق الحرير (الكتاب الثاني · عربي): 24-page PDF + RTL EPUB 3, ages 4–8, $4.99. Checkout: https://payhip.com/b/CMSNg
 - Little Lanterns of Asia, Book 3 — بحّارة جزر التوابل (الكتاب الثالث · عربي): 24-page PDF + RTL EPUB 3, ages 4–8, $4.99. Checkout: https://payhip.com/b/V7pl5
@@ -48,11 +48,11 @@ Arabic editions (العربية, RTL) of fourteen titles are live on Payhip now 
 
 ## Coming soon on Payhip — bundles only (no checkout link yet)
 
-- The 3-Book Bundle — Vol. 1 + Vol. 3 + Book 3 (Korean-Arabic Fusion): $12.99 for three PDFs, 73 pages ($3.98 less than buying the three separately at $16.97). Detail: https://changhyun512-glitch.github.io/global-book-hub/#bundle-3vol
+- The 3-Book Bundle — Vol. 1 + Vol. 3 + Book 3 (Korean-Arabic Fusion; Vol. 1 and Vol. 3 in English, Book 3 in English main text with Arabic key terms): $12.99 for three PDFs, 73 pages ($3.98 less than buying the three separately at $16.97). Detail: https://changhyun512-glitch.github.io/global-book-hub/#bundle-3vol
 - Little Lanterns of Asia — the complete 4-book bundle (English): $14.99 for Books 1–4, 96 pages ($4.97 less than four books at $4.99). Detail: https://changhyun512-glitch.github.io/global-book-hub/#bundle-kids-4
 - Chef K Coloring Books — Volumes 1 + 2 (English): $7.99 for both 26-page coloring books, 40 plates ($1.99 less than two books at $4.99). Detail: https://changhyun512-glitch.github.io/global-book-hub/#bundle-coloring
 - Little Lanterns of Arabia — English + Arabic two-book bundle: $7.99 for both 24-page editions (48 pages; $1.99 less than the two editions at $4.99). Detail: https://changhyun512-glitch.github.io/global-book-hub/#arabia
-- حزمة المطبخ الحلال الكاملة — Halal Kitchen Series Complete Bundle (Arabic, Vol. 3 + Book 2 + Book 3): $12.99 for 60 recipes, 78 pages ($3.98 less than the three separately at $16.97). Detail: https://changhyun512-glitch.github.io/global-book-hub/ar/#catalog
+- حزمة المطبخ الحلال الكاملة — Halal Kitchen Series Complete Bundle (Vol. 3 + Book 2 Arabic editions + Book 3 English main text with Arabic key terms): $12.99 for 60 recipes, 78 pages ($3.98 less than the three separately at $16.97). Detail: https://changhyun512-glitch.github.io/global-book-hub/ar/#catalog
 - حزمة فوانيس آسيا الصغيرة — Little Lanterns of Asia 4-Book Bundle (Arabic): $14.99 for Books 1–4, 96 pages ($4.97 less than four at $4.99). Detail: https://changhyun512-glitch.github.io/global-book-hub/ar/#catalog
 - حزمة كتب التلوين العربية — Chef K Coloring Books Arabic 2-Book Bundle (Vol. 1 + 2): $7.99 for 52 pages, 40 plates ($1.99 less than two at $4.99). Detail: https://changhyun512-glitch.github.io/global-book-hub/ar/#catalog
 
@@ -105,6 +105,6 @@ Arabic editions (العربية, RTL) of fourteen titles are live on Payhip now 
 
 ## Pricing & refunds (updated 2026-12-28)
 
-- Prices (USD, one-time): Vol. 1 $4.99 · Vol. 2 $4.99 · Vol. 3 $5.99 · Book 3 Korean-Arabic Fusion $5.99 · 3-Book Bundle (Vol. 1 + Vol. 3 + Book 3) $12.99 (coming soon) · Vol. 1 + Vol. 2 bundle $8.99 · 2027 planner $6.99 · picture books and coloring books $4.99.
+- Prices (USD, one-time): Vol. 1 $4.99 · Vol. 2 $4.99 · Vol. 3 $5.99 · Book 3 Korean-Arabic Fusion (English main text + Arabic key terms) $5.99 · 3-Book Bundle (Vol. 1 + Vol. 3 + Book 3) $12.99 (coming soon) · Vol. 1 + Vol. 2 bundle $8.99 · 2027 planner $6.99 · picture books and coloring books $4.99.
 - Refunds: full refund within 14 days if the file has not been downloaded; after download, a defective file is replaced or refunded.
 - Vol. 3 uses no pork and no alcohol. It is not presented as halal-certified — check ingredients against your own requirements.
