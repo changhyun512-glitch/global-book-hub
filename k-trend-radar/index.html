@@ -580,6 +580,121 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
 [dir="rtl"] .form-micro{margin-left:0;margin-right:8px}
 .concept-card .btn{margin-right:6px}
 
+  /* ===== KT-AFFILIATE:CHEFPICKS v1 (HUB-V2 LIVE PREP 2026-12-29) ===== */
+  #chefPicks { margin: 6px 0 30px; }
+
+  .aff-sponsored-banner {
+    display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px;
+    background: linear-gradient(90deg, #fff7ed, #fffbeb);
+    border: 2px solid var(--amber-line); border-radius: 14px;
+    padding: 12px 16px; margin-bottom: 14px;
+    font-size: 13px; color: var(--text);
+  }
+  .aff-flag {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-weight: 900; color: var(--amber); white-space: nowrap;
+  }
+  .aff-flag b { font-size: 14px; }
+  .aff-flag .en { font-weight: 800; letter-spacing: .01em; }
+  .aff-sponsored-banner p { margin: 0; color: var(--muted); font-size: 12.5px; flex: 1 1 320px; }
+  .aff-sponsored-banner a { color: var(--blue); font-weight: 700; }
+
+  .aff-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+  .aff-kicker { font-size: 11.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--amber); }
+  .aff-head h2 { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; }
+  .aff-head .sub { font-size: 13px; color: var(--muted); margin-top: 2px; }
+
+  .aff-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+  .aff-chip {
+    border: 1px solid var(--line-strong); background: var(--surface); color: var(--text);
+    padding: 8px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; cursor: pointer;
+    min-height: 40px; transition: all .15s ease;
+  }
+  .aff-chip:hover { border-color: var(--text); }
+  .aff-chip.active { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+
+  .aff-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 18px; }
+
+  .aff-card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 16px;
+    overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow);
+    transition: transform .18s ease, box-shadow .18s ease;
+  }
+  .aff-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+  .aff-card[hidden] { display: none; }
+
+  /* first row of each card = ad disclosure (placed at the top) */
+  .aff-card-ad {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    padding: 8px 14px; background: var(--amber-bg); border-bottom: 1px solid var(--amber-line);
+    font-size: 11.5px; font-weight: 800; color: var(--amber);
+  }
+  .aff-card-ad .en { font-weight: 700; opacity: .9; }
+
+  .aff-media {
+    position: relative; aspect-ratio: 4 / 3; background:
+      repeating-linear-gradient(45deg, #f8fafc, #f8fafc 10px, #f1f5f9 10px, #f1f5f9 20px);
+    display: grid; place-items: center; border-bottom: 1px solid var(--line);
+    color: var(--muted); text-align: center; padding: 12px;
+  }
+  .aff-media .ph { font-size: 12.5px; font-weight: 700; line-height: 1.45; }
+  .aff-media .ph small { display: block; font-weight: 500; font-size: 11px; margin-top: 3px; }
+  .aff-media-tag {
+    position: absolute; top: 10px; left: 10px;
+    background: rgba(17,24,39,.82); color: #fff; font-size: 10.5px; font-weight: 700;
+    padding: 4px 9px; border-radius: 999px;
+  }
+
+  .aff-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 9px; flex: 1; }
+
+  .aff-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+  .aff-channel { font-size: 11px; font-weight: 800; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); }
+  .aff-channel.sk { background: #fff7ed; color: #b45309; border-color: #fde68a; }
+  .aff-channel.ih { background: #ecfdf5; color: #047857; border-color: var(--green-line); }
+  .aff-channel.ys { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
+  .aff-angle { font-size: 11px; font-weight: 700; color: var(--muted); }
+
+  .aff-name { font-size: 16px; font-weight: 800; line-height: 1.3; }
+  .aff-size { font-size: 12px; color: var(--muted); font-weight: 600; }
+
+  .aff-price {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    background: var(--surface-2); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px;
+  }
+  .aff-price small { display: block; font-size: 10.5px; color: var(--muted); font-weight: 700; }
+  .aff-price strong { font-size: 17px; font-weight: 900; direction: ltr; unicode-bidi: isolate; display: inline-block; }
+  .aff-list { text-align: right; font-size: 11.5px; color: var(--muted); font-weight: 700; line-height: 1.4; direction: ltr; unicode-bidi: isolate; }
+  .aff-save { color: var(--green); }
+
+  .aff-proof { font-size: 12px; color: var(--muted); font-weight: 600; }
+  .aff-proof b { color: var(--text); }
+
+  .aff-chef { font-size: 12.5px; color: var(--text); line-height: 1.5; }
+  .aff-chef b { color: var(--brand); }
+  .aff-honest {
+    font-size: 12px; color: var(--muted); line-height: 1.48;
+    background: var(--rose-bg); border: 1px solid var(--rose-line); border-radius: 10px; padding: 8px 10px;
+  }
+  .aff-honest b { color: var(--rose); }
+
+  .aff-cta {
+    margin-top: auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+    background: var(--brand); color: var(--brand-ink); border-radius: 999px;
+    padding: 11px 14px; font-size: 13px; font-weight: 800; min-height: 44px;
+    border: 1px dashed rgba(17,24,39,.35); cursor: pointer; text-align: center;
+  }
+  .aff-cta.pending { opacity: .92; }
+  .aff-cta:hover { background: var(--brand-hover); }
+
+  .aff-foot { font-size: 10.5px; color: var(--muted); line-height: 1.45; }
+
+  .aff-note {
+    margin-top: 20px; background: var(--surface); border: 1px dashed var(--line-strong);
+    border-radius: 14px; padding: 14px 18px; font-size: 12.5px; color: var(--muted); line-height: 1.65;
+  }
+  .aff-note strong { color: var(--text); }
+  .aff-note code { background: var(--surface-2); border: 1px solid var(--line); border-radius: 5px; padding: 1px 5px; font-size: 11.5px; }
+  /* ===== /KT-AFFILIATE:CHEFPICKS v1 ===== */
 </style>
 <!-- KT-PREM:JSONLD -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://changhyun512-glitch.github.io/global-book-hub/k-trend-radar/#website","url":"https://changhyun512-glitch.github.io/global-book-hub/k-trend-radar/","name":"K-Trend Market","inLanguage":"en","description":"K-Trend Market — verified K-beauty & K-kitchenware B2B export radar with real commission and margin comparison. Issue #02.","publisher":{"@id":"https://changhyun512-glitch.github.io/global-book-hub/#org"}},{"@type":"Organization","@id":"https://changhyun512-glitch.github.io/global-book-hub/#org","name":"Chef K Research Desk","url":"https://changhyun512-glitch.github.io/global-book-hub/"},{"@type":"CollectionPage","@id":"https://changhyun512-glitch.github.io/global-book-hub/k-trend-radar/#page","url":"https://changhyun512-glitch.github.io/global-book-hub/k-trend-radar/","name":"K-Trend Market — B2B Export Winners Issue #02","isPartOf":{"@id":"https://changhyun512-glitch.github.io/global-book-hub/k-trend-radar/#website"},"mainEntity":{"@type":"ItemList","numberOfItems":5,"itemListElement":[{"@type":"ListItem","position":1,"name":"Collapsible Microwave Silicone Food Container & Cooker","url":"https://www.gobizkorea.com/products/GDS_GS2017110615562"},{"@type":"ListItem","position":2,"name":"Sillymann Easyway Metal Compact 3-in-1 Multi Cooker (WTK090)","url":"https://www.gobizkorea.com/products/GDS_GS2025032446212"},{"@type":"ListItem","position":3,"name":"HANIL Korean Posco 5/7-Ply Stainless Cookware (Pots & Pans)","url":"https://buykorea.org/ec/prd/selectGoodsDetail.do?goodsSn=3115518"},{"@type":"ListItem","position":4,"name":"StyleKorean Wholesale — Top Export K-Beauty Portfolio (175 Countries)","url":"https://www.siliconii.com/en/business/b2b"},{"@type":"ListItem","position":5,"name":"UMMA K-Beauty Wholesale — 180+ Brands & U-Quick 48h Dispatch","url":"https://umma.io/blog/umma-faq-everything-you-need-to-know/"}]}},{"@type":"FAQPage","@id":"https://changhyun512-glitch.github.io/global-book-hub/k-trend-radar/#faq","mainEntity":[{"@type":"Question","name":"Is this page free?","acceptedAnswer":{"@type":"Answer","text":"Yes. All cards, the margin table and the official links are free to read. There are no subscriptions charged today."}},{"@type":"Question","name":"Were the rates and figures verified?","acceptedAnswer":{"@type":"Answer","text":"Yes. Tariff and export figures were checked on Dec 27, 2026 (KOSME SI-05, Silicon2 Q1 2026), and affiliate commission rates on official program pages on Dec 28, 2026. Rates can change — always confirm on the official page."}},{"@type":"Question","name":"How do I request a wholesale quote?","acceptedAnswer":{"@type":"Answer","text":"Use the anonymous Google Form linked on every card. No login or email address is shown on this page."}},{"@type":"Question","name":"Can I resell Daiso products?","acceptedAnswer":{"@type":"Answer","text":"No. Daiso direct resale and purchasing agency are prohibited. Daiso-style items here are demand references only."}},{"@type":"Question","name":"Are the concept images real products?","acceptedAnswer":{"@type":"Answer","text":"No. They are clearly labelled unbranded AI concept illustrations for demand testing, matched to GobizKOREA / BuyKOREA B2B suppliers."}}]}]}</script>
@@ -735,6 +850,259 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
     </div>
   </section>
   <!-- /KT-PREM:MARGINS -->
+
+  <!-- ============================================================
+       KT-AFFILIATE:CHEFPICKS v1 · HUB-V2 LIVE PREP 2026-12-29 (English copy · Chef K's Verified Picks)
+       Placement: right after [KT-PREM:MARGINS close], before [Marketplace Grid] (live index.html 737 → 739)
+       Link status: affiliate approval pending → official channel product URLs (no {{AFFILIATE_TAG}} inside href)
+                    rel="sponsored nofollow noopener noreferrer" · target="_blank" · data-aff-pending="true"
+       After approval: replace {{AFFILIATE_TAG}} in data-affiliate-template with the channel-issued Rewards Link,
+                       move it into href, and remove data-aff-pending / data-aff-status="pending"
+       Images: 0 AI-generated images · 0 official-store hotlinks/rehosting (data-og-image-url is metadata only, never loaded)
+       ============================================================ -->
+
+  <section id="chefPicks" aria-labelledby="chefPicks-title">
+
+    <!-- Section-top disclosure banner (honest pending-affiliate notice) -->
+    <div class="aff-sponsored-banner" role="note" aria-label="Advertising disclosure">
+      <span class="aff-flag"><b>#Ad</b><span class="en">Affiliate links pending</span></span>
+      <p><strong>Direct official store links while affiliate verification is pending — zero commission yet.</strong> Until approval, each button opens the channel's official product page — an official link that pays us no commission yet; it will switch to an affiliate link once approved. The price you pay is unaffected. Prices and stock are as shown on the official store pages at 2026-12-29 16:00 KST and can change at any time.</p>
+    </div>
+
+    <div class="aff-head">
+      <div>
+        <div class="aff-kicker">🍳 Chef K's Verified Picks · Ad (affiliate pending) · Verified 2026-12-29 16:00 KST</div>
+        <h2 id="chefPicks-title">Chef K's Verified Picks — 9 Finds From a Working Kitchen: Hands &amp; Barrier, Spices &amp; Tea, Everyday K-Beauty</h2>
+        <div class="sub">Only prices checked directly on official store pages · Real photos only (no AI images) · Official store links while affiliate approval is pending</div>
+      </div>
+    </div>
+
+    <!-- Angle filter -->
+    <div class="aff-chips" role="group" aria-label="Filter by angle">
+      <button class="aff-chip active" type="button" data-angle="all">All (9)</button>
+      <button class="aff-chip" type="button" data-angle="1">① Kitchen · Hands · Skin Barrier (3)</button>
+      <button class="aff-chip" type="button" data-angle="2">② Kitchen · Food · Spices · Tea (3)</button>
+      <button class="aff-chip" type="button" data-angle="3">③ Everyday K-Beauty Best (3)</button>
+    </div>
+
+    <div class="aff-grid" id="affGrid">
+
+      <!-- ================= StyleKorean · #01 · aff-aestura-atobarrier-365 ================= -->
+      <article class="aff-card" id="aff-aestura-atobarrier-365" data-card-id="aff-aestura-atobarrier-365" data-card-no="1" data-angle="1" data-channel="StyleKorean" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.stylekorean.com/product/atobarrier-365-cream-80ml/1706575903" data-affiliate-template="https://www.stylekorean.com/product/atobarrier-365-cream-80ml/1706575903?{{AFFILIATE_TAG}}" data-og-image-url="https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/1706575903/tb11782113566346f827ab1e5458.png">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (in use next to the kitchen sink)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel sk">StyleKorean</span><span class="aff-angle">① Kitchen · Skin barrier</span></div>
+          <h3 class="aff-name">Aestura Atobarrier 365 Cream 80ml</h3>
+          <div class="aff-size">80ml (115g) · K-TREND badge</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>US$ 27.00</strong></div>
+            <div class="aff-list">List US$ 44.00<br><span class="aff-save">39% OFF</span></div>
+          </div>
+          <div class="aff-proof"><b>★ 4.8</b> (356 reviews) · In stock · StyleKorean</div>
+          <p class="aff-chef"><b>Chef's angle —</b> Barrier-finishing cream for skin dried out by kitchen heat and frequent washing. Label notes capsule ceramide.</p>
+          <p class="aff-honest"><b>Honest check:</b> The page's “120-hour hydration · 1500% retention” are brand/store claims — never state them as efficacy; introduce this only with your own usage notes.</p>
+          <a class="aff-cta pending" href="https://www.stylekorean.com/product/atobarrier-365-cream-80ml/1706575903" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · stylekorean.com/product/atobarrier-365-cream-80ml/1706575903 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= StyleKorean · #02 · aff-skin1004-hyalu-cica-sun-serum ================= -->
+      <article class="aff-card" id="aff-skin1004-hyalu-cica-sun-serum" data-card-id="aff-skin1004-hyalu-cica-sun-serum" data-card-no="2" data-angle="3" data-channel="StyleKorean" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.stylekorean.com/product/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/1661399353" data-affiliate-template="https://www.stylekorean.com/product/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/1661399353?{{AFFILIATE_TAG}}" data-og-image-url="https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/skin1004-hyalu-cica-water-fit-sun-serum-uv-123334">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (one shot before heading out after work)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel sk">StyleKorean</span><span class="aff-angle">③ Everyday K-Beauty</span></div>
+          <h3 class="aff-name">SKIN1004 Madagascar Centella Hyalu-Cica Water-Fit Sun Serum 50ml</h3>
+          <div class="aff-size">50ml · SPF50+ PA++++ (product label) · Best badge</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>US$ 11.00</strong></div>
+            <div class="aff-list">List US$ 19.00<br><span class="aff-save">42% OFF</span></div>
+          </div>
+          <div class="aff-proof"><b>★ 4.8</b> (3,690 reviews) · In stock · StyleKorean</div>
+          <p class="aff-chef"><b>Chef's angle —</b> Serum-type sunscreen for the kitchen window, outdoor events and the commute home. Lightweight, easy-to-spread texture.</p>
+          <p class="aff-honest"><b>Honest check:</b> Functional claims such as SPF follow the label only. “Skin barrier · soothing” wording is the store's claim and must not be stated as fact.</p>
+          <a class="aff-cta pending" href="https://www.stylekorean.com/product/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/1661399353" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · stylekorean.com/product/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/1661399353 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= StyleKorean · #03 · aff-dralthea-345-relief-cream ================= -->
+      <article class="aff-card" id="aff-dralthea-345-relief-cream" data-card-id="aff-dralthea-345-relief-cream" data-card-no="3" data-angle="3" data-channel="StyleKorean" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.stylekorean.com/product/345-relief-cream-50ml/1769480697" data-affiliate-template="https://www.stylekorean.com/product/345-relief-cream-50ml/1769480697?{{AFFILIATE_TAG}}" data-og-image-url="https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/345_1797215545.webp">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (one shot on the vanity after the shift)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel sk">StyleKorean</span><span class="aff-angle">③ Everyday K-Beauty · Soothing</span></div>
+          <h3 class="aff-name">Dr.Althea 345 Relief Cream 50ml</h3>
+          <div class="aff-size">50ml · 79g (gross) · Best badge</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>US$ 22.90</strong></div>
+            <div class="aff-list">List US$ 27.00<br><span class="aff-save">15% OFF</span></div>
+          </div>
+          <div class="aff-proof"><b>★ 4.8</b> (1,977 reviews) · In stock · StyleKorean</div>
+          <p class="aff-chef"><b>Chef's angle —</b> Soothing cream for days when the hot kitchen and mask friction leave your skin red. Label notes niacinamide, ceramide NP and tea tree leaf water.</p>
+          <p class="aff-honest"><b>Honest check:</b> This is a cosmetic, not a breakout treatment. Clinical-sounding lines on the page, such as “117.84% moisture”, are used only after ad-claim review.</p>
+          <a class="aff-cta pending" href="https://www.stylekorean.com/product/345-relief-cream-50ml/1769480697" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · stylekorean.com/product/345-relief-cream-50ml/1769480697 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= iHerb KR · #04 · aff-eucerin-advanced-repair-hand ================= -->
+      <article class="aff-card" id="aff-eucerin-advanced-repair-hand" data-card-id="aff-eucerin-advanced-repair-hand" data-card-no="4" data-angle="1" data-channel="iHerb KR" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="In stock · 5,000+ sold in 30 days" data-official-url="https://kr.iherb.com/pr/eucerin-advanced-repair-hand-cream-dry-to-very-dry-skin-fragrance-free-2-7-oz-78-g/45777" data-affiliate-template="https://kr.iherb.com/pr/eucerin-advanced-repair-hand-cream-dry-to-very-dry-skin-fragrance-free-2-7-oz-78-g/45777?{{AFFILIATE_TAG}}" data-og-image-url="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/euc/euc63382/l/39.jpg">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (next to the sink, cream on the back of the hand)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel ih">iHerb KR</span><span class="aff-angle">① Kitchen · Hand barrier</span></div>
+          <h3 class="aff-name">Eucerin Advanced Repair Hand Cream, Dry to Very Dry Skin, Fragrance Free, 78 g (2.7 oz)</h3>
+          <div class="aff-size">78g (2.7 oz) · 5% Urea + Ceramide + NMF · fragrance-free</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>₩ 9,458</strong></div>
+            <div class="aff-list">₩121/g<br>No list price shown</div>
+          </div>
+          <div class="aff-proof"><b>★ 4.7</b> (105,258 reviews) · In stock · 5,000+ sold in 30 days · iHerb KR</div>
+          <p class="aff-chef"><b>Chef's angle —</b> A hand cream made for kitchen hands that crack from dishwashing, knife work and oven heat. Fragrance-free, non-sticky.</p>
+          <p class="aff-honest"><b>Honest check:</b> The page carries a Sunburn Alert because it contains AHA (lactic acid). If you prefer a scent, the rosemary hand cream is the alternative.</p>
+          <a class="aff-cta pending" href="https://kr.iherb.com/pr/eucerin-advanced-repair-hand-cream-dry-to-very-dry-skin-fragrance-free-2-7-oz-78-g/45777" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · kr.iherb.com/pr/eucerin-advanced-repair-hand-cream-dry-to-very-dry-skin-fragrance-free-2-7-oz-78-g/45777 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= iHerb KR · #05 · aff-frontier-gochugaru ================= -->
+      <article class="aff-card" id="aff-frontier-gochugaru" data-card-id="aff-frontier-gochugaru" data-card-no="5" data-angle="2" data-channel="iHerb KR" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="In stock · 200+ sold in 30 days" data-official-url="https://kr.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362" data-affiliate-template="https://kr.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362?{{AFFILIATE_TAG}}" data-og-image-url="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro18344/l/8.jpg">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (finished kimchi/stew + gochugaru close-up)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel ih">iHerb KR</span><span class="aff-angle">② Kitchen · Spices</span></div>
+          <h3 class="aff-name">Frontier Co-op Gochugaru, Spicy &amp; Sweet, Korean Chili Flakes, 47 g (1.65 oz)</h3>
+          <div class="aff-size">47g (1.65 oz) · Non-GMO Project Verified · Kosher · Non-irradiated</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>₩ 7,782</strong></div>
+            <div class="aff-list">₩165/g<br>US store $5.79</div>
+          </div>
+          <div class="aff-proof"><b>★ 4.7</b> (399 reviews) · In stock · 200+ sold in 30 days · iHerb KR</div>
+          <p class="aff-chef"><b>Chef's angle —</b> The base for kimchi, stews and spicy sauces. For fans living abroad, this is the “Korean kimchi gochugaru” pick.</p>
+          <p class="aff-honest"><b>Honest check:</b> A small 47 g pack (₩165/g), so domestic gochugaru is better value for big batches. “Mild and slightly sweet” is quoted from the product description.</p>
+          <a class="aff-cta pending" href="https://kr.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · kr.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= iHerb KR · #06 · aff-traditional-medicinals-dandelion ================= -->
+      <article class="aff-card" id="aff-traditional-medicinals-dandelion" data-card-id="aff-traditional-medicinals-dandelion" data-card-no="6" data-angle="2" data-channel="iHerb KR" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="In stock · 3,000+ sold in 30 days" data-official-url="https://kr.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871" data-affiliate-template="https://kr.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871?{{AFFILIATE_TAG}}" data-og-image-url="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tra/tra00165/l/76.jpg">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (a cup brewed in a kitchen mug after closing)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel ih">iHerb KR</span><span class="aff-angle">② Kitchen · Tea</span></div>
+          <h3 class="aff-name">Traditional Medicinals, Organic Roasted Dandelion Root, Caffeine Free, 16 Wrapped Tea Bags (24 g)</h3>
+          <div class="aff-size">16 tea bags · 24g (0.85 oz) · USDA Organic · Non-GMO · Kosher</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>₩ 8,255</strong></div>
+            <div class="aff-list">₩515/tea bag<br>No list price shown</div>
+          </div>
+          <div class="aff-proof"><b>★ 4.6</b> (10,779 reviews) · In stock · 3,000+ sold in 30 days · iHerb KR</div>
+          <p class="aff-chef"><b>Chef's angle —</b> Caffeine-free root tea for after closing the kitchen — after a greasy late-night meal or a tasting shift. Label notes a roasted, nutty flavour.</p>
+          <p class="aff-honest"><b>Honest check:</b> A herbal supplement — not a treatment for any condition. Page warning: consult a professional if you have gallstones or a bile duct obstruction, or are pregnant or nursing.</p>
+          <a class="aff-cta pending" href="https://kr.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · kr.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= YesStyle · #07 · aff-roundlab-birch-hand-cream ================= -->
+      <article class="aff-card" id="aff-roundlab-birch-hand-cream" data-card-id="aff-roundlab-birch-hand-cream" data-card-no="7" data-angle="1" data-channel="YesStyle" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.yesstyle.com/en/round-lab-birch-juice-hand-cream-30ml/info.html/pid.1130119226" data-affiliate-template="https://www.yesstyle.com/en/round-lab-birch-juice-hand-cream-30ml/info.html/pid.1130119226?{{AFFILIATE_TAG}}" data-og-image-url="https://d1flfk77wl2xk4.cloudfront.net/Assets/89/952/p0210995289.jpg">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (the 30ml tube at real size, slipped into a pocket)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel ys">YesStyle</span><span class="aff-angle">① Kitchen · Hand care</span></div>
+          <h3 class="aff-name">ROUND LAB — Birch Juice Hand Cream (30ml)</h3>
+          <div class="aff-size">30ml · Birch sap + triple hyaluronic acid + triple ceramide + keratin (label)</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>US$ 5.57</strong></div>
+            <div class="aff-list">List US$ 8.50<br><span class="aff-save">34% OFF · FLASH SALE · Deal 82% claimed</span></div>
+          </div>
+          <div class="aff-proof"><b>★ 4.6</b> (2,309 reviews) · In stock · YesStyle</div>
+          <p class="aff-chef"><b>Chef's angle —</b> A 30ml tube that lives in the kitchen apron pocket. A low-price entry hand cream that also lists hand and nail care.</p>
+          <p class="aff-honest"><b>Honest check:</b> Contains fragrance (citrus · woody). For fragrance-free, choose Eucerin (#04). A 5-pack option (US$26.46) is also available.</p>
+          <a class="aff-cta pending" href="https://www.yesstyle.com/en/round-lab-birch-juice-hand-cream-30ml/info.html/pid.1130119226" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · yesstyle.com/en/round-lab-birch-juice-hand-cream-30ml/info.html/pid.1130119226 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= YesStyle · #08 · aff-danongwon-barley-tea ================= -->
+      <article class="aff-card" id="aff-danongwon-barley-tea" data-card-id="aff-danongwon-barley-tea" data-card-no="8" data-angle="2" data-channel="YesStyle" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.yesstyle.com/en/danongwon-barley-tea-1-5g-x-40-packets/info.html/pid.1134183845" data-affiliate-template="https://www.yesstyle.com/en/danongwon-barley-tea-1-5g-x-40-packets/info.html/pid.1134183845?{{AFFILIATE_TAG}}" data-og-image-url="https://d1flfk77wl2xk4.cloudfront.net/Assets/75/218/p0217721875.jpg">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (barley tea brewed in a 2L fridge bottle)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel ys">YesStyle</span><span class="aff-angle">② Kitchen · Tea</span></div>
+          <h3 class="aff-name">DANONGWON — Barley Tea, 1.5 g × 40 packets</h3>
+          <div class="aff-size">1.5g × 40 packets · 100% Korean barley · HACCP</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>US$ 10.56</strong></div>
+            <div class="aff-list">List US$ 13.20<br><span class="aff-save">20% OFF · Clearance (Sale ends soon)</span></div>
+          </div>
+          <div class="aff-proof"><b>★ 4.7</b> (14 reviews) · In stock · YesStyle</div>
+          <p class="aff-chef"><b>Chef's angle —</b> Keep 2L of barley tea stocked in the kitchen fridge. Label directions: steep 3–4 packets in cold water for 3–4 minutes and drink cold.</p>
+          <p class="aff-honest"><b>Honest check:</b> Clearance (sale ending soon) — high risk of price and stock changes. Re-check before posting.</p>
+          <a class="aff-cta pending" href="https://www.yesstyle.com/en/danongwon-barley-tea-1-5g-x-40-packets/info.html/pid.1134183845" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · yesstyle.com/en/danongwon-barley-tea-1-5g-x-40-packets/info.html/pid.1134183845 · Price &amp; stock may change</div>
+        </div>
+      </article>
+
+      <!-- ================= YesStyle · #09 · aff-beauty-of-joseon-relief-sun ================= -->
+      <article class="aff-card" id="aff-beauty-of-joseon-relief-sun" data-card-id="aff-beauty-of-joseon-relief-sun" data-card-no="9" data-angle="3" data-channel="YesStyle" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658" data-affiliate-template="https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658?{{AFFILIATE_TAG}}" data-og-image-url="https://d1flfk77wl2xk4.cloudfront.net/Assets/95/834/p0162883495.jpg">
+        <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
+        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
+          <span class="aff-media-tag">Real photo slot</span>
+          <span class="ph">To be shot in person (a back-of-hand test shot instead of the hallway-mirror selfie before work)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        </div>
+        <div class="aff-body">
+          <div class="aff-top"><span class="aff-channel ys">YesStyle</span><span class="aff-angle">③ Everyday K-Beauty</span></div>
+          <h3 class="aff-name">Beauty of Joseon — Relief Sun 50ml (2026 Version, Rice + Niacinamide)</h3>
+          <div class="aff-size">50ml · SPF50+ PA++++ (product label) · 30% rice extract (label)</div>
+          <div class="aff-price">
+            <div><small>Checked price (2026-12-29 16:00 KST)</small><strong>US$ 12.60</strong></div>
+            <div class="aff-list">List US$ 18.00<br><span class="aff-save">30% OFF · FLASH SALE</span></div>
+          </div>
+          <div class="aff-proof"><b>★ 4.7</b> (29,303 reviews) · In stock · YesStyle</div>
+          <p class="aff-chef"><b>Chef's angle —</b> The entry pick for daily sunscreen. The 2026 renewal is a packaging change only, same formula (per the page).</p>
+          <p class="aff-honest"><b>Honest check:</b> FLASH SALE (shows 1% claimed) — returns to list price when it ends. For sunscreen, quote functional claims only; never state efficacy as fact.</p>
+          <a class="aff-cta pending" href="https://www.yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658" target="_blank" rel="sponsored nofollow noopener noreferrer" data-aff-pending="true">View official product page (affiliate pending · official link) ↗</a>
+          <div class="aff-foot">Checked 2026-12-29 16:00 KST · yesstyle.com/en/beauty-of-joseon-relief-sun-50ml/info.html/pid.1137908658 · Price &amp; stock may change</div>
+        </div>
+      </article>
+    </div><!-- /aff-grid -->
+
+    <div class="aff-note">
+      <strong>Not verified (so not shown):</strong> shipping cost · whether the store ships to Korea · customs/tax · live stock quantity · affiliate approval status. The three iHerb items were confirmed from page content only, so their HTTP status code is unverified. Confirm each once on the official store checkout page before publishing.<br>
+      <strong>Link status (pending):</strong> Right now <code>href</code> is the channel's official product URL, and <code>data-aff-pending="true"</code> · <code>rel="sponsored nofollow noopener noreferrer"</code> stay in place. After affiliate approval, replace the placeholder in each card's <code>data-affiliate-template</code> (which holds <code>{{AFFILIATE_TAG}}</code>) with the full Rewards Link issued by the dashboard, move it into <code>href</code>, and remove <code>data-aff-pending</code> and <code>data-aff-status="pending"</code>.<br>
+      <strong>Image rule:</strong> Zero AI product images. Zero official-store image hotlinks or rehosting. <code>data-og-image-url</code> is metadata recorded from the official og:image only (never loaded). Only real photos taken in person go in.
+    </div>
+
+  </section>
+  <!-- /KT-AFFILIATE:CHEFPICKS v1 -->
 
   <!-- Marketplace Grid -->
   <div id="productWrap">
@@ -2272,6 +2640,18 @@ setLang(currentLang);
     window.addEventListener('scroll', function(){ var y = window.pageYOffset || html.scrollTop || 0; bt.classList.toggle('show', y > 600); });
   }
 })();
+
+  /* ===== KT-AFFILIATE:CHEFPICKS v1 · angle filter (HUB-V2 LIVE PREP 2026-12-29) ===== */
+  document.querySelectorAll('.aff-chip').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.aff-chip').forEach(function (x) { x.classList.toggle('active', x === b); });
+      var a = b.dataset.angle;
+      document.querySelectorAll('.aff-card').forEach(function (c) {
+        c.hidden = !(a === 'all' || c.dataset.angle === a);
+      });
+    });
+  });
+  /* ===== /KT-AFFILIATE:CHEFPICKS v1 ===== */
 </script><!-- /KT-PREM:EXTRAJS -->
 <script src="../assets/aws-beacon.js" defer></script>
 <script src="../assets/fx-rates.js" defer></script>
