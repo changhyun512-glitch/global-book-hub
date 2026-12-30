@@ -78,7 +78,7 @@
         c.hidden = !ok;
         if (ok) { shown++; }
       }
-      if (count) { count.textContent = T('cat.showing', 'Showing {n} of 30 listings').replace('{n}', String(shown)); }
+      if (count) { count.textContent = T('cat.showing', 'Showing {n} of 34 listings').replace('{n}', String(shown)); }
       if (empty) { empty.hidden = shown !== 0; }
     }
     chips.forEach(function (ch) {
