@@ -697,3 +697,9 @@ html[dir="rtl"] .cat-cover img { transform: none; }
 .hub-tools ~ .ck-lang { margin-inline-start: 0 !important; }
 @media (max-width: 980px) { .hub-tools { margin-inline-start: 0; } .hub-tools ~ .ck-lang { margin-inline-start: auto !important; } }
 @media (min-width: 1200px) { .site-header .header-inner { max-width: 1320px; } }
+
+/* ---------- Chef K potato avatar (2026-12-31) ---------- */
+.brand-mark.brand-avatar { border-radius: 50%; object-fit: cover; padding: 0; display: block; flex: none; background: #f3e3c3; }
+.ck-fh { display: flex; align-items: center; gap: 8px; }
+.ck-avatar { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; flex: none; background: #f3e3c3; vertical-align: middle; }
+.ck-fh .ck-avatar { width: 30px; height: 30px; border: 2px solid rgba(255, 248, 232, .85); }
