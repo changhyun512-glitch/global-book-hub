@@ -634,18 +634,13 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
   .aff-card-ad .en { font-weight: 700; opacity: .9; }
 
   .aff-media {
-    position: relative; aspect-ratio: 4 / 3; background:
-      repeating-linear-gradient(45deg, #f8fafc, #f8fafc 10px, #f1f5f9 10px, #f1f5f9 20px);
-    display: grid; place-items: center; border-bottom: 1px solid var(--line);
-    color: var(--muted); text-align: center; padding: 12px;
+    position: relative; background: transparent; display: block;
+    border-bottom: 1px dashed var(--line);
+    color: var(--muted); text-align: left; padding: 9px 16px;
   }
-  .aff-media .ph { font-size: 12.5px; font-weight: 700; line-height: 1.45; }
-  .aff-media .ph small { display: block; font-weight: 500; font-size: 11px; margin-top: 3px; }
-  .aff-media-tag {
-    position: absolute; top: 10px; left: 10px;
-    background: rgba(17,24,39,.82); color: #fff; font-size: 10.5px; font-weight: 700;
-    padding: 4px 9px; border-radius: 999px;
-  }
+  .aff-media .ph { font-size: 11.5px; font-weight: 600; line-height: 1.45; }
+  .aff-media .ph small { display: inline; font-weight: 500; font-size: 11px; margin-top: 0; }
+  .aff-media-tag { display: none; }
 
   .aff-body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 9px; flex: 1; }
 
@@ -775,7 +770,7 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
         <a class="btn btn-light" href="#margins" data-i18n="ctaMargin">Compare margins ↓</a>
         <button class="btn btn-light" type="button" id="heroJoinBtn" data-i18n="ctaJoin">Create Free Buyer Account</button>
       </div>
-      <p class="hero-free" data-i18n="freeLine">Free to read — everything on this page is free today.</p>
+      <p class="hero-free" data-i18n="freeLine">Free to read — every pick links to its official store page. #Ad affiliate links pending (zero commission).</p>
     </div>
     <div class="hero-stats">
       <div class="stat-tile">
@@ -887,9 +882,8 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
       <!-- ================= StyleKorean · #01 · aff-aestura-atobarrier-365 ================= -->
       <article class="aff-card" id="aff-aestura-atobarrier-365" data-card-id="aff-aestura-atobarrier-365" data-card-no="1" data-angle="1" data-channel="StyleKorean" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.stylekorean.com/product/atobarrier-365-cream-80ml/1706575903" data-affiliate-template="https://www.stylekorean.com/product/atobarrier-365-cream-80ml/1706575903?{{AFFILIATE_TAG}}" data-og-image-url="https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/1706575903/tb11782113566346f827ab1e5458.png">
         <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
-        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
-          <span class="aff-media-tag">Real photo slot</span>
-          <span class="ph">To be shot in person (in use next to the kitchen sink)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        <div class="aff-media" role="note" aria-label="Photo not taken yet — official store link below">
+          <span class="ph">No product photo yet — official store link below · no AI images · no store-image hotlinks</span>
         </div>
         <div class="aff-body">
           <div class="aff-top"><span class="aff-channel sk">StyleKorean</span><span class="aff-angle">① Kitchen · Skin barrier</span></div>
@@ -910,9 +904,8 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
       <!-- ================= StyleKorean · #02 · aff-skin1004-hyalu-cica-sun-serum ================= -->
       <article class="aff-card" id="aff-skin1004-hyalu-cica-sun-serum" data-card-id="aff-skin1004-hyalu-cica-sun-serum" data-card-no="2" data-angle="3" data-channel="StyleKorean" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.stylekorean.com/product/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/1661399353" data-affiliate-template="https://www.stylekorean.com/product/madagascar-centella-hyalu-cica-water-fit-sun-serum-50ml/1661399353?{{AFFILIATE_TAG}}" data-og-image-url="https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/skin1004-hyalu-cica-water-fit-sun-serum-uv-123334">
         <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
-        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
-          <span class="aff-media-tag">Real photo slot</span>
-          <span class="ph">To be shot in person (one shot before heading out after work)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        <div class="aff-media" role="note" aria-label="Photo not taken yet — official store link below">
+          <span class="ph">No product photo yet — official store link below · no AI images · no store-image hotlinks</span>
         </div>
         <div class="aff-body">
           <div class="aff-top"><span class="aff-channel sk">StyleKorean</span><span class="aff-angle">③ Everyday K-Beauty</span></div>
@@ -933,9 +926,8 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
       <!-- ================= StyleKorean · #03 · aff-dralthea-345-relief-cream ================= -->
       <article class="aff-card" id="aff-dralthea-345-relief-cream" data-card-id="aff-dralthea-345-relief-cream" data-card-no="3" data-angle="3" data-channel="StyleKorean" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="InStock" data-official-url="https://www.stylekorean.com/product/345-relief-cream-50ml/1769480697" data-affiliate-template="https://www.stylekorean.com/product/345-relief-cream-50ml/1769480697?{{AFFILIATE_TAG}}" data-og-image-url="https://d2c3d01lcpw2ui.cloudfront.net/gl/data/item/345_1797215545.webp">
         <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
-        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
-          <span class="aff-media-tag">Real photo slot</span>
-          <span class="ph">To be shot in person (one shot on the vanity after the shift)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        <div class="aff-media" role="note" aria-label="Photo not taken yet — official store link below">
+          <span class="ph">No product photo yet — official store link below · no AI images · no store-image hotlinks</span>
         </div>
         <div class="aff-body">
           <div class="aff-top"><span class="aff-channel sk">StyleKorean</span><span class="aff-angle">③ Everyday K-Beauty · Soothing</span></div>
@@ -956,9 +948,8 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
       <!-- ================= iHerb KR · #04 · aff-eucerin-advanced-repair-hand ================= -->
       <article class="aff-card" id="aff-eucerin-advanced-repair-hand" data-card-id="aff-eucerin-advanced-repair-hand" data-card-no="4" data-angle="1" data-channel="iHerb KR" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="In stock · 5,000+ sold in 30 days" data-official-url="https://kr.iherb.com/pr/eucerin-advanced-repair-hand-cream-dry-to-very-dry-skin-fragrance-free-2-7-oz-78-g/45777" data-affiliate-template="https://kr.iherb.com/pr/eucerin-advanced-repair-hand-cream-dry-to-very-dry-skin-fragrance-free-2-7-oz-78-g/45777?{{AFFILIATE_TAG}}" data-og-image-url="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/euc/euc63382/l/39.jpg">
         <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
-        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
-          <span class="aff-media-tag">Real photo slot</span>
-          <span class="ph">To be shot in person (next to the sink, cream on the back of the hand)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        <div class="aff-media" role="note" aria-label="Photo not taken yet — official store link below">
+          <span class="ph">No product photo yet — official store link below · no AI images · no store-image hotlinks</span>
         </div>
         <div class="aff-body">
           <div class="aff-top"><span class="aff-channel ih">iHerb KR</span><span class="aff-angle">① Kitchen · Hand barrier</span></div>
@@ -979,9 +970,8 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
       <!-- ================= iHerb KR · #05 · aff-frontier-gochugaru ================= -->
       <article class="aff-card" id="aff-frontier-gochugaru" data-card-id="aff-frontier-gochugaru" data-card-no="5" data-angle="2" data-channel="iHerb KR" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="In stock · 200+ sold in 30 days" data-official-url="https://kr.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362" data-affiliate-template="https://kr.iherb.com/pr/frontier-co-op-gochugaru-spicy-sweet-1-65-oz-47-g/145362?{{AFFILIATE_TAG}}" data-og-image-url="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/fro/fro18344/l/8.jpg">
         <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
-        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
-          <span class="aff-media-tag">Real photo slot</span>
-          <span class="ph">To be shot in person (finished kimchi/stew + gochugaru close-up)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        <div class="aff-media" role="note" aria-label="Photo not taken yet — official store link below">
+          <span class="ph">No product photo yet — official store link below · no AI images · no store-image hotlinks</span>
         </div>
         <div class="aff-body">
           <div class="aff-top"><span class="aff-channel ih">iHerb KR</span><span class="aff-angle">② Kitchen · Spices</span></div>
@@ -1002,9 +992,8 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
       <!-- ================= iHerb KR · #06 · aff-traditional-medicinals-dandelion ================= -->
       <article class="aff-card" id="aff-traditional-medicinals-dandelion" data-card-id="aff-traditional-medicinals-dandelion" data-card-no="6" data-angle="2" data-channel="iHerb KR" data-aff-pending="true" data-aff-status="pending" data-verified-at="2026-12-29 16:00 KST" data-availability="In stock · 3,000+ sold in 30 days" data-official-url="https://kr.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871" data-affiliate-template="https://kr.iherb.com/pr/traditional-medicinals-organic-roasted-dandelion-root-caffeine-free-16-wrapped-tea-bags-0-85-oz-24-g/6871?{{AFFILIATE_TAG}}" data-og-image-url="https://cloudinary.images-iherb.com/image/upload/f_auto,q_auto:eco/images/tra/tra00165/l/76.jpg">
         <div class="aff-card-ad"><span>#Ad</span><span class="en">Affiliate link pending</span></div>
-        <div class="aff-media" role="img" aria-label="Real photo slot — to be shot in person">
-          <span class="aff-media-tag">Real photo slot</span>
-          <span class="ph">To be shot in person (a cup brewed in a kitchen mug after closing)<br><small>No official-store image rehosting · no AI-generated images</small></span>
+        <div class="aff-media" role="note" aria-label="Photo not taken yet — official store link below">
+          <span class="ph">No product photo yet — official store link below · no AI images · no store-image hotlinks</span>
         </div>
         <div class="aff-body">
           <div class="aff-top"><span class="aff-channel ih">iHerb KR</span><span class="aff-angle">② Kitchen · Tea</span></div>
@@ -1245,11 +1234,11 @@ html[data-easy="on"] .hero-stats .stat-tile:nth-child(3),html[data-easy="on"] .h
 
   </div>
 
-  <!-- Cross-link to Chef K 30 Live Payhip Products Hub -->
+  <!-- Cross-link to Chef K 34 Live Payhip Products Hub -->
   <div class="cross-hub">
     <div>
-      <h3 data-i18n="hubTitle">📚 Explore Chef K's 30 Live eBooks &amp; Art Packs</h3>
-      <p data-i18n="hubDesc">Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books &amp; Coloring Books in English &amp; Arabic — instant downloads on Payhip ($4.99–$8.99).</p>
+      <h3 data-i18n="hubTitle">📚 Explore Chef K's 34 Live eBooks &amp; Art Packs</h3>
+      <p data-i18n="hubDesc">Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books &amp; Coloring Books in English &amp; Arabic — instant downloads on Payhip ($0–$12.99).</p>
     </div>
     <a class="btn btn-primary" href="../" data-i18n="hubBtn">Visit Digital Library ↗</a>
   </div>
@@ -1761,7 +1750,7 @@ const I18N = {
     "heroSub": "Skip low-margin convenience-store snacks. Connect directly with verified Korean B2B wholesale platforms (GobizKOREA, BuyKOREA, StyleKorean Wholesale, UMMA) — complete with 2026 US tariff & halal flags.",
     "ctaShop": "Browse 5 B2B Winners →",
     "ctaJoin": "Create Free Buyer Account",
-    "freeLine": "Free to read — everything on this page is free today.",
+    "freeLine": "Free to read — every pick links to its official store page. #Ad affiliate links pending (zero commission).",
     "k1": "KR kitchenware online export YoY (2025)",
     "k2": "Avg $/kg online vs $7.40 offline freight",
     "k3": "Silicon2 Q1 2026 revenue from B2B export",
@@ -1829,8 +1818,8 @@ const I18N = {
     "c3d": "Ridged oil-drain base with twin side handles. Reusable swap for disposable paper liners, lightweight & unbreakable.",
     "cBtn": "Request B2B Match",
     "cBtnNote": "Free · 1 min · no login",
-    "hubTitle": "📚 Explore Chef K's 30 Live eBooks & Art Packs",
-    "hubDesc": "Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books & Coloring Books in English & Arabic — instant downloads on Payhip ($4.99–$8.99).",
+    "hubTitle": "📚 Explore Chef K's 34 Live eBooks & Art Packs",
+    "hubDesc": "Zero-Waste Pantry Guides (Vol. 1–3), 2027 Printable Meal Planner, Bedtime Picture Books & Coloring Books in English & Arabic — instant downloads on Payhip ($0–$12.99).",
     "hubBtn": "Visit Digital Library ↗",
     "mTitleSign": "Welcome Back",
     "mTitleJoin": "Create Free Account",
@@ -1902,7 +1891,7 @@ const I18N = {
     "heroSub": "低利益なコンビニ単品は除外。韓国政府系・上場企業の正規B2B卸（GobizKOREA・BuyKOREA・StyleKorean・UMMA）を、2026年関税・ハラール確認付きで厳選。",
     "ctaShop": "B2B厳選5件を見る →",
     "ctaJoin": "無料バイヤー登録",
-    "freeLine": "無料で閲覧 — このページの内容はすべて今日は無料です。",
+    "freeLine": "無料で閲覧 — 各商品は公式ストアページへ直リンク。#Ad アフィリエイト承認待ち（現在報酬0）。",
     "k1": "韓国キッチン用品オンライン輸出前年比",
     "k2": "オンライン平均$/kg (コンテナ$7.40)",
     "k3": "Silicon2 2026 Q1 B2B売上比率",
@@ -1970,8 +1959,8 @@ const I18N = {
     "c3d": "油落ち溝・両取っ手付き。使い捨て紙の代替として繰り返し洗浄可能。",
     "cBtn": "B2B同等品を相談",
     "cBtnNote": "無料 · 1分 · ログイン不要",
-    "hubTitle": "📚 Chef K 電子書籍・プランナー全30点",
-    "hubDesc": "ゼロウェイスト料理本・2027年プランナー・絵本・塗り絵（英語・アラビア語対応）— Payhipで即時ダウンロード ($4.99〜$8.99)。",
+    "hubTitle": "📚 Chef K 電子書籍・プランナー全34点",
+    "hubDesc": "ゼロウェイスト料理本・2027年プランナー・絵本・塗り絵（英語・アラビア語対応）— Payhipで即時ダウンロード ($0〜$12.99)。",
     "hubBtn": "電子書籍ストアを見る ↗",
     "mTitleSign": "おかえりなさい",
     "mTitleJoin": "無料アカウント作成",
@@ -2043,7 +2032,7 @@ const I18N = {
     "heroSub": "تجاوز منتجات المتاجر الصغيرة منخفضة الهامش. اربط متجرك ببوابات الجملة الكورية الرسمية (GobizKOREA · BuyKOREA · StyleKorean · UMMA) مع تنبيهات رسوم 2026.",
     "ctaShop": "تصفّح 5 فرص B2B ←",
     "ctaJoin": "إنشاء حساب مجاني",
-    "freeLine": "مجاني للقراءة — كل ما في هذه الصفحة مجاني اليوم.",
+    "freeLine": "مجاني للقراءة — كل منتج يرتبط بصفحة المتجر الرسمية. #Ad روابط التسويق بالعمولة قيد الانتظار (بدون عمولة حالياً).",
     "k1": "نمو صادرات المطبخ الكوري أونلاين",
     "k2": "متوسط السعر/كجم مقابل $7.40 بحرًا",
     "k3": "نسبة مبيعات Silicon2 بالجملة (Q1)",
@@ -2112,7 +2101,7 @@ const I18N = {
     "cBtn": "اطلب مطابقة B2B",
     "cBtnNote": "مجاني · دقيقة واحدة · بدون تسجيل دخول",
     "hubTitle": "📚 مكتبة Chef K الرقمية (34 منتجًا)",
-    "hubDesc": "كتب الطبخ بدون هدر، مخطط 2027، قصص الأطفال وكتب التلوين بالإنجليزية والعربية عبر Payhip ($4.99–$8.99).",
+    "hubDesc": "كتب الطبخ بدون هدر، مخطط 2027، قصص الأطفال وكتب التلوين بالإنجليزية والعربية عبر Payhip ($0–$12.99).",
     "hubBtn": "تصفح المكتبة الرقمية ↗",
     "mTitleSign": "مرحبًا بعودتك",
     "mTitleJoin": "إنشاء حساب مجاني",
@@ -2187,7 +2176,7 @@ const I18N = {
     "ctaShop": "B2B 수출 강자 5곳 보기 →",
     "ctaMargin": "마진 비교 보기 ↓",
     "ctaJoin": "무료 바이어 계정 만들기",
-    "freeLine": "무료로 읽기 — 이 페이지의 모든 내용은 오늘 무료입니다.",
+    "freeLine": "무료로 읽기 — 모든 상품은 공식 스토어 페이지로 연결됩니다. #Ad 제휴 링크 승인 대기(현재 수수료 0).",
     "cBtnNote": "무료 · 1분 · 로그인 불필요",
     "k1": "한국 주방용품 온라인 수출 전년 대비 (2025)",
     "k2": "온라인 평균 $/kg vs 컨테이너 $7.40/kg",
@@ -2258,8 +2247,8 @@ const I18N = {
     "c3t": "접이식 실리콘 에어프라이어 라이너",
     "c3d": "기름 배출 홈 베이스와 양쪽 손잡이. 일회용 종이 호일 대신 재사용, 가볍고 깨지지 않음.",
     "cBtn": "B2B 매칭 요청",
-    "hubTitle": "📚 Chef K의 판매 중인 전자책·아트 팩 30종",
-    "hubDesc": "제로웨이스트 팬트리 가이드(Vol. 1–3), 2027 인쇄용 식단 플래너, 취침 그림책·컬러링북(영어·아랍어) — Payhip 즉시 다운로드 ($4.99–$8.99).",
+    "hubTitle": "📚 Chef K의 판매 중인 전자책·아트 팩 34종",
+    "hubDesc": "제로웨이스트 팬트리 가이드(Vol. 1–3), 2027 인쇄용 식단 플래너, 취침 그림책·컬러링북(영어·아랍어) — Payhip 즉시 다운로드 ($0–$12.99).",
     "hubBtn": "디지털 도서관 보기 ↗",
     "mTitleSign": "다시 오신 걸 환영해요",
     "mTitleJoin": "무료 계정 만들기",
