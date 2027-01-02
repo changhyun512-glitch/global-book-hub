@@ -27,10 +27,11 @@ what is missing from the shopping list, and the delivery money you did not spend
 
 ## What is in the catalog
 
-Prices are in USD. **Payhip is the only checkout.** 30 listings are live now
-(13 English listings, 14 Arabic editions, 3 seasonal 2027 art packs);
+Prices are in USD. **Payhip is the only checkout.** 34 listings are live now on Payhip
+(16 English listings incl. the free checklist, 15 Arabic editions incl. the Halal
+Kitchen Series Complete Bundle, 3 seasonal 2027 art packs);
 
-### English listings (13 live on Payhip)
+### English listings (16 live on Payhip)
 
 | Title | Format | Price | Guide page |
 |---|---|---|---|
@@ -42,6 +43,9 @@ Prices are in USD. **Payhip is the only checkout.** 30 listings are live now
 | Little Lanterns of Arabia, Books 1–2 (desert bedtime picture books) | 24-page / 14-page PDF | $4.99 each | [Book 1](guides/little-lanterns-of-arabia.html) · [Book 2](https://changhyun512-glitch.github.io/global-book-hub/#new-releases) |
 | Chef K Coloring Books, Vol. 1–2 | 26-page printable PDF each | $4.99 each | [Vol. 1](guides/korean-folk-art-coloring-book-printable.html) · [Vol. 2](guides/world-kitchen-pets-coloring-book.html) |
 | Global Pantry Series Bundle — Vol. 1 + Vol. 2 | both PDFs, 41 recipes | $8.99 | [Bundle](https://changhyun512-glitch.github.io/global-book-hub/#bundle) |
+| Global Pantry Series — 3-Volume English Set (Vol. 1 + Vol. 2 + Vol. 3) | 3 PDFs, 73 pages, 61 recipes | $12.99 | [Bundle](https://changhyun512-glitch.github.io/global-book-hub/#bundle-en-3volume) |
+| Seoul Convenience Store & Mart Recipes — Book 4 | 32-page cookbook PDF + EPUB | $5.99 | [New releases](https://changhyun512-glitch.github.io/global-book-hub/#new-releases) |
+| Japan Tax-Free Refund Checklist — Free Teaser (EN / 日本語 / 한국어) | 4-page printable PDF | $0 | [Japan Drop Radar](https://changhyun512-glitch.github.io/global-book-hub/japan-drop-radar/) |
 
 ### Arabic editions (14 live on Payhip)
 
@@ -50,7 +54,8 @@ Chef K Coloring Books Vol. 1–2, the 2027 Zero-Waste Meal Planner & Budget Kit,
 Little Lanterns of Arabia Books 1–2 — each with its own Payhip checkout link on the
 [Arabic catalog](https://changhyun512-glitch.github.io/global-book-hub/ar/).
 Most are PDF + RTL EPUB 3. Book 3 (K-Arabic Fusion) is English main text with Arabic key
-titles, ingredients and summaries.
+titles, ingredients and summaries. The Halal Kitchen Series Complete Bundle ($12.99) is
+also live on Payhip.
 
 ### Seasonal 2027 art packs (3 live on Payhip)
 
@@ -58,18 +63,20 @@ titles, ingredients and summaries.
 - 2027 Ramadan Lanterns & Mosque Pack — $4.99
 - Spring Cherry Blossom Cozy Art Pack — $3.99
 
-### Coming soon — bundles only (7, no checkout link yet)
+### Coming soon — bundles only (5, no checkout link yet)
 
-Global Pantry Series 3-Volume English Set ($12.99), Little Lanterns of Asia 4-book English
-bundle ($14.99), Chef K Coloring Books Vol. 1+2 English bundle ($7.99), Little Lanterns of
-Arabia English+Arabic bundle ($7.99), Halal Kitchen Series Complete Bundle ($12.99) and two
-Arabic bundles. Their prices are planned prices — no payment is taken on this site.
+Little Lanterns of Asia 4-book English bundle ($14.99), Chef K Coloring Books Vol. 1+2
+English bundle ($7.99), Little Lanterns of Arabia English+Arabic bundle ($7.99), Little
+Lanterns of Asia 4-Book Bundle — Arabic ($14.99) and Chef K Coloring Books Arabic 2-Book
+Bundle ($7.99). Their prices are planned prices — no payment is taken on this site. (The
+3-Volume English Set $12.99 and the Halal Kitchen Series Complete Bundle $12.99 are on sale
+now.)
 
 ## Free guide pages
 
 Every listing has a free guide page with sample recipes, word lists, crafts or planner pages:
 14 English pages under [`guides/`](guides/) plus two Arabic pages under [`ar/`](ar/).
-[`llms.txt`](llms.txt) lists all 30 listings with descriptions, prices and checkout links
+[`llms.txt`](llms.txt) lists all 34 listings with descriptions, prices and checkout links
 in one plain-text file.
 
 ## Travel Drop Radar
@@ -78,14 +85,15 @@ Two free travel radar pages for limited-time drops, pop-ups and seasonal events,
 15-language UI switcher (UI labels only — drop details stay in English), save bookmarks,
 copy-card, official links and Travel Watch links:
 
-- **Japan Drop Radar — Issue #001** — 110 verified drops across Tokyo, Osaka/Kansai, Kyoto,
+- **Japan Drop Radar — Issue #001** — 132 verified drops across Tokyo, Osaka/Kansai, Kyoto,
   Fukuoka/Kyushu and Hokkaido (Dec 28, 2026 – Jun 9, 2027).
-- **Korea Drop Radar — Issue #001** — 49 verified current drops, a Budget Seoul radar,
+- **Korea Drop Radar — Issue #001** — 65 verified current drops, a Budget Seoul radar,
   a getting-around-Korea cheat sheet, 5 city guides and 7 mall & tax-refund guides
   (Dec 27, 2026 – Aug 29, 2027).
 
-Both pages currently show a free teaser and a daily TOP 3. A one-time 90-day pass
-($15, no auto-renewal) is planned — **checkout is not open yet and no payment is taken.**
+Both pages show a free teaser; the full 132-drop Japan and 65-drop Korea master radars are
+inside a one-time 90-day pass ($15, no auto-renewal) — **on sale now on Payhip**
+(https://payhip.com/b/wLVSt).
 
 ## K-Trend Market
 
