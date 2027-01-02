@@ -27,7 +27,7 @@ what is missing from the shopping list, and the delivery money you did not spend
 
 ## What is in the catalog
 
-Prices are in USD. **Payhip is the only checkout.** 34 listings are live now on Payhip
+Prices are in USD. **Payhip is the checkout for the PDF editions** (the English Kindle eBooks of Vol. 1 and Vol. 3 are also on Amazon Kindle). 34 listings are live now on Payhip
 (16 English listings incl. the free checklist, 15 Arabic editions incl. the Halal
 Kitchen Series Complete Bundle, 3 seasonal 2027 art packs);
 
@@ -35,9 +35,9 @@ Kitchen Series Complete Bundle, 3 seasonal 2027 art packs);
 
 | Title | Format | Price | Guide page |
 |---|---|---|---|
-| The Korean Chef's 3-Day Zero-Waste Pantry Guide — Vol. 1 | 21-page PDF | $4.99 | [korean-fridge-cleanout.html](guides/korean-fridge-cleanout.html) |
+| The Korean Chef's 3-Day Zero-Waste Pantry Guide — Vol. 1 | 21-page PDF | $4.99 | [korean-fridge-cleanout.html](guides/korean-fridge-cleanout.html) · Amazon Kindle: https://www.amazon.com/dp/B0HYRGYJPK |
 | The Global Zero-Waste Pantry — Vol. 2 | 26-recipe PDF | $4.99 | [latin-american-pantry.html](guides/latin-american-pantry.html) |
-| The Halal Festival Zero-Waste Kitchen — Vol. 3 | 26-page A4 PDF, no pork or alcohol | $5.99 | [halal-festival-zero-waste-cooking.html](guides/halal-festival-zero-waste-cooking.html) |
+| The Halal Festival Zero-Waste Kitchen — Vol. 3 | 26-page A4 PDF, no pork or alcohol | $5.99 | [halal-festival-zero-waste-cooking.html](guides/halal-festival-zero-waste-cooking.html) · Amazon Kindle: https://www.amazon.com/dp/B0HYRWJGZH |
 | 2027 Zero-Waste Meal Planner & Budget Kit | 30-page printable A4 PDF | $6.99 | [2027-zero-waste-meal-planner.html](guides/2027-zero-waste-meal-planner.html) |
 | Little Lanterns of Asia, Books 1–4 (bedtime picture books, ages 4–8) | 24-page PDF each | $4.99 each | [Book 1](guides/korean-bedtime-tales-for-kids.html) · [Book 2](guides/silk-road-bedtime-stories-for-kids.html) · [Book 3](guides/spice-islands-bedtime-story-for-kids.html) · [Book 4](guides/east-asian-lantern-bridge-bedtime-story.html) |
 | Little Lanterns of Arabia, Books 1–2 (desert bedtime picture books) | 24-page / 14-page PDF | $4.99 each | [Book 1](guides/little-lanterns-of-arabia.html) · [Book 2](https://changhyun512-glitch.github.io/global-book-hub/#new-releases) |
