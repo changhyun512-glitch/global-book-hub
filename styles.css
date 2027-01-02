@@ -715,3 +715,34 @@ html[dir="rtl"] .cat-cover img { transform: none; }
 @media (max-width: 980px) {
   .site-header { position: static; }
 }
+
+/* ---------- free Japan tax-free checklist — Kit email form (2027-01-03 P038) ---------- */
+.kit-card { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; align-items: center; background: var(--paper); border: 2px solid var(--line); border-radius: var(--radius); padding: clamp(20px, 3vw, 32px); box-shadow: var(--shadow); }
+.kit-copy h2 { margin: .1em 0 .35em; font-size: clamp(1.45rem, 2.4vw, 1.95rem); color: var(--green); }
+.kit-copy .lede { margin-bottom: 14px; }
+.kit-points { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 7px; }
+.kit-points li { position: relative; padding-left: 24px; font-size: .95rem; color: var(--ink); }
+.kit-points li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--green-2); font-weight: 800; }
+.kit-more { margin: 0; font-size: .9rem; color: var(--muted); }
+.kit-more a { font-weight: 700; }
+.kit-embed { min-height: 120px; }
+.kit-embed-hint { margin: 0 0 10px; font-weight: 700; font-size: .95rem; color: var(--green); }
+/* compact, light-marketplace look for the Kit inline form (data-uid c5b5bf69b0) */
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] { background: transparent !important; max-width: 520px !important; margin: 0 !important; padding: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] > div[data-style="full"] { display: block !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-background { display: none !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-column { padding: 0 !important; width: 100% !important; max-width: 100% !important; background: transparent !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-header { display: none !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-header h2 { font-family: var(--sans) !important; font-size: 1.05rem !important; font-weight: 700 !important; color: var(--ink) !important; line-height: 1.3 !important; margin: 0 !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-fields { display: flex !important; gap: 8px !important; align-items: stretch !important; flex-wrap: wrap !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-field { flex: 1 1 180px !important; margin: 0 !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-input { width: 100% !important; height: 46px !important; margin: 0 !important; padding: 0 12px !important; border: 2px solid var(--line) !important; border-radius: var(--radius-sm) !important; background: #fff !important; color: var(--ink) !important; font-size: 16px !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-submit { flex: 0 0 auto !important; width: auto !important; height: 46px !important; margin: 0 !important; padding: 0 18px !important; border-radius: var(--radius-sm) !important; background: var(--green) !important; color: #fff8e8 !important; font-size: .95rem !important; font-weight: 700 !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-submit:hover { background: var(--green-2) !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-disclaimer { margin: 8px 0 0 !important; font-size: 12px !important; color: var(--muted) !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-powered-by-convertkit-container { margin: 6px 0 0 !important; }
+#free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-powered-by-convertkit { opacity: .7; }
+html[data-theme="dark"] #free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-input { background: #10161a !important; color: var(--ink) !important; }
+html[data-theme="dark"] #free-checklist .kit-embed .formkit-form[data-uid="c5b5bf69b0"] .formkit-powered-by-convertkit { filter: invert(1) grayscale(1); opacity: .6; }
+@media (max-width: 860px) { .kit-card { grid-template-columns: 1fr; gap: 18px; } }
+html[data-theme="dark"] .kit-card { background: var(--paper); }
